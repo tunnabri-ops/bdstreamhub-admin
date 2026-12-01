@@ -1,11 +1,5 @@
 [
   {
-    "name": "Sharjah vs Gulf Live",
-    "group": "Live Event",
-    "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/WillowSports.png",
-    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
-  },
-  {
     "name": "Ananda TV",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
