@@ -1,8 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F579db6e95905545973035e6eab8df2cd.png!w80" group-title="Live Event",Real Sociedad vs Real Madrid CF Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i30r66ixq3&s=29xe8m7v9rg37mfagaz9t
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcb76c8ffac95e7e5429aca574aab5deb.png!w80" group-title="Live Event",Ceuta vs Cadiz CF Live
 https://teleghor.online/api/events/proxy.m3u8?m=o07dnin6dmdfmkn&s=1msg8ehthyr18bnw5wbp1k
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fad19e99776cc85fe8675d87971620f86.png!w80" group-title="Live Event",Zlin vs Plzen Live
-https://teleghor.online/api/events/proxy.m3u8?m=vrqwni0om2mi4qn&s=1u567suc62d2bvbonpg27n
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd3205f3ddca07dc01c822ea0de24a0e7.png!w80" group-title="Live Event",Bayer 04 Leverkusen vs RB Leipzig Live
 https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29nolh879&s=1ayix11w86e1we5oej7wqr
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6544eff3f60d98faf65649c8bf1c81eb.png!w80" group-title="Live Event",CLB Kaiserslautern vs SC Freiburg Live
