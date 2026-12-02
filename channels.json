@@ -1,17 +1,5 @@
 [
   {
-    "name": "Real Sociedad vs Real Madrid CF Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F579db6e95905545973035e6eab8df2cd.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i30r66ixq3&s=29xe8m7v9rg37mfagaz9t"
-  },
-  {
-    "name": "Real Sociedad vs Real Madrid CF Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F579db6e95905545973035e6eab8df2cd.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i30r66ixq3&s=1irtwkakf8nfg5tbd3xd"
-  },
-  {
     "name": "Ceuta vs Cadiz CF Live",
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcb76c8ffac95e7e5429aca574aab5deb.png!w80",
@@ -22,6 +10,18 @@
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcb76c8ffac95e7e5429aca574aab5deb.png!w80",
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dnin6dmdfmkn&s=1bv7otsfvfpelptyo6jsc"
+  },
+  {
+    "name": "Zlin vs Plzen Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fad19e99776cc85fe8675d87971620f86.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni0om2mi4qn&s=1u567suc62d2bvbonpg27n"
+  },
+  {
+    "name": "Zlin vs Plzen Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fad19e99776cc85fe8675d87971620f86.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni0om2mi4qn&s=cp3en7yt401ri7k2usss"
   },
   {
     "name": "Bayer 04 Leverkusen vs RB Leipzig Live",
