@@ -1,4 +1,18 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F24204762f165267282e47f83903a54da.png!w80" group-title="Live Event",CLB GKS Tychy vs CLB Chrobry Glogow Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndqmli9xw4jbrkv&s=cihjdhnhvwb1ogicahc3
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0dcf33de2f32bb2d72fe50250c612c31.png!w80" group-title="Live Event",Uniao Leiria U23 vs Felgueiras U23 Live
+https://teleghor.online/api/events/proxy.m3u8?m=j374oi0j3p2sgqo&s=9jcl8fypkfbgvpx29aki
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F09645e4b4538fcbe06e5a64ecfd40fd5.png!w80" group-title="Live Event",Estrela FC U23 vs CLB U23 Rio Ave Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3wjvxixq3&s=1kskkk7yht13zvcru2k59
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8dee40fb1b26ee38a0d8e8a8333f89a8.png!w80" group-title="Live Event",Ceramica Cleopatra vs Ghazl El Mahallah Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owiyxn39ugq0&s=y54mq4cpz6263plzg7gzq
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F35e665fa4086e183fda582249d625c2b.png!w80" group-title="Live Event",El Gouna vs Enppi Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndqmli9453jfrkv&s=16ge081ixaa6ifmcy39ja
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9caad51b2ffaa96e1e3e8fb1f88a6fc9.png!w80" group-title="Live Event",Dogra FC vs Shabab Al Ordon Live
+https://teleghor.online/api/events/proxy.m3u8?m=j374oi4dd66fgqo&s=1msg8ehthyr18bnw5wbp1k
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F46e02b8dea22b2951976d1262dd0279f.png!w80" group-title="Live Event",Sumgayit FK vs Qarabag Live
+https://teleghor.online/api/events/proxy.m3u8?m=o07dnin6y81hmkn&s=c5h6n7hmuiyztnl7o3v1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png" group-title="Bangla",Asian TV
