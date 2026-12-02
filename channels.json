@@ -1260,12 +1260,6 @@
     "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
   },
   {
-    "name": "Sony Sports Ten 3 Hindi",
-    "group": "Sports",
-    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-    "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-  },
-  {
     "name": "Sports First TV",
     "group": "Sports",
     "logo": "",
@@ -1354,12 +1348,6 @@
     "group": "Sports",
     "logo": "https://i.imgur.com/V562tpO.png",
     "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-  },
-  {
-    "name": "SONY MAX HD",
-    "group": "Indian",
-    "logo": "https://i.postimg.cc/vZmZNfHd/Sony-Max-HD.jpg",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8"
   },
   {
     "name": "Deepto TV",
@@ -1492,12 +1480,6 @@
     "group": "News",
     "logo": "https://i.imgur.com/lRpkGHj.png",
     "url": "https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8"
-  },
-  {
-    "name": "Ekushey TV",
-    "group": "News",
-    "logo": "https://i.imgur.com/lRpkGHj.png",
-    "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
   },
   {
     "name": "9X Jhakaas",
@@ -1776,12 +1758,6 @@
     "url": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8"
   },
   {
-    "name": "Ekushey TV",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ekushey_tv.png",
-    "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/index.m3u8"
-  },
-  {
     "name": "Enter10 Bangla HD",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/enter10_bangla_hd.png",
@@ -2020,12 +1996,6 @@
     "group": "Bangla News",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_tv9_bangla.svg",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8"
-  },
-  {
-    "name": "Tara TV",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tara_tv.png",
-    "url": "https://legitpro.co.in/taratv/taratv/index.m3u8"
   },
   {
     "name": "Time Television",
@@ -2629,333 +2599,327 @@
   },
   {
     "name": "4k Travel",
-    "url": "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/6ccc7357c3d8d35770732126dd819596",
-    "group": "International"
+    "url": "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8"
   },
   {
     "name": "Action Hollywood Movies",
-    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12e0615b10a3b046bc0b808fe254fc4815c8a62208caada7c3b285d599f0c08e1a557a7a983357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4726fec2b5a553589688043438b51b6ecc167e75665fe91899da9f/38/1280x720_2657600/index.m3u8",
+    "group": "Movies",
     "logo": "",
-    "group": "Movies"
+    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12e0615b10a3b046bc0b808fe254fc4815c8a62208caada7c3b285d599f0c08e1a557a7a983357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4726fec2b5a553589688043438b51b6ecc167e75665fe91899da9f/38/1280x720_2657600/index.m3u8"
   },
   {
     "name": "Al Iraqia Sport",
-    "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+    "group": "Sports",
     "logo": "https://i.imgur.com/DrrlxTO.png",
-    "group": "Sports"
+    "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8"
   },
   {
     "name": "Al Quran Al Kareem TV",
-    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+    "group": "Religious",
     "logo": "",
-    "group": "Religious"
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
   },
   {
     "name": "Alone By History",
-    "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8",
+    "group": "Documentary",
     "logo": "",
-    "group": "Documentary"
+    "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8"
   },
   {
     "name": "Awaaz India",
-    "url": "http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8",
+    "group": "News",
     "logo": "https://s3.aynaott.com/storage/6f17785db48e7b5fb68b7d441ad3ad10",
-    "group": "News"
+    "url": "http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8"
   },
   {
     "name": "Bein Sports 1",
-    "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
   },
   {
     "name": "Bein Sports 2",
-    "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
   },
   {
     "name": "Bein Sports 3",
-    "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
   },
   {
     "name": "Channel 81",
-    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
+    "group": "Bangla",
     "logo": "",
-    "group": "Bangla"
+    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
   },
   {
     "name": "Court TV",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/7deacf82c7f75cf7aaee5e0935c3d2c8",
-    "group": "International"
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8"
   },
   {
     "name": "Cowboy Movie Channel",
-    "url": "https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/cb1ab052f5b733bbf600a7a8e3a1164b",
-    "group": "International"
+    "url": "https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8"
   },
   {
     "name": "Horse & Country",
-    "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
   },
   {
     "name": "InTravel",
-    "url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/b35e9c1bcde3e6876892a22f91a9c4b5",
-    "group": "International"
+    "url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8"
   },
   {
     "name": "Kabaddi 24x7",
-    "url": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8"
   },
   {
     "name": "More Then Sports TV",
-    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+    "group": "Sports",
     "logo": "https://s3.aynaott.com/storage/39174e32d4f8d29a95c881637fe1ecdb",
-    "group": "Sports"
+    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8"
   },
   {
     "name": "Movie Sphere",
-    "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/4d343b446b1e7164bb7239bbe822a570",
-    "group": "International"
+    "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
   },
   {
     "name": "Mr Bean Animated",
-    "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff1215d46b80c3a5766c0b808fe254fc4815c8a6220deaed47c382c5f5d9b0e0ce7a75fa6ab83357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4726f4ccb5a52e58968804d7cf2d09e73444686b65b31a839088cb/96/1280x720_3329040/index.m3u8",
+    "group": "Cartoon",
     "logo": "",
-    "group": "Cartoon"
+    "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff1215d46b80c3a5766c0b808fe254fc4815c8a6220deaed47c382c5f5d9b0e0ce7a75fa6ab83357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4726f4ccb5a52e58968804d7cf2d09e73444686b65b31a839088cb/96/1280x720_3329040/index.m3u8"
   },
   {
     "name": "MTRSPT",
-    "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
   },
   {
     "name": "Music TV",
-    "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8",
+    "group": "Music",
     "logo": "",
-    "group": "Music"
+    "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
   },
   {
     "name": "NBC Sports",
-    "url": "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8",
+    "group": "Sports",
     "logo": "https://s3.aynaott.com/storage/0a241a80bf51d2c3b3722531706ce086",
-    "group": "Sports"
+    "url": "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8"
   },
   {
     "name": "News Nation",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8",
+    "group": "News",
     "logo": "https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0",
-    "group": "News"
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8"
   },
   {
     "name": "Pardesi TV",
-    "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8",
+    "group": "Indian",
     "logo": "",
-    "group": "Indian"
+    "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Persiana Korea",
-    "url": "https://korhls.persiana.live/hls/stream.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/f24e50516ccf6b3e94a4ca749ccb3533",
-    "group": "International"
+    "url": "https://korhls.persiana.live/hls/stream.m3u8"
   },
   {
     "name": "Persiana Travel",
-    "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+    "group": "International",
     "logo": "https://s3.aynaott.com/storage/be9b48d87dcd7711cac19c17d8e01b27",
-    "group": "International"
+    "url": "https://ptravelhls.persiana.live/hls/stream.m3u8"
   },
   {
     "name": "R Plus",
-    "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
+    "group": "Indian Bangla",
     "logo": "https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1",
-    "group": "Indian Bangla"
+    "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
   },
   {
     "name": "speed sports 1",
-    "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8",
+    "group": "Sports",
     "logo": "https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e",
-    "group": "Sports"
+    "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8"
   },
   {
     "name": "TNT Music",
-    "url": "https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8",
+    "group": "Music",
     "logo": "",
-    "group": "Music"
+    "url": "https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8"
   },
   {
     "name": "Willow Extra",
-    "url": "http://27.124.71.27/Willow_Extra/index.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
   },
   {
     "name": "WOF 1",
-    "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8",
+    "group": "Sports",
     "logo": "https://s3.aynaott.com/storage/1a580ee2636a0c4761e623bc131ba7a6",
-    "group": "Sports"
+    "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8"
   },
   {
     "name": "Argus News",
-    "url": "https://stream.ottlive.co.in/argus/tracks-v3a1/mono.m3u8",
+    "group": "News",
     "logo": "",
-    "group": "News"
+    "url": "https://stream.ottlive.co.in/argus/tracks-v3a1/mono.m3u8"
   },
   {
     "name": "BHI Channel",
-    "url": "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8",
+    "group": "Bangla",
     "logo": "",
-    "group": "Bangla"
+    "url": "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8"
   },
   {
     "name": "DD News",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index_1.m3u8",
+    "group": "News",
     "logo": "",
-    "group": "News"
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index_1.m3u8"
   },
   {
     "name": "Deepto TV",
-    "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
+    "group": "Bangla",
     "logo": "",
-    "group": "Bangla"
+    "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"
   },
   {
     "name": "Global TV",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/tracks-v1a1/mono.m3u8",
+    "group": "Bangla",
     "logo": "",
-    "group": "Bangla"
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "NDTV NEWS",
-    "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_128p@4.m3u8",
+    "group": "News",
     "logo": "",
-    "group": "News"
+    "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_128p@4.m3u8"
   },
   {
     "name": "News18 Bangla News",
-    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff1785c44bb5a3a0433c0b808fe254fc4815c8a627b8ba9d87c30285d5a980e55e6a456f2ad83357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4727fccf0624e739dcf8da29ec6c29317480dc5fb02bc7a0aa426f59/153/1280x720_1599000/index.m3u8",
+    "group": "News",
     "logo": "",
-    "group": "News"
+    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff1785c44bb5a3a0433c0b808fe254fc4815c8a627b8ba9d87c30285d5a980e55e6a456f2ad83357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4727fccf0624e739dcf8da29ec6c29317480dc5fb02bc7a0aa426f59/153/1280x720_1599000/index.m3u8"
   },
   {
     "name": "Rongeen TV",
-    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
+    "group": "Bangla",
     "logo": "https://s3.aynaott.com/storage/296b530024a470f52313692636810e04",
-    "group": "Bangla"
+    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8"
   },
   {
     "name": "Ruposhi Bangla",
-    "url": "https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/tracks-v1a1/mono.m3u8",
+    "group": "Bangla",
     "logo": "",
-    "group": "Bangla"
+    "url": "https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Sports First TV",
-    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409/variant/22100005.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409/variant/22100005.m3u8"
   },
   {
     "name": "Trace Sport",
-    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+    "group": "Sports",
     "logo": "",
-    "group": "Sports"
+    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
   },
   {
     "name": "Nagorik TV",
-    "url": "https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8",
+    "group": "Bangla",
     "logo": "",
-    "group": "Bangla"
+    "url": "https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "News18 Bangla",
-    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb543d19796c64899bd43e65cef043a3f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12c0416ec0c6c0e66c0b80ba5714fc4815c8a627b8da8df7c3b7b5e0c985a5dedf35ef2a9830d7ff054704ad17abf1d2084907fac8a45ffd5804bfd07d732a457bfbacab9ad61a21b45ae9b7d8f1a064a3675d9a17496db54b5dbe00973fc236e2e963297205605ea7c0665632560cc487a9eeb2b6ec34aa06d32a9099b4ecb138262a908a0ee74a1c790f24d5b30a8c85a2e72eeb5e0c2c36462e626d7abe7c86b3c81ae4247119d2498033b289cf8fc1186e81c82f976d6e3274e6e80b24d8992bf86a0e1df1adc16cbc1f58a340d1b30534cd50bd0fd07be05d476bdd669481e2a60a8895ed089c95452361966e18660dea3df0efaad27e4274f336f154792b7344c9a/46/960x540_884000/index.m3u8",
+    "group": "Bangla News",
     "logo": "",
-    "group": "Bangla News"
+    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb543d19796c64899bd43e65cef043a3f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12c0416ec0c6c0e66c0b80ba5714fc4815c8a627b8da8df7c3b7b5e0c985a5dedf35ef2a9830d7ff054704ad17abf1d2084907fac8a45ffd5804bfd07d732a457bfbacab9ad61a21b45ae9b7d8f1a064a3675d9a17496db54b5dbe00973fc236e2e963297205605ea7c0665632560cc487a9eeb2b6ec34aa06d32a9099b4ecb138262a908a0ee74a1c790f24d5b30a8c85a2e72eeb5e0c2c36462e626d7abe7c86b3c81ae4247119d2498033b289cf8fc1186e81c82f976d6e3274e6e80b24d8992bf86a0e1df1adc16cbc1f58a340d1b30534cd50bd0fd07be05d476bdd669481e2a60a8895ed089c95452361966e18660dea3df0efaad27e4274f336f154792b7344c9a/46/960x540_884000/index.m3u8"
   },
   {
     "name": "TV9 Bangla",
-    "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb543d19796c64899bd43e65cef043a3f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12c0610ec5b360361c0b80ba5714fc4815c8a627bdaa9887c6f285f5f9d5e58e1a159f2fb830d7ff054704ad17abf1d2084907fac8a45ffd5804bfd07d732a457bfbacab9ad61a21b45ae9b7d8f1a064a3675d9a17496db54b5dbe00973fc236e2e963297205605ea7c0665632560cc487a9eeb2b6ec34aa06d32a9099b4ecb138262a908a0ee74a1c790f24d5b30a8c85a2e72eeb5e0c2c36462e626d7abe7c86b3c81ae4247119d2498033b289cf8fc1186e81c82f976d6e3274e6e80b24d8992bf86a0e1df1adc16cbc1f58a340d1b30534cd50bd0fd07be05d476bdd669481e2a60a8895ed089c95452371766e18560dea3dfae6e474740f1038629fa800745fcbfff/58/854x480_1513600/index.m3u8",
+    "group": "Bangla News",
     "logo": "https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c",
-    "group": "Bangla News"
+    "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb543d19796c64899bd43e65cef043a3f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12c0610ec5b360361c0b80ba5714fc4815c8a627bdaa9887c6f285f5f9d5e58e1a159f2fb830d7ff054704ad17abf1d2084907fac8a45ffd5804bfd07d732a457bfbacab9ad61a21b45ae9b7d8f1a064a3675d9a17496db54b5dbe00973fc236e2e963297205605ea7c0665632560cc487a9eeb2b6ec34aa06d32a9099b4ecb138262a908a0ee74a1c790f24d5b30a8c85a2e72eeb5e0c2c36462e626d7abe7c86b3c81ae4247119d2498033b289cf8fc1186e81c82f976d6e3274e6e80b24d8992bf86a0e1df1adc16cbc1f58a340d1b30534cd50bd0fd07be05d476bdd669481e2a60a8895ed089c95452371766e18560dea3dfae6e474740f1038629fa800745fcbfff/58/854x480_1513600/index.m3u8"
   },
   {
     "name": "Iqra Bangla",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8",
+    "group": "Religious",
     "logo": "",
-    "group": "Religious"
-  },
-  {
-    "name": "Ekushe TV",
-    "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8",
-    "logo": "",
-    "group": "Bangla"
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8"
   },
   {
     "name": "Dhoom Music Bangla",
-    "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/tracks-v1a1/mono.m3u8",
+    "group": "Music",
     "logo": "",
-    "group": "Music"
+    "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Zee Bangla HD",
-    "url": "https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8",
+    "group": "Indian Bangla",
     "logo": "",
-    "group": "Indian Bangla"
+    "url": "https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8"
   },
   {
     "name": "Rongeen TV",
-    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8",
+    "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_rongeen_tv.png",
-    "group": "Bangla"
+    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Sananda Tv",
-    "url": "http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8",
+    "group": "Entertainment",
     "logo": "",
-    "group": "Entertainment"
+    "url": "http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Action Hollywood Movies",
-    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8",
+    "group": "Movies",
     "logo": "",
-    "group": "Movies"
+    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8"
   },
   {
     "name": "TBS",
-    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+    "group": "Entertainment",
     "logo": "",
-    "group": "Entertainment"
+    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8"
   },
   {
     "name": "Duronto TV",
-    "url": "https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8",
+    "group": "Cartoon",
     "logo": "",
-    "group": "Cartoon"
+    "url": "https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8"
   },
   {
     "name": "Star Sports 1 Hindi",
-    "url": "https://starsportshindiii.pages.dev/720p.m3u8",
+    "group": "Sports",
     "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-sports-1-hindi.png",
-    "group": "Sports"
+    "url": "https://starsportshindiii.pages.dev/720p.m3u8"
   },
   {
     "name": "Willow Sports",
-    "url": "https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8",
+    "group": "Sports",
     "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/WillowSports.png",
-    "group": "Sports"
+    "url": "https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8"
   },
   {
     "name": "Movie Bangla",
@@ -3102,18 +3066,6 @@
     "url": "https://playztv-apps.pages.dev/independent-tv/index.m3u8"
   },
   {
-    "name": "Cricbuzz HD",
-    "group": "Sports",
-    "logo": "",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8"
-  },
-  {
-    "name": "Star Sports 2 HD",
-    "group": "Sports",
-    "logo": "",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-  },
-  {
     "name": "Rupasi Bangla (720p)",
     "group": "Entertainment",
     "logo": "https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540",
@@ -3208,5 +3160,299 @@
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nk_tv_bangla.png",
     "url": "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8"
+  },
+  {
+    "name": "beIN Sports 1 France",
+    "group": "Sports",
+    "logo": "",
+    "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+  },
+  {
+    "name": "CBS Sports Golazo Network",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+  },
+  {
+    "name": "Premier Sports 2",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+  },
+  {
+    "name": "Premier Sports",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+  },
+  {
+    "name": "Fox Sports HD",
+    "group": "Sports",
+    "logo": "",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
+  },
+  {
+    "name": "Arena Sport 1",
+    "group": "Sports",
+    "logo": "",
+    "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
+  },
+  {
+    "name": "Rajdhani TV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8"
+  },
+  {
+    "name": "Rajdhani TV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+  },
+  {
+    "name": "BTV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8"
+  },
+  {
+    "name": "Channel i",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_i.png",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Independent TV",
+    "group": "News",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Independent_Television_Logo.svg/330px-Independent_Television_Logo.svg.png",
+    "url": "https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8"
+  },
+  {
+    "name": "RTV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
+  },
+  {
+    "name": "ZB Cartoon HD",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+  },
+  {
+    "name": "Zee Cinema",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+  },
+  {
+    "name": "Sananda Tv",
+    "group": "Entertainment",
+    "logo": "",
+    "url": "https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8"
+  },
+  {
+    "name": "Enter TV",
+    "group": "Entertainment",
+    "logo": "",
+    "url": "https://live1.entertv.com.bd/entertv/index.fmp4.m3u8"
+  },
+  {
+    "name": "Ten Sports",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://live.incableinternet.com/ten-sports/master.m3u8"
+  },
+  {
+    "name": "Ten Sports",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+  },
+  {
+    "name": "Discovery Science",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8"
+  },
+  {
+    "name": "A Sports",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/a-sports-65a3e1d8fd.png",
+    "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8"
+  },
+  {
+    "name": "A Sports",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/a-sports-65a3e1d8fd.png",
+    "url": "https://playztv-apps.pages.dev/a-sports/index.m3u8"
+  },
+  {
+    "name": "A Spor",
+    "group": "Sports",
+    "logo": "https://i.imgur.com/ZhkZzLf.png",
+    "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8"
+  },
+  {
+    "name": "Fox Sports",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
+  },
+  {
+    "name": "RTV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
+    "url": "https://tvsen5.aynaott.com/RtvHD/index.m3u8"
+  },
+  {
+    "name": "Islam Bangla",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Channel 16",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_16.png",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "আয়না টিভি",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Enter TV",
+    "group": "Entertainment",
+    "logo": "",
+    "url": "https://live1.entertv.com.bd/entertv/index.m3u8"
+  },
+  {
+    "name": "NEWS21",
+    "group": "News",
+    "logo": "",
+    "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+  },
+  {
+    "name": "বিশ্ববাংলা 24",
+    "group": "News",
+    "logo": "",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Amar Bangla",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8"
+  },
+  {
+    "name": "Enter 10 Bangla",
+    "group": "Indian Bangla",
+    "logo": "https://i.postimg.cc/J0QXn2jh/20240823_020641.png",
+    "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8"
+  },
+  {
+    "name": "Real Madrid TV",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
+  },
+  {
+    "name": "Willow Sports",
+    "group": "Sports",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/WillowSports.png",
+    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
+  },
+  {
+    "name": "Goldmines Movies",
+    "group": "Movies",
+    "logo": "https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540",
+    "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8"
+  },
+  {
+    "name": "MTV HD",
+    "group": "Music",
+    "logo": "",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "HBO MOVIE",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8"
+  },
+  {
+    "name": "My Time English",
+    "group": "Entertainment",
+    "logo": "",
+    "url": "https://mytime-tcl.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Madina live",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8"
+  },
+  {
+    "name": "Peace TV Bangla",
+    "group": "Bangla",
+    "logo": "https://i.imgur.com/1ztVXUi.png",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Sangeet Bangla",
+    "group": "Bangla",
+    "logo": "https://i.postimg.cc/wx4t1dDc/images-(1).jpg",
+    "url": "https://cdn.pishow.tv/ott/live/1143/1143_0.m3u8"
+  },
+  {
+    "name": "9XM",
+    "group": "Music",
+    "logo": "https://i.postimg.cc/SRKS6TwR/20240823_022008.png",
+    "url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8"
+  },
+  {
+    "name": "e24 Music",
+    "group": "Music",
+    "logo": "",
+    "url": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8"
+  },
+  {
+    "name": "ZOOM MUSIC",
+    "group": "Music",
+    "logo": "",
+    "url": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8"
+  },
+  {
+    "name": "Disney Channel",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8"
+  },
+  {
+    "name": "Tiny PoP",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/480p/index.m3u8"
+  },
+  {
+    "name": "English Music",
+    "group": "Music",
+    "logo": "",
+    "url": "https://d2n3779oy6efpi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5rxuagztow0k3/playlist.m3u8"
+  },
+  {
+    "name": "Animal Planet",
+    "group": "Documentary",
+    "logo": "",
+    "url": "http://27.124.71.27/Animal_Planet/index.m3u8"
+  },
+  {
+    "name": "Nick Bangla",
+    "group": "Kids",
+    "logo": "",
+    "url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
   }
 ]
