@@ -1,4 +1,18 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe8327d4681b4a73c83be9fe087b30721.png!w80" group-title="Live Event",Shanghai Shenhua vs Vikingur Reykjavik Live
+https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ix489dc47g&s=1kskkk7yht13zvcru2k59
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F539c489a7bd94dd9d785308fd0f0a6b9.png!w80" group-title="Live Event",Machida vs CLB Tampines Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15izjm5mie76&s=780pwvknpo26iggc4plux
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe5f515e5720cd281a1a53ce2950992b1.png!w80" group-title="Live Event",CLB Adelaide United vs Pathum United Live
+https://teleghor.online/api/events/proxy.m3u8?m=edq09ilv801aeqx&s=29o2w1gi6z01gx0l6sgmz8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa17724405028a3e21a2a2372736aa757.png!w80" group-title="Live Event",Lion City vs Wofoo Tai Po Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwr50xfrkv&s=2ejlp6iu3q01h6rliua2o6
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F47751f681935a504ad45c35e813c6baf.png!w80" group-title="Live Event",Ispe FC vs Shan United Live
+https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iv2961igk9&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcbd5d35d354519a981a2a97f5c41bcbb.png!w80" group-title="Live Event",PSBS Biak Numfor vs Kendal Tornado FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82495be76&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F78dd333913352de8fc4e8b0834636245.png!w80" group-title="Live Event",CLB Pakhtakor vs CLB Sogdiana Jizak Live
+https://teleghor.online/api/events/proxy.m3u8?m=63kv9igxwmjbx7e&s=9jcl8fypkfbgvpx29aki
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png" group-title="Bangla",Asian TV
