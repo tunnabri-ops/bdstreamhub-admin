@@ -1,41 +1,5 @@
 [
   {
-    "name": "Boca Juniors vs Platense Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ir39xwtgk2&s=fou7i4sfc01wwcc6ngra"
-  },
-  {
-    "name": "Boca Juniors vs Platense Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ir39xwtgk2&s=eknmvm1vkr10lf6kvy32x"
-  },
-  {
-    "name": "New England Revolution vs Philadelphia Union Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dd59aokr&s=1u567suc62d2bvbonpg27n"
-  },
-  {
-    "name": "New England Revolution vs Philadelphia Union Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dd59aokr&s=cp3en7yt401ri7k2usss"
-  },
-  {
-    "name": "Once Caldas vs Medellin Independiente Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffb060f70150fe2b52fba8aa026a930c4e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijn8pzhlkn&s=780pwvknpo26iggc4plux"
-  },
-  {
-    "name": "Once Caldas vs Medellin Independiente Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffb060f70150fe2b52fba8aa026a930c4e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijn8pzhlkn&s=26gv30elf62i37sqz5c91"
-  },
-  {
     "name": "Santos vs Botafogo RJ Live",
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0840bace9b911b3f0dbadb710ea20316.png!w80",
@@ -1260,12 +1224,6 @@
     "url": "https://tvsen6.aynaott.com/nfl/index.m3u8"
   },
   {
-    "name": "Oman Sports TV HD",
-    "group": "Sports",
-    "logo": "",
-    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
-  },
-  {
     "name": "PGA Tour",
     "group": "Sports",
     "logo": "https://i.imgur.com/J0TY9dG.png",
@@ -2082,12 +2040,6 @@
     "url": "https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8"
   },
   {
-    "name": "Zillar Barta",
-    "group": "Bangla News",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_zillar_barta.png",
-    "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8"
-  },
-  {
     "name": "iON TV",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ion_tv.png",
@@ -2676,12 +2628,6 @@
     "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8"
   },
   {
-    "name": "Awaaz India",
-    "group": "News",
-    "logo": "https://s3.aynaott.com/storage/6f17785db48e7b5fb68b7d441ad3ad10",
-    "url": "http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8"
-  },
-  {
     "name": "Bein Sports 1",
     "group": "Sports",
     "logo": "",
@@ -3210,12 +3156,6 @@
     "url": "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8"
   },
   {
-    "name": "beIN Sports 1 France",
-    "group": "Sports",
-    "logo": "",
-    "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-  },
-  {
     "name": "CBS Sports Golazo Network",
     "group": "Sports",
     "logo": "",
@@ -3280,12 +3220,6 @@
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
     "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
-  },
-  {
-    "name": "ZB Cartoon HD",
-    "group": "Cartoon",
-    "logo": "",
-    "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
   },
   {
     "name": "Zee Cinema",
@@ -3378,12 +3312,6 @@
     "url": "https://live1.entertv.com.bd/entertv/index.m3u8"
   },
   {
-    "name": "NEWS21",
-    "group": "News",
-    "logo": "",
-    "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
-  },
-  {
     "name": "বিশ্ববাংলা 24",
     "group": "News",
     "logo": "",
@@ -3400,12 +3328,6 @@
     "group": "Indian Bangla",
     "logo": "https://i.postimg.cc/J0QXn2jh/20240823_020641.png",
     "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8"
-  },
-  {
-    "name": "Real Madrid TV",
-    "group": "Sports",
-    "logo": "",
-    "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
   },
   {
     "name": "Willow Sports",
@@ -3442,12 +3364,6 @@
     "group": "Religious",
     "logo": "",
     "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8"
-  },
-  {
-    "name": "Peace TV Bangla",
-    "group": "Bangla",
-    "logo": "https://i.imgur.com/1ztVXUi.png",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Sangeet Bangla",
@@ -3502,5 +3418,569 @@
     "group": "Kids",
     "logo": "",
     "url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
+  },
+  {
+    "name": "Mr Bean Animated",
+    "group": "Cartoon",
+    "logo": "https://i.ibb.co.com/XfqV4B56/png-transparent-mr-bean-illustration-youtube-coloring-book-character-cartoon-mr-bean-television-chil.png",
+    "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b6780016ed5f3e507f88b85fae6b53c4d60b9677218dfbc0653f2c5c09975559e3f35faa9daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af65392e054c12149cd4ef0898a8d2c3e370b12714c2da749b05f8/152/1280x720_3329040/index.m3u8"
+  },
+  {
+    "name": "Mr Bean Animated",
+    "group": "Cartoon",
+    "logo": "https://i.ibb.co.com/XfqV4B56/png-transparent-mr-bean-illustration-youtube-coloring-book-character-cartoon-mr-bean-television-chil.png",
+    "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b6780016ed5f3e507f88b85fae6b53c4d60b9677218dfbc0653f2c5c09975559e3f35faa9daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af65392e054c12149cd4ef0898a8d2c3e370b12714c2da749b05f8/152/1920x1080_6046040/index.m3u8"
+  },
+  {
+    "name": "Action Hollywood",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b47a034ab95137547f88b85fae6b53c4d60b96777f8effc0373f74080bcc5908e7a15aa79daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae62349c8494743a840a05b32a82193751b1e3f31e26c3f840b3/68/1280x720_2657600/index.m3u8"
+  },
+  {
+    "name": "Action Hollywood",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b47a034ab95137547f88b85fae6b53c4d60b96777f8effc0373f74080bcc5908e7a15aa79daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae62349c8494743a840a05b32a82193751b1e3f31e26c3f840b3/68/1920x1080_4716800/index.m3u8"
+  },
+  {
+    "name": "Action Hollywood Movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b6295740bc5f37037f88b85fae6b53c4d60b962d2cdafec034682e5a5b9e0e5de3a25daa9daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af653d25054c60179cd4ef1af70e10a5a55c5e6218af7911535847/119/1280x720_2657600/index.m3u8"
+  },
+  {
+    "name": "Action Hollywood Movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b6295740bc5f37037f88b85fae6b53c4d60b962d2cdafec034682e5a5b9e0e5de3a25daa9daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af653d25054c60179cd4ef1af70e10a5a55c5e6218af7911535847/119/1920x1080_4716800/index.m3u8"
+  },
+  {
+    "name": "Toon Goggles",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8"
+  },
+  {
+    "name": "Toon Goggles",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779e67d5d12bf5e3c507f88b85fa96b53c4d60b96767f8dafc037687d095bcc5c55b1f10fa39daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af653a24054c55159cd4efa6bad071141224a07a3cf4dfee40518f/168/1280x720_3071200/index.m3u8"
+  },
+  {
+    "name": "News18 Bangla News",
+    "group": "News",
+    "logo": "",
+    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b0205246b05e6d507f88b85fae6b53c4d60b96772ddfaec0633b75090a9f555bb0a05af09daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af65392a054c26149cd4efba0bd56dbd853c3ddb50f381351eccd3/156/1280x720_1599000/index.m3u8"
+  },
+  {
+    "name": "News18 Bangla News",
+    "group": "News",
+    "logo": "",
+    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b0205246b05e6d507f88b85fae6b53c4d60b96772ddfaec0633b75090a9f555bb0a05af09daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566af65392a054c26149cd4efba0bd56dbd853c3ddb50f381351eccd3/156/1920x1080_2790000/index.m3u8"
+  },
+  {
+    "name": "TV9 Bangla",
+    "group": "News",
+    "logo": "https://i.postimg.cc/85L5cGqH/Tv9bangla.webp",
+    "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b07b5c11be586a537f88b85fae6b53c4d60b967620dffec0653f29590d985f09b0f25aab9daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae6c399c848f773a840adb7da9ff2ae80c04c297588bc2dfabdb/85/1280x720_3000800/index.m3u8"
+  },
+  {
+    "name": "TV9 Bangla",
+    "group": "News",
+    "logo": "https://i.postimg.cc/85L5cGqH/Tv9bangla.webp",
+    "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b07b5c11be586a537f88b85fae6b53c4d60b967620dffec0653f29590d985f09b0f25aab9daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae6c399c848f773a840adb7da9ff2ae80c04c297588bc2dfabdb/85/1920x1080_5060000/index.m3u8"
+  },
+  {
+    "name": "GREAT! movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b62a064bb15f3c057f88b85fae6b53c4d60b96762f89fbc0653f7e580d9c0c08b1a356a19daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae60399c84b2743a840a6a04001a23b8c3820c2c1b34cecbd98b/45/1280x720_3329040/index.m3u8"
+  },
+  {
+    "name": "GREAT! movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779b62a064bb15f3c057f88b85fae6b53c4d60b96762f89fbc0653f7e580d9c0c08b1a356a19daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae60399c84b2743a840a6a04001a23b8c3820c2c1b34cecbd98b/45/1920x1080_5903040/index.m3u8"
+  },
+  {
+    "name": "Channel S",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+  },
+  {
+    "name": "Discovery Pakistan",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8"
+  },
+  {
+    "name": "Channel 1 TV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Adventure Earth",
+    "group": "Documentary",
+    "logo": "https://imglink.cc/cdn/eEZmseF3Tb.jpg",
+    "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/1200.m3u8"
+  },
+  {
+    "name": "Adventure Earth",
+    "group": "Documentary",
+    "logo": "https://imglink.cc/cdn/eEZmseF3Tb.jpg",
+    "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/3000.m3u8"
+  },
+  {
+    "name": "Boishakhi TV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png",
+    "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
+  },
+  {
+    "name": "Baby Shark TV",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/f5b3f191-58b1-4a6f-981f-4a6434b0c9b6/0.m3u8"
+  },
+  {
+    "name": "Baby Shark TV",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/f5b3f191-58b1-4a6f-981f-4a6434b0c9b6/1.m3u8"
+  },
+  {
+    "name": "9XM",
+    "group": "Music",
+    "logo": "https://i.postimg.cc/SRKS6TwR/20240823_022008.png",
+    "url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/619eeb9a-4a51-4bfa-bf98-ada8d5afd7dc/1.m3u8"
+  },
+  {
+    "name": "ETV Music",
+    "group": "Music",
+    "logo": "",
+    "url": "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/360p-cc/index.m3u8"
+  },
+  {
+    "name": "Epic Kids Digital",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/379a5498-41dd-401e-99f2-b8b9f53cda32/0.m3u8"
+  },
+  {
+    "name": "Al Quran Al Kareem TV",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/saudi_quran-avc1_249984=1-mp4a_145600_ara=3.m3u8"
+  },
+  {
+    "name": "Al Quran Al Kareem TV",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/saudi_quran-avc1_600000=2-mp4a_145600_ara=3.m3u8"
+  },
+  {
+    "name": "24 Hour Free Movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145/variant/22099472.m3u8"
+  },
+  {
+    "name": "History & Warfare Now",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now1080.m3u8"
+  },
+  {
+    "name": "History & Warfare Now",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now360.m3u8"
+  },
+  {
+    "name": "Zee Bangla HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_bangla.png",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8"
+  },
+  {
+    "name": "PTC Music",
+    "group": "Music",
+    "logo": "https://i.postimg.cc/NFKqPkBP/image.png",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_1.m3u8"
+  },
+  {
+    "name": "PTC Music",
+    "group": "Music",
+    "logo": "https://i.postimg.cc/NFKqPkBP/image.png",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_5.m3u8"
+  },
+  {
+    "name": "Alone By History",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261013T134051.m3u8"
+  },
+  {
+    "name": "Alone By History",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261013T134051.m3u8"
+  },
+  {
+    "name": "Shubh Cinema TV",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_8.m3u8"
+  },
+  {
+    "name": "Toon Goggles Junior",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://d3i6upqaqzosi1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/ab4bae32-7abf-42c7-be1c-bd459fdc7a05/0.m3u8"
+  },
+  {
+    "name": "Toon Goggles Junior",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://d3i6upqaqzosi1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/tg/jr_us/tg_jr_us.m3u8"
+  },
+  {
+    "name": "DD News",
+    "group": "News",
+    "logo": "",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index_5.m3u8"
+  },
+  {
+    "name": "DD Sports",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8"
+  },
+  {
+    "name": "DD Sports",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_7.m3u8"
+  },
+  {
+    "name": "Sports First TV",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409/variant/22100007.m3u8"
+  },
+  {
+    "name": "Colors",
+    "group": "Indian",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/colors-in.png",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Colors",
+    "group": "Indian",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/colors-in.png",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b896000.m3u8"
+  },
+  {
+    "name": "beIN Sports XTRA Español",
+    "group": "Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol360.m3u8"
+  },
+  {
+    "name": "beIN Sports XTRA Español",
+    "group": "Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanolwebvtt.m3u8"
+  },
+  {
+    "name": "Moonbug Kids",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/c8471640-f429-44ee-b81f-fc9322c1d615/0.m3u8"
+  },
+  {
+    "name": "Moonbug Kids",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/c8471640-f429-44ee-b81f-fc9322c1d615/3.m3u8"
+  },
+  {
+    "name": "Documentary+ USA",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/e27818a8-23e5-4eac-9236-f6e04392fd03/0.m3u8"
+  },
+  {
+    "name": "Documentary+ USA",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/e27818a8-23e5-4eac-9236-f6e04392fd03/5.m3u8"
+  },
+  {
+    "name": "History Hit",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779e5295c17b90a3a067f88b85fa96b53c4d60b967628d9fec037687a0957ca5d58b7a10aa59daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae623b9c84a8773a840a650cbe3719492f137b8f1d8c2ba7be3e/67/1280x720_3329040/index.m3u8"
+  },
+  {
+    "name": "History Hit",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb573e1e657b6c9098c93878d1f14682a07b3dcb0e6c886470af4a9765d9775884b7e1bfb415aa204cd717d80e0c69484d168b59822966928c01f1152b791473849bb46baac15056ef8d102b28b36a7d00a85f57893a56218ea7495ec779e5295c17b90a3a067f88b85fa96b53c4d60b967628d9fec037687a0957ca5d58b7a10aa59daa676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0fa2b4cf4cebec47c278494b284240b87544b55f6f8dfb06bb5739cc34d090746de54e919d89dad4bd3c771e3511958857f083218a9c1496824a1aa8c85e80a12b361feaeecce497df3dd39775dc061d423646ddead8b5cbc9244cdf60f8cba7c0578d8c913a4cbe6caaf919d5a9020fdc2f6b3345601365755c80ef4da4ed33bd275ad8142730c0d77ac9c54d68f960b633501d5d62cb3797e95d28596c7745288073f5ffb6bcd541566ae623b9c84a8773a840a650cbe3719492f137b8f1d8c2ba7be3e/67/640x360_1057680/index.m3u8"
+  },
+  {
+    "name": "Bhojpuri Cinema",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8"
+  },
+  {
+    "name": "Ekamra Cinema",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://live.ekamraott.com/cynema/cynema/index.m3u8"
+  },
+  {
+    "name": "Enter TV",
+    "group": "Entertainment",
+    "logo": "",
+    "url": "https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Colors Rishtey Americas",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Ekushe TV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
+  },
+  {
+    "name": "Mastiii",
+    "group": "Music",
+    "logo": "",
+    "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Epic Music",
+    "group": "Music",
+    "logo": "https://i.postimg.cc/t47SV77h/image.png",
+    "url": "https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Manoranjan Movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Public Movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Public Music",
+    "group": "Music",
+    "logo": "",
+    "url": "https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Raj Music Telugu",
+    "group": "Music",
+    "logo": "",
+    "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "History",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/History_TV18_Hindi_NW18_MOB-audio_98836_hin=98800-video=301200.m3u8"
+  },
+  {
+    "name": "NDTV NEWS",
+    "group": "News",
+    "logo": "",
+    "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_360p@1.m3u8"
+  },
+  {
+    "name": "NDTV NEWS",
+    "group": "News",
+    "logo": "",
+    "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_720p@3.m3u8"
+  },
+  {
+    "name": "Real Madrid TV",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8"
+  },
+  {
+    "name": "Dios Te Ve Kids",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://s.emisoras.tv:8081/diostevekids/tracks-v1a1/mono.ts.m3u8"
+  },
+  {
+    "name": "SRK Tv",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
+  },
+  {
+    "name": "Punjabi Hits",
+    "group": "Music",
+    "logo": "",
+    "url": "https://stream.ottlive.co.in/punjabihits/tracks-v4/mono.m3u8"
+  },
+  {
+    "name": "Roja Movies",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://stream.rojatv.cloud/rojatv/rojatv/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "B4U Music",
+    "group": "Music",
+    "logo": "",
+    "url": "https://streams.tangotv.in/B4UMUSIC/ORIGIN/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "R Plus Gold",
+    "group": "Music",
+    "logo": "",
+    "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/d21446e61e4f6a1696ebffb7bc5f9469/0.m3u8"
+  },
+  {
+    "name": "R Plus Gold",
+    "group": "Music",
+    "logo": "",
+    "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/d21446e61e4f6a1696ebffb7bc5f9469/2.m3u8"
+  },
+  {
+    "name": "Tabbar Hits",
+    "group": "Music",
+    "logo": "",
+    "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/fb43331fbe6049fc508e229461da8e69/0.m3u8"
+  },
+  {
+    "name": "Wild Earth",
+    "group": "Documentary",
+    "logo": "https://imglink.cc/cdn/eEZmseF3Tb.jpg",
+    "url": "https://wildearth-plex.amagi.tv/masterR432p.m3u8"
+  },
+  {
+    "name": "9X Jalwa",
+    "group": "Music",
+    "logo": "https://i.postimg.cc/BnSQC8xm/unnamed.jpg",
+    "url": "https://wiselp.wiseplayout.com/9X_Jalwa/HD720/HD720.m3u8"
+  },
+  {
+    "name": "9X Jhakaas",
+    "group": "Music",
+    "logo": "https://imglink.cc/cdn/IYDn_LwwiV.png",
+    "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/HD720/HD720.m3u8"
+  },
+  {
+    "name": "9X Tashan",
+    "group": "Music",
+    "logo": "https://imglink.cc/cdn/IYDn_LwwiV.png",
+    "url": "https://wiselp.wiseplayout.com/9X_Tashan/HD720/HD720.m3u8"
+  },
+  {
+    "name": "Jungle Book",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8"
+  },
+  {
+    "name": "JonmoBhumi TV",
+    "group": "Bangla",
+    "logo": "https://i.imgur.com/2snahLk.png",
+    "url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
+  },
+  {
+    "name": "JTBS Classic",
+    "group": "Bangla",
+    "logo": "https://jtbsclassic.dpdns.org/logo.png",
+    "url": "https://jtbsclassic.dpdns.org/live.m3u8"
+  },
+  {
+    "name": "MTA1 World",
+    "group": "Religious",
+    "logo": "https://i.imgur.com/bYiRfAg.png",
+    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8"
+  },
+  {
+    "name": "MTA2 Europe",
+    "group": "Religious",
+    "logo": "https://i.imgur.com/aVts0sz.png",
+    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8"
+  },
+  {
+    "name": "MTA6 Asia",
+    "group": "Religious",
+    "logo": "https://i.imgur.com/nhCNPJI.png",
+    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8"
+  },
+  {
+    "name": "MTA7 Asia",
+    "group": "Religious",
+    "logo": "https://i.imgur.com/3Nl8Tpu.png",
+    "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8"
+  },
+  {
+    "name": "My TV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/my-tv.png",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
+  },
+  {
+    "name": "NAN TV",
+    "group": "News",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
+  },
+  {
+    "name": "R Plus",
+    "group": "Indian Bangla",
+    "logo": "https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1",
+    "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8"
+  },
+  {
+    "name": "Rajdhani TV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+  },
+  {
+    "name": "Sony Aath",
+    "group": "Indian Bangla",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
+    "url": "http://27.124.71.27/Sony_Aath/index.m3u8"
+  },
+  {
+    "name": "Sristi TV",
+    "group": "Entertainment",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png",
+    "url": "https://stream.ottlive.co.in/sristitv/index.m3u8"
+  },
+  {
+    "name": "Tara TV",
+    "group": "News",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png",
+    "url": "https://stream.ottlive.co.in/taratv/index.m3u8"
+  },
+  {
+    "name": "Zodiak TV",
+    "group": "Entertainment",
+    "logo": "https://i.imgur.com/gE166hZ.jpeg",
+    "url": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8"
   }
 ]
