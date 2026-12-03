@@ -1,5 +1,53 @@
 [
   {
+    "name": "Boca Juniors vs Platense Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ir39xwtgk2&s=fou7i4sfc01wwcc6ngra"
+  },
+  {
+    "name": "Boca Juniors vs Platense Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9ed2c4f6adc51975cdbd2a93093e6a43.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ir39xwtgk2&s=eknmvm1vkr10lf6kvy32x"
+  },
+  {
+    "name": "New England Revolution vs Philadelphia Union Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dd59aokr&s=1u567suc62d2bvbonpg27n"
+  },
+  {
+    "name": "New England Revolution vs Philadelphia Union Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dd59aokr&s=cp3en7yt401ri7k2usss"
+  },
+  {
+    "name": "Once Caldas vs Medellin Independiente Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffb060f70150fe2b52fba8aa026a930c4e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijn8pzhlkn&s=780pwvknpo26iggc4plux"
+  },
+  {
+    "name": "Once Caldas vs Medellin Independiente Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffb060f70150fe2b52fba8aa026a930c4e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijn8pzhlkn&s=26gv30elf62i37sqz5c91"
+  },
+  {
+    "name": "Santos vs Botafogo RJ Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0840bace9b911b3f0dbadb710ea20316.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixzrela47g&s=13fh4g6htmjxrohkskn18"
+  },
+  {
+    "name": "Santos vs Botafogo RJ Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0840bace9b911b3f0dbadb710ea20316.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixzrela47g&s=a6tzupt4k1ilfwqqx8tvv"
+  },
+  {
     "name": "Ananda TV",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
