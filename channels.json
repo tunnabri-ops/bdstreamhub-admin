@@ -1,17 +1,5 @@
 [
   {
-    "name": "San Jose Earthquakes vs Houston Dynamo Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7079d708b4e391c0c26b20da7b2fb32c.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5yym8cm7x&s=13fh4g6htmjxrohkskn18"
-  },
-  {
-    "name": "San Jose Earthquakes vs Houston Dynamo Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7079d708b4e391c0c26b20da7b2fb32c.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5yym8cm7x&s=a6tzupt4k11lfwqqx8tvv"
-  },
-  {
     "name": "Ananda TV",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
