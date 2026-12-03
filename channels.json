@@ -1,39 +1,15 @@
 [
   {
-    "name": "Toluca vs Cruz Azul Live",
+    "name": "San Jose Earthquakes vs Houston Dynamo Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F725ccd5793be6b4f8dd917170dd17d04.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxx68cv75&s=29o2w1gi6z01gx0l6sgmz8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7079d708b4e391c0c26b20da7b2fb32c.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5yym8cm7x&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "Toluca vs Cruz Azul Live",
+    "name": "San Jose Earthquakes vs Houston Dynamo Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F725ccd5793be6b4f8dd917170dd17d04.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxx68cv75&s=l53q3kczp09sxahxa40n"
-  },
-  {
-    "name": "St. Louis City vs Los Angeles FC Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8adf954bc3f72a6287b83d3b946b7d0b.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763ipdd3lbo7r&s=fou7i4sfc01wwcc6ngra"
-  },
-  {
-    "name": "St. Louis City vs Los Angeles FC Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8adf954bc3f72a6287b83d3b946b7d0b.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763ipdd3lbo7r&s=eknmvm1vkr10lf6kvy32x"
-  },
-  {
-    "name": "Atletico Nacional vs Santa Fe Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4ee24366d09a9239bb2c4207a5008111.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirzomnsv75&s=9jcl8fypkfbgvpx29aki"
-  },
-  {
-    "name": "Atletico Nacional vs Santa Fe Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4ee24366d09a9239bb2c4207a5008111.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirzomnsv75&s=7jpsvc1ry2plkdk3oo23"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7079d708b4e391c0c26b20da7b2fb32c.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5yym8cm7x&s=a6tzupt4k11lfwqqx8tvv"
   },
   {
     "name": "Ananda TV",
