@@ -1,6 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0840bace9b911b3f0dbadb710ea20316.png!w80" group-title="Live Event",Santos vs Botafogo RJ Live
-https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixzrela47g&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F725ccd5793be6b4f8dd917170dd17d04.png!w80" group-title="Live Event",Toluca vs Cruz Azul Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxx68cv75&s=29o2w1gi6z01gx0l6sgmz8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8adf954bc3f72a6287b83d3b946b7d0b.png!w80" group-title="Live Event",St. Louis City vs Los Angeles FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763ipdd3lbo7r&s=fou7i4sfc01wwcc6ngra
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4ee24366d09a9239bb2c4207a5008111.png!w80" group-title="Live Event",Atletico Nacional vs Santa Fe Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegirzomnsv75&s=9jcl8fypkfbgvpx29aki
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png" group-title="Bangla",Asian TV
