@@ -1,12 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F440da1fad5d16ada9a9742bf5d14c98e.png!w80" group-title="Live Event",Al-Taawoun vs Abha Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pjiowmj8uy7j&s=1u567suc62d2bvbonpg27n
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F775bc655c77d679c193f1982dac04668.png!w80" group-title="Live Event",Ý U17 vs Bỉ U17 Live
 https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5y3pzfm7x&s=29xe8m7v9rg37mfagaz9t
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Faf47207f36a49c89502312138e54f6a7.png!w80" group-title="Live Event",Al Shamal vs Al Arabi Live
 https://teleghor.online/api/events/proxy.m3u8?m=jr7owiy6543ugq0&s=qshuq0lxswi4d2n8wbqv
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0c383e8deecbd58d5cbdfd324132b91f.png!w80" group-title="Live Event",Croatia U17 vs Argentina U17 Live
 https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28965hxq3&s=1vacrh12ua21ht0go4p9fq
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5a15fbeafbace6653cf789b2a252615f.png!w80" group-title="Live Event",CLB Eyupspor vs Musspor Live
-https://teleghor.online/api/events/proxy.m3u8?m=34kgmig2g4nseko&s=9jcl8fypkfbgvpx29aki
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda5a07224920e4856d3b14e7e1a86741.png!w80" group-title="Live Event",Al Wahda vs Al Wasl Live
 https://teleghor.online/api/events/proxy.m3u8?m=vrqwni01dxlt4qn&s=1kskkk7yht13zvcru2k59
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
