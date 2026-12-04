@@ -1,27 +1,99 @@
 [
   {
-    "name": "CLB Tokyo vs Kawasaki Frontale Live",
+    "name": "Thành phố Hồ Chí Minh vs Nam Định Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F333df39860930a21cf72b4e9664723ab.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8ry2fgq0&s=13fh4g6htmjxrohkskn18"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi0pwr0tgqo&s=cnagvx712etc009uvapa"
   },
   {
-    "name": "CLB Tokyo vs Kawasaki Frontale Live",
+    "name": "Thành phố Hồ Chí Minh vs Nam Định Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F333df39860930a21cf72b4e9664723ab.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8ry2fgq0&s=a6tzupt4k11lfwqqx8tvv"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi0pwr0tgqo&s=juzq0s018x1kqs7rx5fx3"
   },
   {
-    "name": "Slavia Sofia vs Botev Vratsa Live",
+    "name": "Rayong FC vs Sukhothai Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe087c9b939975c0cb726253fc3c3e418.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzm80tokr&s=1dexvozoblcja1apg5mwh"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe968db5c732912f533c10dd5eb9da8fd.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8wo4ls879&s=1msg8ehthyr18bnw5wbp1k"
   },
   {
-    "name": "Slavia Sofia vs Botev Vratsa Live",
+    "name": "Rayong FC vs Sukhothai Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe087c9b939975c0cb726253fc3c3e418.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzm80tokr&s=gzy9iv3jf4thcnftvkmf"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe968db5c732912f533c10dd5eb9da8fd.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8wo4ls879&s=1bv7otsfvfpelptyo6jsc"
+  },
+  {
+    "name": "Odisha vs Bengaluru Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a4ee95c786c21ca8d55cc3e01bae44f.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imx0jli9ko&s=1kskkk7yht13zvcru2k59"
+  },
+  {
+    "name": "Odisha vs Bengaluru Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a4ee95c786c21ca8d55cc3e01bae44f.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imx0jli9ko&s=a1gmyfzoe61g1ufjpki95"
+  },
+  {
+    "name": "Dewa United FC vs CLB Madura United Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F76db1148a0e8a7c8e98ab05814cab691.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3w4oxtxq3&s=2ejlp6iu3q01h6rliua2o6"
+  },
+  {
+    "name": "Dewa United FC vs CLB Madura United Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F76db1148a0e8a7c8e98ab05814cab691.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3w4oxtxq3&s=6mql5ht8tgo0j914825s"
+  },
+  {
+    "name": "Bhayangkara Solo vs Persija Jakarta Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F837cf9a178940067578b7343018e003a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4g2ypi47e&s=qshuq0lxswi4d2n8wbqv"
+  },
+  {
+    "name": "Bhayangkara Solo vs Persija Jakarta Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F837cf9a178940067578b7343018e003a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4g2ypi47e&s=27nj402uuwh281a6ycin4u"
+  },
+  {
+    "name": "NEOM Sports Club vs Al Kholood Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe5516d35314acec9169f33834a199842.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owipg8r8tgq0&s=1ayix11w86e1we5oej7wqr"
+  },
+  {
+    "name": "NEOM Sports Club vs Al Kholood Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe5516d35314acec9169f33834a199842.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owipg8r8tgq0&s=2e1043dyn0s2fmw9dd5v6e"
+  },
+  {
+    "name": "Al-Shahaniya vs CLB Al Gharafa Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7e9f03a408f176192cac0fbe6185f2d6.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i2ze03ixq3&s=1vacrh12ua21ht0go4p9fq"
+  },
+  {
+    "name": "Al-Shahaniya vs CLB Al Gharafa Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7e9f03a408f176192cac0fbe6185f2d6.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i2ze03ixq3&s=13h2gux66v81jzdlmqlrex"
+  },
+  {
+    "name": "Mali U17 vs Venezuela U17 Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a94eea42ecd117d87eb79c61bdd656e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni08voet4qn&s=c5h6n7hmuiyztnl7o3v1"
+  },
+  {
+    "name": "Mali U17 vs Venezuela U17 Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a94eea42ecd117d87eb79c61bdd656e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni08voet4qn&s=1vzgbgtkh9q2f8e4avqvjc"
   },
   {
     "name": "Ananda TV",
