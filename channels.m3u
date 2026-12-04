@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1ea0a2833b7bf21e2da0c39c41ba4647.png!w80" group-title="Live Event",Estrella Roja vs Real Espana Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2di3oom3iz73&s=29o2w1gi6z01gx0l6sgmz8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 
