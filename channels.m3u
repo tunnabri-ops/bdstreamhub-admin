@@ -1,16 +1,10 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F333df39860930a21cf72b4e9664723ab.png!w80" group-title="Live Event",CLB Tokyo vs Kawasaki Frontale Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8ry2fgq0&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F09fe2ecf88f68970da755f8655d5da8a.png!w80" group-title="Live Event",Bali United vs PSM Makassar Live
-https://teleghor.online/api/events/proxy.m3u8?m=jr7owip09djbgq0&s=1zm2125s5m2qr9ve1215f
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc80d70c62b8f67dd121a1be0d574bfd5.png!w80" group-title="Live Event",CLB Persik Kediri vs Adhyaksa FC Banten Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi182ootm7x&s=29o2w1gi6z01gx0l6sgmz8
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6dff2291fe2e822de2e8068a182c4759.jpg!w80" group-title="Live Event",Preston Lions vs Sydney Utd Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763ipddgdho7r&s=fou7i4sfc01wwcc6ngra
-
-
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe087c9b939975c0cb726253fc3c3e418.png!w80" group-title="Live Event",Slavia Sofia vs Botev Vratsa Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzm80tokr&s=1dexvozoblcja1apg5mwh
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
