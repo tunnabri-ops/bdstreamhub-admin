@@ -1,123 +1,39 @@
 [
   {
-    "name": "Al Ahli SC vs Al Faisaly Harmah Live",
+    "name": "Al-Nassr vs Al Qadisiya Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa0a227a6100628d3213e1fc321acd4f2.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96i32rx6f1kn&s=1ayix11w86e1we5oej7wqr"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4ygv4uwql&s=1zm2125s5m2qr9ve1215f"
   },
   {
-    "name": "Al Ahli SC vs Al Faisaly Harmah Live",
+    "name": "Al-Nassr vs Al Qadisiya Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa0a227a6100628d3213e1fc321acd4f2.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96i32rx6f1kn&s=2e1043dyn0s2fmw9dd5v6e"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4ygv4uwql&s=8xrov7p5y5223p5lehjjf"
   },
   {
-    "name": "CLB Pardubice vs Slavia Prague Live",
+    "name": "Molde vs Viking FK Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb966ea6b6184429edfadc0d8b18781e6.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwv20rfrkv&s=1u567suc62d2bvbonpg27n"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd33c046e5f96387c208d1fa63a9a918a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9igo9vnbx7e&s=1u567suc62d2bvbonpg27n"
   },
   {
-    "name": "CLB Pardubice vs Slavia Prague Live",
+    "name": "Molde vs Viking FK Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb966ea6b6184429edfadc0d8b18781e6.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwv20rfrkv&s=cp3en7yt401ri7k2usss"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd33c046e5f96387c208d1fa63a9a918a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9igo9vnbx7e&s=cp3en7yt401ri7k2usss"
   },
   {
-    "name": "Serbia U17 vs Pháp U17 Live",
+    "name": "Energie Cottbus vs VfL Osnabruck Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F059bbd8df7767d3bc7829e3735c221e2.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi4dl15bgqo&s=2ejlp6iu3q01h6rliua2o6"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3623712f3a18880ded3e0a4034b31525.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwvjjjbrkv&s=1c1lijvvmfr17haw20o3cy"
   },
   {
-    "name": "Serbia U17 vs Pháp U17 Live",
+    "name": "Energie Cottbus vs VfL Osnabruck Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F059bbd8df7767d3bc7829e3735c221e2.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi4dl15bgqo&s=6mql5ht8tgo0j914825s"
-  },
-  {
-    "name": "AS Roma U19 vs Bologna U19 Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F261520ec471d97c80855e6fb3eb03aea.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilzwyyteqx&s=fou7i4sfc01wwcc6ngra"
-  },
-  {
-    "name": "AS Roma U19 vs Bologna U19 Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F261520ec471d97c80855e6fb3eb03aea.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilzwyyteqx&s=eknmvm1vkr10lf6kvy32x"
-  },
-  {
-    "name": "Al Nasr Dubai vs CLB Al Ahli Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2011473c10a119e01f2085bb836b62b2.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763ipnz1lbo7r&s=qshuq0lxswi4d2n8wbqv"
-  },
-  {
-    "name": "Al Nasr Dubai vs CLB Al Ahli Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2011473c10a119e01f2085bb836b62b2.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763ipnz1lbo7r&s=27nj402uuwh281a6ycin4u"
-  },
-  {
-    "name": "Al Sailiya vs Al Duhail Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6b3994cecbf1c9c1fc4e1eb2ee01a6cf.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i3eoz3f47e&s=1adzv8xi3llfuoa84ampo"
-  },
-  {
-    "name": "Al Sailiya vs Al Duhail Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6b3994cecbf1c9c1fc4e1eb2ee01a6cf.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i3eoz3f47e&s=2165sk77woscjvk8xg3za"
-  },
-  {
-    "name": "Câu lạc bộ bóng đá Shakhtar Donetsk vs Kryvbas Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F141bcf6ab6d0bc7b8c67dc5eeb9f347d.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4z448u47e&s=y54mq4cpz6263plzg7gzq"
-  },
-  {
-    "name": "Câu lạc bộ bóng đá Shakhtar Donetsk vs Kryvbas Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F141bcf6ab6d0bc7b8c67dc5eeb9f347d.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4z448u47e&s=t8vd0c3woaxjvsr8l4y7"
-  },
-  {
-    "name": "Nhật Bản U17 vs Colombia U17 Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0437356503a22e50b9e8aa76145c7f71.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmli9zpxdirkv&s=1vacrh12ua21ht0go4p9fq"
-  },
-  {
-    "name": "Nhật Bản U17 vs Colombia U17 Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0437356503a22e50b9e8aa76145c7f71.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmli9zpxdirkv&s=13h2gux66v81jzdlmqlrex"
-  },
-  {
-    "name": "FK Makhachkala vs CLB Krylya Sovetov Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F26cece8c2572a1d82b90fefc2c71e8ad.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio6n9lteko&s=16ge081ixaa6ifmcy39ja"
-  },
-  {
-    "name": "FK Makhachkala vs CLB Krylya Sovetov Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F26cece8c2572a1d82b90fefc2c71e8ad.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio6n9lteko&s=8a9vq41p679p6yjetik3"
-  },
-  {
-    "name": "Al Qadisiya vs Kazma SC Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3d11cecb1481eca0115803cb63a6ee00.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ij0oglu1kn&s=9jcl8fypkfbgvpx29aki"
-  },
-  {
-    "name": "Al Qadisiya vs Kazma SC Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3d11cecb1481eca0115803cb63a6ee00.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ij0oglu1kn&s=7jpsvc1ry2plkdk3oo23"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3623712f3a18880ded3e0a4034b31525.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwvjjjbrkv&s=1tpz1q668idn9dvu46wm1"
   },
   {
     "name": "Galatasaray vs Rizespor Live",
@@ -130,18 +46,6 @@
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc25f0689a67120aa381d434bbc896050.png!w80",
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio8w8mueko&s=juzq0s018x1kqs7rx5fx3"
-  },
-  {
-    "name": "Zira FK vs Sabah FC Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F78d040926970a0ccc54c3b1f13a6d568.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwe8wrfrkv&s=1kskkk7yht13zvcru2k59"
-  },
-  {
-    "name": "Zira FK vs Sabah FC Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F78d040926970a0ccc54c3b1f13a6d568.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwe8wrfrkv&s=a1gmyfzoe61g1ufjpki95"
   },
   {
     "name": "Ananda TV",
