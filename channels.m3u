@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5c3f819a35454f424d85df5757650f8b.png!w80" group-title="Live Event",Monterrey vs Chivas Guadalajara Live
-https://teleghor.online/api/events/proxy.m3u8?m=jek33imjj2zu9ko&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e2afed22af1c11a0f92af18443ef2fc.png!w80" group-title="Live Event",New Zealand Nữ vs Philippines Nữ Live
-https://teleghor.online/api/events/proxy.m3u8?m=j374oi4d81ocgqo&s=29o2w1gi6z01gx0l6sgmz8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
