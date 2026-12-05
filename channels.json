@@ -1,5 +1,17 @@
 [
  {
+  "name": "U. de Deportes vs Sport Huancayo Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F415e4ed317b0b0a4aea7c8ddc5cdd658.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iyj2eyigk9&s=13fh4g6htmjxrohkskn18"
+ },
+ {
+  "name": "U. de Deportes vs Sport Huancayo Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F415e4ed317b0b0a4aea7c8ddc5cdd658.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iyj2eyigk9&s=a6tzupt4k11lfwqqx8tvv"
+ },
+ {
   "name": "Ananda TV",
   "group": "Bangla",
   "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
