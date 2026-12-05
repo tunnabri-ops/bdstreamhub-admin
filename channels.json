@@ -1,111 +1,15 @@
 [
  {
-  "name": "Brentford vs Manchester City Live",
+  "name": "Palestino vs Everton CD Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F60f1c7788be3148a370dbf59f914abfe.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjiomd1xuy7j&s=1ayix11w86e1we5oej7wqr"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4217fbd9136652e934cb9e88cc462eef.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15izrlx1he76&s=fou7i4sfc01wwcc6ngra"
  },
  {
-  "name": "Brentford vs Manchester City Live",
+  "name": "Palestino vs Everton CD Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F60f1c7788be3148a370dbf59f914abfe.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjiomd1xuy7j&s=1u567suc62d2bvbonpg27n"
- },
- {
-  "name": "FC Barcelona vs Celta Vigo Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff378eb1ea04e53999b89051aa3244de6.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivrnxguokr&s=2ejlp6iu3q01h6rliua2o6"
- },
- {
-  "name": "FC Barcelona vs Celta Vigo Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff378eb1ea04e53999b89051aa3244de6.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivrnxguokr&s=cnagvx712etc009uvapa"
- },
- {
-  "name": "S.S.C. Napoli vs U.S. Lecce Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F37ed13d27edccd30e053167962c02b3a.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yzwdhxq3&s=16ge081ixaa6ifmcy39ja"
- },
- {
-  "name": "S.S.C. Napoli vs U.S. Lecce Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F37ed13d27edccd30e053167962c02b3a.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yzwdhxq3&s=8a9vq41p679p6yjetik3"
- },
- {
-  "name": "AS Monaco vs Angers SCO Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F693af0d277fe3179594695614dce8666.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjiomp50uy7j&s=y54mq4cpz6263plzg7gzq"
- },
- {
-  "name": "AS Monaco vs Angers SCO Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F693af0d277fe3179594695614dce8666.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjiomp50uy7j&s=t8vd0c3woaxjvsr8l4y7"
- },
- {
-  "name": "Paris FC vs Le Mans Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F83a982f8219a768e7cd29d1ac765b199.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8delcgq0&s=qshuq0lxswi4d2n8wbqv"
- },
- {
-  "name": "Paris FC vs Le Mans Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F83a982f8219a768e7cd29d1ac765b199.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8delcgq0&s=27nj402uuwh281a6ycin4u"
- },
- {
-  "name": "RC Strasbourg vs FC Lorient Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F998db478bf7c06d5817bf846987a0d0a.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yo5osxq3&s=c5h6n7hmuiyztnl7o3v1"
- },
- {
-  "name": "RC Strasbourg vs FC Lorient Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F998db478bf7c06d5817bf846987a0d0a.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yo5osxq3&s=1vzgbgtkh9q2f8e4avqvjc"
- },
- {
-  "name": "AZ Alkmaar vs PSV Eindhoven Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe52b745126bbb6bdddc90b91b44413ae.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3ygr8sxq3&s=fou7i4sfc01wwcc6ngra"
- },
- {
-  "name": "AZ Alkmaar vs PSV Eindhoven Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe52b745126bbb6bdddc90b91b44413ae.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3ygr8sxq3&s=eknmvm1vkr10lf6kvy32x"
- },
- {
-  "name": "RC Lens vs Le Havre Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb8c5038ebb0e21b09a72008b7cb6219f.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4gnzzawql&s=1c1lijvvmfr17haw20o3cy"
- },
- {
-  "name": "RC Lens vs Le Havre Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb8c5038ebb0e21b09a72008b7cb6219f.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4gnzzawql&s=1tpz1q668idn9dvu46wm1"
- },
- {
-  "name": "Braga vs Arouca Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1fe75f826dab40e6e89cbe961c7e9116.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio8pd8beko&s=1dexvozoblcja1apg5mwh"
- },
- {
-  "name": "Braga vs Arouca Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1fe75f826dab40e6e89cbe961c7e9116.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio8pd8beko&s=gzy9iv3jf4thcnftvkmf"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4217fbd9136652e934cb9e88cc462eef.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15izrlx1he76&s=eknmvm1vkr10lf6kvy32x"
  },
  {
   "name": "Ananda TV",
