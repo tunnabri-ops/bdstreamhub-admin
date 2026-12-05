@@ -1,12 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff4bd932b7d276a93696f4491f334c932.png!w80" group-title="Live Event",Persijap Jepara vs Arema Malang Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xivl963hokr&s=1dexvozoblcja1apg5mwh
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdf2ae58b9e658494b940b0bd782901b8.png!w80" group-title="Live Event",Hoàng Anh Gia Lai vs Đồng Nai Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763i5g3mpso7r&s=23wu41tsdc4139tqkhk3t6
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd5a6f7b99c55a87b8a47337e7fe64588.png!w80" group-title="Live Event",Akron Togliatti vs Gazovik Orenburg Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zvoxt47e&s=13fh4g6htmjxrohkskn18
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F66b3836d1ca52c4aa07cecac8ae89f35.png!w80" group-title="Live Event",Penang vs Star City Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirzde1sz73&s=zd3sdc2rvt2er3wum8tyo
 
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F65ad5821ea90c2eb91c4c159c6e62745.png!w80" group-title="Live Event",CLB Western Sydney vs CLB Perth Glory Live
 https://teleghor.online/api/events/proxy.m3u8?m=o17pjiow0jjuy7j&s=1msg8ehthyr18bnw5wbp1k
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F66b3836d1ca52c4aa07cecac8ae89f35.png!w80" group-title="Live Event",Penang vs FC nhập cư Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirzde1sz73&s=zd3sdc2rvt2er3wum8tyo
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6793db4ef5830c24f59b143704abadb1.png!w80" group-title="Live Event",Sabah vs Melaka FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=63kv9igp5d8ux7e&s=9jcl8fypkfbgvpx29aki
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe75f8b4e1baab3060dbe5ba983a3b49c.png!w80" group-title="Live Event",Konyaspor vs Gaziantep Buyuksehir Belediyesi Live
+https://teleghor.online/api/events/proxy.m3u8?m=63kv9ign2n2bx7e&s=29o2w1gi6z01gx0l6sgmz8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
