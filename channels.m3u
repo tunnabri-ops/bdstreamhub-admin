@@ -1,6 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9ce2dfe0c36e6a9774eaecf9731375b6.png!w80" group-title="Live Event",Chiba vs Kashima Antlers Live
-https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8rr6hgq0&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fca15e36551392e8c99b53b5b2f8531d3.png!w80" group-title="Live Event",Urawa Reds vs Nagoya Grampus Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegi8nwwlhv75&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2a8adb34e764602183a7bee8f51726e4.png!w80" group-title="Live Event",Tokyo Verdy vs Kyoto Sanga Live
+https://teleghor.online/api/events/proxy.m3u8?m=69759igelggsgk2&s=1adzv8xi3llfuoa84ampo
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4a3e50e90ab721c1782568a287bd5358.png!w80" group-title="Live Event",Gimcheon Sangmu FC vs CLB Pohang Steelers Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763ipv0w5ho7r&s=9jcl8fypkfbgvpx29aki
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb28ace839956d8eacce11926ea5e43b3.png!w80" group-title="Live Event",V Varen Nagasaki vs Shimizu S-Pulse Live
+https://teleghor.online/api/events/proxy.m3u8?m=34kgmio3zozheko&s=1msg8ehthyr18bnw5wbp1k
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fab10ee503e539e55a9a11a9ff202405a.png!w80" group-title="Live Event",Cerezo Osaka vs Mito Hollyhock Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirpxx3tz73&s=1vacrh12ua21ht0go4p9fq
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcda2e60a4e984dc6f4ed091ec44fc5bb.png!w80" group-title="Live Event",FC Anyang vs Gwangju FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijne5jf1kn&s=780pwvknpo26iggc4plux
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2d2abe914435bb9b7140cf2154c50de9.png!w80" group-title="Live Event",Jeju Utd vs Bucheon FC 1995 Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegirzye4bv75&s=fou7i4sfc01wwcc6ngra
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F90fb994bffbb0b8754b4d971092ef034.png!w80" group-title="Live Event",Nhật Bản Nữ vs Brazil Nữ Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i3909ef47e&s=zd3sdc2rvt2er3wum8tyo
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
