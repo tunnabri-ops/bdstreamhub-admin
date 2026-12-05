@@ -1,77 +1,5 @@
 [
  {
-  "name": "Chelsea vs Liverpool Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3y0rmixq3&s=29xe8m7v9rg37mfagaz9t"
- },
- {
-  "name": "Chelsea vs Liverpool Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3y0rmixq3&s=780pwvknpo26iggc4plux"
- },
- {
-  "name": "CLB Middlesbrough vs CLB Derby County Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff08f87259dc2abc1449b67081e8b7f83.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi0meeeigqo&s=cnagvx712etc009uvapa"
- },
- {
-  "name": "CLB Middlesbrough vs CLB Derby County Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff08f87259dc2abc1449b67081e8b7f83.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi0meeeigqo&s=juzq0s018x1kqs7rx5fx3"
- },
- {
-  "name": "Bristol City vs CLB Swansea City Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe76b7c07aa13158e4041c101a87578dc.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4w993hwql&s=2ejlp6iu3q01h6rliua2o6"
- },
- {
-  "name": "Bristol City vs CLB Swansea City Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe76b7c07aa13158e4041c101a87578dc.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4w993hwql&s=6mql5ht8tgo0j914825s"
- },
- {
-  "name": "Nurnberg vs VfL Bochum Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F895a263ae5237d0edbaf850a907a59b0.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i301gvsxq3&s=fou7i4sfc01wwcc6ngra"
- },
- {
-  "name": "Nurnberg vs VfL Bochum Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F895a263ae5237d0edbaf850a907a59b0.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i301gvsxq3&s=eknmvm1vkr10lf6kvy32x"
- },
- {
-  "name": "CLB KSC vs CLB Holstein Kiel Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1d2fde8b4cbd9adc503dc5351e24513d.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4z1mob47e&s=1dexvozoblcja1apg5mwh"
- },
- {
-  "name": "CLB KSC vs CLB Holstein Kiel Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1d2fde8b4cbd9adc503dc5351e24513d.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4z1mob47e&s=gzy9iv3jf4thcnftvkmf"
- },
- {
-  "name": "CLB Kaiserslautern vs Greuther Furth Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6544eff3f60d98faf65649c8bf1c81eb.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixle8zi47g&s=y54mq4cpz6263plzg7gzq"
- },
- {
-  "name": "CLB Kaiserslautern vs Greuther Furth Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6544eff3f60d98faf65649c8bf1c81eb.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixle8zi47g&s=t8vd0c3woaxjvsr8l4y7"
- },
- {
   "name": "CLB Racing Santander vs Dep. La Coruna Live",
   "group": "Live Event",
   "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8db7260a18b1be68e8710cfdbf6be3df.png!w80",
@@ -82,6 +10,126 @@
   "group": "Live Event",
   "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8db7260a18b1be68e8710cfdbf6be3df.png!w80",
   "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ig48n9hgk2&s=13h2gux66v81jzdlmqlrex"
+ },
+ {
+  "name": "Bayer 04 Leverkusen vs Borussia Mönchengladbach Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd3205f3ddca07dc01c822ea0de24a0e7.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi85y2ouv75&s=1msg8ehthyr18bnw5wbp1k"
+ },
+ {
+  "name": "Bayer 04 Leverkusen vs Borussia Mönchengladbach Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd3205f3ddca07dc01c822ea0de24a0e7.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi85y2ouv75&s=1bv7otsfvfpelptyo6jsc"
+ },
+ {
+  "name": "RB Leipzig vs 1. FSV Mainz 05 Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F26a59fe5653a96ba72f4f1e4e08b6d4b.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i580zjfo7r&s=29o2w1gi6z01gx0l6sgmz8"
+ },
+ {
+  "name": "RB Leipzig vs 1. FSV Mainz 05 Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F26a59fe5653a96ba72f4f1e4e08b6d4b.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i580zjfo7r&s=l53q3kczp09sxahxa40n"
+ },
+ {
+  "name": "A.C. Monza vs Calcio Como Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F18ccab720cfda6be0c39fef579c13c5a.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iv9jgnagk9&s=qshuq0lxswi4d2n8wbqv"
+ },
+ {
+  "name": "A.C. Monza vs Calcio Como Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F18ccab720cfda6be0c39fef579c13c5a.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iv9jgnagk9&s=27nj402uuwh281a6ycin4u"
+ },
+ {
+  "name": "FC Augsburg vs 1. FC Köln Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdb4411a3c4ce1d0f092f5b9d1df08664.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zmgmt47e&s=16ge081ixaa6ifmcy39ja"
+ },
+ {
+  "name": "FC Augsburg vs 1. FC Köln Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdb4411a3c4ce1d0f092f5b9d1df08664.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zmgmt47e&s=8a9vq41p679p6yjetik3"
+ },
+ {
+  "name": "1. FC Union Berlin vs Hamburger SV Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F45ab4c846b0d4df5b002c571b16112dc.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilz83nieqx&s=c5h6n7hmuiyztnl7o3v1"
+ },
+ {
+  "name": "1. FC Union Berlin vs Hamburger SV Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F45ab4c846b0d4df5b002c571b16112dc.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilz83nieqx&s=1vzgbgtkh9q2f8e4avqvjc"
+ },
+ {
+  "name": "SC Freiburg vs TSG 1899 Hoffenheim Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6508946c9a5fe22a8784b905b25e8c79.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15iz3myobe76&s=1dexvozoblcja1apg5mwh"
+ },
+ {
+  "name": "SC Freiburg vs TSG 1899 Hoffenheim Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6508946c9a5fe22a8784b905b25e8c79.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15iz3myobe76&s=gzy9iv3jf4thcnftvkmf"
+ },
+ {
+  "name": "CLB Amedspor vs Alanyaspor Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F52a8c01c49d76f1f74ad148b07ef83f9.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i34648uxq3&s=1kskkk7yht13zvcru2k59"
+ },
+ {
+  "name": "CLB Amedspor vs Alanyaspor Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F52a8c01c49d76f1f74ad148b07ef83f9.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i34648uxq3&s=a1gmyfzoe61g1ufjpki95"
+ },
+ {
+  "name": "Câu lạc bộ bóng đá Bournemouth vs CLB Hull City Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F240b30d333c97d293752ab7afd77ccd6.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixjl9pf47g&s=cnagvx712etc009uvapa"
+ },
+ {
+  "name": "Câu lạc bộ bóng đá Bournemouth vs CLB Hull City Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F240b30d333c97d293752ab7afd77ccd6.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixjl9pf47g&s=juzq0s018x1kqs7rx5fx3"
+ },
+ {
+  "name": "Aston Villa vs Crystal Palace Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa3c32d6a906083118cac2cb796edaab3.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4gwowiwql&s=2ejlp6iu3q01h6rliua2o6"
+ },
+ {
+  "name": "Aston Villa vs Crystal Palace Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa3c32d6a906083118cac2cb796edaab3.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4gwowiwql&s=6mql5ht8tgo0j914825s"
+ },
+ {
+  "name": "CLB Leeds United vs CLB Ipswich Town Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1d7680c902207ad6cc3a40bc5125bdf5.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ige48jfgk2&s=y54mq4cpz6263plzg7gzq"
+ },
+ {
+  "name": "CLB Leeds United vs CLB Ipswich Town Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1d7680c902207ad6cc3a40bc5125bdf5.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ige48jfgk2&s=t8vd0c3woaxjvsr8l4y7"
  },
  {
   "name": "Ananda TV",
