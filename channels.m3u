@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff157d175fc5293c5ac350409519194cc.png!w80" group-title="Live Event",Germany Women vs Peru Women Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5yl0gsm7x&s=1u567suc62d2bvbonpg27n
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a72de006966355cce5d44b54fa8079b.png!w80" group-title="Live Event",CLB Guarani CA vs Sportivo Trinidense Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1glmdtm7x&s=29o2w1gi6z01gx0l6sgmz8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png" group-title="Bangla",Asian TV
