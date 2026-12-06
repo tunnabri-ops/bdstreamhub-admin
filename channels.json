@@ -1,15 +1,51 @@
 [
  {
-  "name": "Palestino vs Everton CD Live",
+  "name": "New England Revolution vs Columbus Crew Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4217fbd9136652e934cb9e88cc462eef.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15izrlx1he76&s=fou7i4sfc01wwcc6ngra"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owiylz6ecgq0&s=29o2w1gi6z01gx0l6sgmz8"
  },
  {
-  "name": "Palestino vs Everton CD Live",
+  "name": "New England Revolution vs Columbus Crew Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4217fbd9136652e934cb9e88cc462eef.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15izrlx1he76&s=eknmvm1vkr10lf6kvy32x"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owiylz6ecgq0&s=l53q3kczp09sxahxa40n"
+ },
+ {
+  "name": "Deportivo Cali vs America de Cali Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb997a2811a0caed43ff38b631a708420.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rp1xuy7j&s=1u567suc62d2bvbonpg27n"
+ },
+ {
+  "name": "Deportivo Cali vs America de Cali Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb997a2811a0caed43ff38b631a708420.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rp1xuy7j&s=cp3en7yt401ri7k2usss"
+ },
+ {
+  "name": "Jamaica Women vs Canada Women Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fae8b4f6a04566bef03fe503ce4af30f1.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mx2mb879&s=13fh4g6htmjxrohkskn18"
+ },
+ {
+  "name": "Jamaica Women vs Canada Women Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fae8b4f6a04566bef03fe503ce4af30f1.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mx2mb879&s=a6tzupt4k11lfwqqx8tvv"
+ },
+ {
+  "name": "Bucaramanga vs Millonarios Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iy0861sgk9&s=23wu41tsdc4139tqkhk3t6"
+ },
+ {
+  "name": "Bucaramanga vs Millonarios Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iy0861sgk9&s=1gz592n35wm83aphemjmu"
  },
  {
   "name": "Ananda TV",

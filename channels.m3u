@@ -1,6 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4217fbd9136652e934cb9e88cc462eef.png!w80" group-title="Live Event",Palestino vs Everton CD Live
-https://teleghor.online/api/events/proxy.m3u8?m=m2q15izrlx1he76&s=fou7i4sfc01wwcc6ngra
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80" group-title="Live Event",New England Revolution vs Columbus Crew Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owiylz6ecgq0&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb997a2811a0caed43ff38b631a708420.png!w80" group-title="Live Event",Deportivo Cali vs America de Cali Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rp1xuy7j&s=1u567suc62d2bvbonpg27n
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fae8b4f6a04566bef03fe503ce4af30f1.png!w80" group-title="Live Event",Jamaica Women vs Canada Women Live
+https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mx2mb879&s=13fh4g6htmjxrohkskn18
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80" group-title="Live Event",Bucaramanga vs Millonarios Live
+https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iy0861sgk9&s=23wu41tsdc4139tqkhk3t6
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
