@@ -1,21 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="Live Event",Sydney FC vs Melbourne Victory Live
-https://teleghor.online/api/events/proxy.m3u8?m=jek33i8461ls9ko&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd272859d78eb8ca7a14753f4293fbf45.png!w80" group-title="Live Event",Kashiwa Reysol vs Avispa Fukuoka Live
+https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8y0zjf879&s=1msg8ehthyr18bnw5wbp1k
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F090eeb1513e8f1d0cf6d8647d10b2eea.png!w80" group-title="Live Event",Daejeon vs CLB Ulsan Hyundai Live
-https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1m29wiwql&s=1adzv8xi3llfuoa84ampo
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F539c489a7bd94dd9d785308fd0f0a6b9.png!w80" group-title="Live Event",Machida vs Fagiano Okayama Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xivz88wiokr&s=1vacrh12ua21ht0go4p9fq
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc81d5ff7a33a4f6a9312a8703f619352.png!w80" group-title="Live Event",Sanfrecce Hiroshima vs Vissel Kobe Live
-https://teleghor.online/api/events/proxy.m3u8?m=l6kegi8nw8lbv75&s=29o2w1gi6z01gx0l6sgmz8
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fee2117f952745163fecfa4b74a6a2bea.png!w80" group-title="Live Event",CLB Jeonbuk Hyundai Motors vs Incheon United Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29go3f879&s=9jcl8fypkfbgvpx29aki
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F771a93ae7f62b1a47a71c3d62b89dca3.png!w80" group-title="Live Event",Gangwon vs CLB Seoul Live
-https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82mgxse76&s=780pwvknpo26iggc4plux
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80" group-title="Live Event",Gamba Osaka vs Yokohama F. Marinos Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4xn46h47e&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F66307444901ddb38c881129b7ea0105e.png!w80" group-title="Live Event",Persebaya vs CLB Persib Bandung Live
+https://teleghor.online/api/events/proxy.m3u8?m=69759igm95zugk2&s=9jcl8fypkfbgvpx29aki
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
