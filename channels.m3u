@@ -1,18 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F390977b0421bce136c562057ea171ecf.png!w80" group-title="Live Event",Atlético Madrid vs Real Betis Balompié Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zpwrh47e&s=1ayix11w86e1we5oej7wqr
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe829da6b3050ec03f3c8715690ec39c4.png!w80" group-title="Live Event",CLB Dallas vs Thành phố St. Louis SC Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5ynylum7x&s=1dexvozoblcja1apg5mwh
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F643ef4101b017dc1495dbd9e9d5cce28.png!w80" group-title="Live Event",AC Milan vs CLB Parma Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwnxlzbrkv&s=16ge081ixaa6ifmcy39ja
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa450173b3d636ba2c86d3d7c5bdc4026.png!w80" group-title="Live Event",Olympique de Marseille vs OGC Nice Live
-https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iv982ebgk9&s=qshuq0lxswi4d2n8wbqv
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F006ce259b33ef72dd5570cfa8dc39f38.png!w80" group-title="Live Event",CLB Girona vs Real Valladolid Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i306l9txq3&s=c5h6n7hmuiyztnl7o3v1
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fabd59f62f69ef9f59a8121c3baadd882.png!w80" group-title="Live Event",Famalicao vs CLB Viseu Live
-https://teleghor.online/api/events/proxy.m3u8?m=63kv9ign9v1cx7e&s=y54mq4cpz6263plzg7gzq
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc7aa5e458bdcad0051f6786ff93c48ed.png!w80" group-title="Live Event",River Plate vs Independiente Live
+https://teleghor.online/api/events/proxy.m3u8?m=j374oi4ddw3hgqo&s=13fh4g6htmjxrohkskn18
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangla",Ananda TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
