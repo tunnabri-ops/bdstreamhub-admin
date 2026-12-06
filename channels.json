@@ -1,5 +1,17 @@
 [
  {
+  "name": "Wellington Phoenix vs Adelaide United Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1162efa593827d2a7566b5862dee72e4.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv4pezbokr&s=13fh4g6htmjxrohkskn18"
+ },
+ {
+  "name": "Wellington Phoenix vs Adelaide United Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1162efa593827d2a7566b5862dee72e4.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv4pezbokr&s=a6tzupt4k11lfwqqx8tvv"
+ },
+ {
   "name": "New England Revolution vs Columbus Crew Live",
   "group": "Live Event",
   "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
@@ -12,16 +24,16 @@
   "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owiylz6ecgq0&s=l53q3kczp09sxahxa40n"
  },
  {
-  "name": "Deportivo Cali vs America de Cali Live",
+  "name": "Motagua vs Lobos UPNFM Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb997a2811a0caed43ff38b631a708420.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rp1xuy7j&s=1u567suc62d2bvbonpg27n"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e1e189812b7c939bcbeb55a07ef6a2e.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imjj0na9ko&s=zd3sdc2rvt2er3wum8tyo"
  },
  {
-  "name": "Deportivo Cali vs America de Cali Live",
+  "name": "Motagua vs Lobos UPNFM Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb997a2811a0caed43ff38b631a708420.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rp1xuy7j&s=cp3en7yt401ri7k2usss"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e1e189812b7c939bcbeb55a07ef6a2e.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imjj0na9ko&s=14qm223dvjlpxvp2m41a"
  },
  {
   "name": "Ananda TV",
