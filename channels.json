@@ -24,30 +24,6 @@
   "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rp1xuy7j&s=cp3en7yt401ri7k2usss"
  },
  {
-  "name": "Jamaica Women vs Canada Women Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fae8b4f6a04566bef03fe503ce4af30f1.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mx2mb879&s=13fh4g6htmjxrohkskn18"
- },
- {
-  "name": "Jamaica Women vs Canada Women Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fae8b4f6a04566bef03fe503ce4af30f1.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mx2mb879&s=a6tzupt4k11lfwqqx8tvv"
- },
- {
-  "name": "Bucaramanga vs Millonarios Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iy0861sgk9&s=23wu41tsdc4139tqkhk3t6"
- },
- {
-  "name": "Bucaramanga vs Millonarios Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iy0861sgk9&s=1gz592n35wm83aphemjmu"
- },
- {
   "name": "Ananda TV",
   "group": "Bangla",
   "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
@@ -970,12 +946,6 @@
   "group": "Music",
   "logo": "https://limon-iptv-image.vercel.app/Music/Music-India.png",
   "url": "https://cdn.pishow.tv/ott/live/226/master.m3u8"
- },
- {
-  "name": "Mastiii",
-  "group": "Music",
-  "logo": "",
-  "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8"
  },
  {
   "name": "Power Turk",
@@ -1998,12 +1968,6 @@
   "url": "http://115.187.41.216:8080/hls/sanandatv/index.m3u8"
  },
  {
-  "name": "Sonar Bangla",
-  "group": "Bangla",
-  "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonar_bangla.png",
-  "url": "https://mumt04.tangotv.in/m18aqlK4SONARBANGLA/index.m3u8"
- },
- {
   "name": "Sonic Bangla",
   "group": "Kids",
   "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
@@ -2452,12 +2416,6 @@
   "group": "Music",
   "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sangeet%20Bangla.png",
   "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
- },
- {
-  "name": "Sonar Bangla (360p)",
-  "group": "Movies",
-  "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
-  "url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8"
  },
  {
   "name": "TV9 Bangla (1080p)",
@@ -3402,12 +3360,6 @@
   "url": "http://27.124.71.27/Animal_Planet/index.m3u8"
  },
  {
-  "name": "Nick Bangla",
-  "group": "Kids",
-  "logo": "",
-  "url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
- },
- {
   "name": "Mr Bean Animated",
   "group": "Cartoon",
   "logo": "https://i.ibb.co.com/XfqV4B56/png-transparent-mr-bean-illustration-youtube-coloring-book-character-cartoon-mr-bean-television-chil.png",
@@ -3748,12 +3700,6 @@
   "group": "Bangla",
   "logo": "",
   "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
- },
- {
-  "name": "Mastiii",
-  "group": "Music",
-  "logo": "",
-  "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/tracks-v1a1/mono.m3u8"
  },
  {
   "name": "Epic Music",
@@ -4398,12 +4344,6 @@
   "url": "https://stream.ottlive.co.in/rplusgold/index.m3u8"
  },
  {
-  "name": "ZB Bhakti",
-  "group": "Religious",
-  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png",
-  "url": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
- },
- {
   "name": "ZillarBarta News",
   "group": "News",
   "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
@@ -4686,12 +4626,6 @@
   "url": "http://190.93.224.42/DISNEY-JR/index.m3u8#fb:M3U_World_4K"
  },
  {
-  "name": "Nick Bangla",
-  "group": "Kids",
-  "logo": "",
-  "url": "http://live.balajibroadband.com:3500/live/1341.m3u8#fb:M3U_World_4K"
- },
- {
   "name": "DD Sports",
   "group": "Sports",
   "logo": "",
@@ -4702,5 +4636,23 @@
   "group": "Sports",
   "logo": "",
   "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8#fb:M3U_World_4K"
+ },
+ {
+  "name": "Nagorik TV",
+  "group": "Bangla",
+  "logo": "https://otapp.store/uploads/tv_image/sm/nagorik-tv.png",
+  "url": "https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8"
+ },
+ {
+  "name": "Jalsha Movies",
+  "group": "Indian Bangla",
+  "logo": "",
+  "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
+ },
+ {
+  "name": "India Today",
+  "group": "News",
+  "logo": "https://s3.aynaott.com/storage/49b496bca6d7c67d53431e9238f83397",
+  "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
  }
 ]
