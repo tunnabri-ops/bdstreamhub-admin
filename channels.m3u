@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd20ed1da4f299cc3ef0e1e9eb06eced1.png!w80" group-title="Live Event",Sevilla FC vs Malaga Live
-https://teleghor.online/api/events/proxy.m3u8?m=63kv9igl0oyax7e&s=1u567suc62d2bvbonpg27n
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F858d87ded0cce014bae0c9681af48524.png!w80" group-title="Live Event",ACF Fiorentina vs CLB Cagliari Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ov12io7r&s=1ayix11w86e1we5oej7wqr
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F12657f205241bc10dffe368aa05fc734.png!w80" group-title="Live Event",Hibernian vs Câu lạc bộ bóng đá Rangers Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzg1wtokr&s=1c1lijvvmfr17haw20o3cy
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff35a6067c000b629b84e648d8a2d2de.png!w80" group-title="Live Event",Alverca vs Moreirense Live
-https://teleghor.online/api/events/proxy.m3u8?m=edq09ilj0yzfeqx&s=c5h6n7hmuiyztnl7o3v1
-
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 

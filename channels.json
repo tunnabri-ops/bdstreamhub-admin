@@ -1,53 +1,5 @@
 [
   {
-    "name": "Sevilla FC vs Malaga Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd20ed1da4f299cc3ef0e1e9eb06eced1.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9igl0oyax7e&s=1u567suc62d2bvbonpg27n"
-  },
-  {
-    "name": "Sevilla FC vs Malaga Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd20ed1da4f299cc3ef0e1e9eb06eced1.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9igl0oyax7e&s=cp3en7yt401ri7k2usss"
-  },
-  {
-    "name": "ACF Fiorentina vs CLB Cagliari Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F858d87ded0cce014bae0c9681af48524.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ov12io7r&s=1ayix11w86e1we5oej7wqr"
-  },
-  {
-    "name": "ACF Fiorentina vs CLB Cagliari Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F858d87ded0cce014bae0c9681af48524.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ov12io7r&s=2e1043dyn0s2fmw9dd5v6e"
-  },
-  {
-    "name": "Hibernian vs Câu lạc bộ bóng đá Rangers Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F12657f205241bc10dffe368aa05fc734.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzg1wtokr&s=1c1lijvvmfr17haw20o3cy"
-  },
-  {
-    "name": "Hibernian vs Câu lạc bộ bóng đá Rangers Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F12657f205241bc10dffe368aa05fc734.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzg1wtokr&s=1tpz1q668idn9dvu46wm1"
-  },
-  {
-    "name": "Alverca vs Moreirense Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff35a6067c000b629b84e648d8a2d2de.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilj0yzfeqx&s=c5h6n7hmuiyztnl7o3v1"
-  },
-  {
-    "name": "Alverca vs Moreirense Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff35a6067c000b629b84e648d8a2d2de.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilj0yzfeqx&s=1vzgbgtkh9q2f8e4avqvjc"
-  },
-  {
     "name": "Sonar Bangla",
     "group": "Bangla",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
