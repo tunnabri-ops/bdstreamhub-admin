@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F957675561e78546e8b80325f9b1fe06a.png!w80" group-title="Live Event",Balikpapan vs Persis Solo Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763i5goj2io7r&s=fou7i4sfc01wwcc6ngra
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80" group-title="Live Event",PSM Makassar vs CLB Persik Kediri Live
+https://teleghor.online/api/events/proxy.m3u8?m=63kv9igyn9xhx7e&s=1zm2125s5m2qr9ve1215f
+
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 

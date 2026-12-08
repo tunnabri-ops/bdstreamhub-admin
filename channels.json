@@ -1,5 +1,29 @@
 [
  {
+  "name": "Balikpapan vs Persis Solo Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F957675561e78546e8b80325f9b1fe06a.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5goj2io7r&s=fou7i4sfc01wwcc6ngra"
+ },
+ {
+  "name": "Balikpapan vs Persis Solo Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F957675561e78546e8b80325f9b1fe06a.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5goj2io7r&s=eknmvm1vkr10lf6kvy32x"
+ },
+ {
+  "name": "PSM Makassar vs CLB Persik Kediri Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9igyn9xhx7e&s=1zm2125s5m2qr9ve1215f"
+ },
+ {
+  "name": "PSM Makassar vs CLB Persik Kediri Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9igyn9xhx7e&s=8xrov7p5y5223p5lehjjf"
+ },
+ {
   "name": "Sonar Bangla",
   "group": "Bangla",
   "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
