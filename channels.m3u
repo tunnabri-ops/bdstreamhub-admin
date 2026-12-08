@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a8ffd06b2866504609c32ee6091ba7c.png!w80" group-title="Live Event",Blooming vs CLB Real Potosi Live
+https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iy06e4agk9&s=13fh4g6htmjxrohkskn18
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F97f1608bfe5c72492cb5e201f93a6cda.png!w80" group-title="Live Event",Independiente Petroleros vs The Strongest Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pji4r162iy7j&s=29o2w1gi6z01gx0l6sgmz8
+
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
