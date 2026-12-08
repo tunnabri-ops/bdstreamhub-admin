@@ -1,27 +1,87 @@
 [
  {
-  "name": "Dempo vs Rajasthan Club Live",
+  "name": "Barcelona U19 vs Manchester City U19 Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F23184d4df8fb45f4e0de26ce3a2a99c4.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29mz9f879&s=1adzv8xi3llfuoa84ampo"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcfb17f7d6276a7d15d3e342ef74590e1.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio9oo8aeko&s=fou7i4sfc01wwcc6ngra"
  },
  {
-  "name": "Dempo vs Rajasthan Club Live",
+  "name": "Barcelona U19 vs Manchester City U19 Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F23184d4df8fb45f4e0de26ce3a2a99c4.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29mz9f879&s=2165sk77woscjvk8xg3za"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcfb17f7d6276a7d15d3e342ef74590e1.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio9oo8aeko&s=eknmvm1vkr10lf6kvy32x"
  },
  {
-  "name": "Baku Sporting vs CLB Zaqatala Live",
+  "name": "Al-Raed vs Al Bukayriyah Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fafd11580da1ff691b68dcb564d9d10e5.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixo53dt47g&s=29o2w1gi6z01gx0l6sgmz8"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F93cb3602a997b8de2f0a671f32ff5c6f.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi82on6av75&s=29xe8m7v9rg37mfagaz9t"
  },
  {
-  "name": "Baku Sporting vs CLB Zaqatala Live",
+  "name": "Al-Raed vs Al Bukayriyah Live",
   "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fafd11580da1ff691b68dcb564d9d10e5.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixo53dt47g&s=l53q3kczp09sxahxa40n"
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F93cb3602a997b8de2f0a671f32ff5c6f.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi82on6av75&s=1irtwkakf8nfg5tbd3xd"
+ },
+ {
+  "name": "Al Jabalain vs Al Jndal Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff21a5b966039a14fa4cd721d29b40ee.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4dy5ea4qn&s=1c1lijvvmfr17haw20o3cy"
+ },
+ {
+  "name": "Al Jabalain vs Al Jndal Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff21a5b966039a14fa4cd721d29b40ee.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4dy5ea4qn&s=1tpz1q668idn9dvu46wm1"
+ },
+ {
+  "name": "Moreirense U23 vs Farense U23 Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd467c3d2a3caf4983596d48e7aa30903.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi84zrmb879&s=zd3sdc2rvt2er3wum8tyo"
+ },
+ {
+  "name": "Moreirense U23 vs Farense U23 Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd467c3d2a3caf4983596d48e7aa30903.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi84zrmb879&s=14qm223dvjlpxvp2m41a"
+ },
+ {
+  "name": "CLB Benevento vs Calcio Padova Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F32ea0f2d506ec8181164b8563387f7f0.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv45ogbokr&s=23wu41tsdc4139tqkhk3t6"
+ },
+ {
+  "name": "CLB Benevento vs Calcio Padova Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F32ea0f2d506ec8181164b8563387f7f0.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv45ogbokr&s=1gz592n35wm83aphemjmu"
+ },
+ {
+  "name": "Adhyaksa FC Banten vs Persija Jakarta Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc8fc1bb845b85502f27270af01647337.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33i8z0o8i9ko&s=qshuq0lxswi4d2n8wbqv"
+ },
+ {
+  "name": "Adhyaksa FC Banten vs Persija Jakarta Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc8fc1bb845b85502f27270af01647337.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33i8z0o8i9ko&s=27nj402uuwh281a6ycin4u"
+ },
+ {
+  "name": "CLB Madura United vs Bali United Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F320ff18ba51acdf34c92311dec8186a7.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dni5l90nsmkn&s=1u567suc62d2bvbonpg27n"
+ },
+ {
+  "name": "CLB Madura United vs Bali United Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F320ff18ba51acdf34c92311dec8186a7.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dni5l90nsmkn&s=cp3en7yt401ri7k2usss"
  },
  {
   "name": "Sonar Bangla",

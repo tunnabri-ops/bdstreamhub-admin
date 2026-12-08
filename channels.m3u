@@ -1,9 +1,24 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F23184d4df8fb45f4e0de26ce3a2a99c4.png!w80" group-title="Live Event",Dempo vs Rajasthan Club Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29mz9f879&s=1adzv8xi3llfuoa84ampo
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcfb17f7d6276a7d15d3e342ef74590e1.png!w80" group-title="Live Event",Barcelona U19 vs Manchester City U19 Live
+https://teleghor.online/api/events/proxy.m3u8?m=34kgmio9oo8aeko&s=fou7i4sfc01wwcc6ngra
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fafd11580da1ff691b68dcb564d9d10e5.png!w80" group-title="Live Event",Baku Sporting vs CLB Zaqatala Live
-https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixo53dt47g&s=29o2w1gi6z01gx0l6sgmz8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F93cb3602a997b8de2f0a671f32ff5c6f.png!w80" group-title="Live Event",Al-Raed vs Al Bukayriyah Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegi82on6av75&s=29xe8m7v9rg37mfagaz9t
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff21a5b966039a14fa4cd721d29b40ee.png!w80" group-title="Live Event",Al Jabalain vs Al Jndal Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4dy5ea4qn&s=1c1lijvvmfr17haw20o3cy
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd467c3d2a3caf4983596d48e7aa30903.png!w80" group-title="Live Event",Moreirense U23 vs Farense U23 Live
+https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi84zrmb879&s=zd3sdc2rvt2er3wum8tyo
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F32ea0f2d506ec8181164b8563387f7f0.png!w80" group-title="Live Event",CLB Benevento vs Calcio Padova Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv45ogbokr&s=23wu41tsdc4139tqkhk3t6
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc8fc1bb845b85502f27270af01647337.png!w80" group-title="Live Event",Adhyaksa FC Banten vs Persija Jakarta Live
+https://teleghor.online/api/events/proxy.m3u8?m=jek33i8z0o8i9ko&s=qshuq0lxswi4d2n8wbqv
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F320ff18ba51acdf34c92311dec8186a7.png!w80" group-title="Live Event",CLB Madura United vs Bali United Live
+https://teleghor.online/api/events/proxy.m3u8?m=o07dni5l90nsmkn&s=1u567suc62d2bvbonpg27n
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
