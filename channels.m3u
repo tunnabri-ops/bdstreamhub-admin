@@ -1,28 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff378eb1ea04e53999b89051aa3244de6.png!w80" group-title="Live Event",FC Barcelona vs Manchester City Live
-https://teleghor.online/api/events/proxy.m3u8?m=m2q15izjl4dae76&s=29xe8m7v9rg37mfagaz9t
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd39ce586fd7278342dde33b3090b3f75.png!w80" group-title="Live Event",Manchester United vs RB Leipzig Live
-https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4xpg0a4qn&s=1ayix11w86e1we5oej7wqr
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa3c32d6a906083118cac2cb796edaab3.png!w80" group-title="Live Event",Aston Villa vs Paris Saint-Germain Live
-https://teleghor.online/api/events/proxy.m3u8?m=o07dni5x9g3bmkn&s=1zm2125s5m2qr9ve1215f
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fef19a84a6745fe57aa786873d2b18e8a.png!w80" group-title="Live Event",FC Bayern München vs Slavia Prague Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3e465bxq3&s=2ejlp6iu3q01h6rliua2o6
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7a192686d30c1ad031d2fb605eaf2f2a.png!w80" group-title="Live Event",A.S. Roma vs Sporting Live
-https://teleghor.online/api/events/proxy.m3u8?m=69759igo905hgk2&s=16ge081ixaa6ifmcy39ja
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F37ed13d27edccd30e053167962c02b3a.png!w80" group-title="Live Event",S.S.C. Napoli vs Club Brugge Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763i51j6obo7r&s=qshuq0lxswi4d2n8wbqv
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F12dcc69bef67aa2a93107e940ee89144.png!w80" group-title="Live Event",AEK Athens FC vs Galatasaray Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirjmn8fz73&s=c5h6n7hmuiyztnl7o3v1
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd71ebda5c7fbca9093a1c2978c46f619.png!w80" group-title="Live Event",West Ham United vs CLB Middlesbrough Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zvv5u47e&s=cihjdhnhvwb1ogicahc3
-
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
