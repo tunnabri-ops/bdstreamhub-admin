@@ -6,28 +6,100 @@
     "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
   },
   {
-    "name": "Arema Malang vs Malut United Live",
+    "name": "Gamba Osaka vs Urawa Reds Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F55cba4a142146e2cdc317d21eb4daf76.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4ypv2s4qn&s=1zm2125s5m2qr9ve1215f"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763ipvn59ao7r&s=29o2w1gi6z01gx0l6sgmz8"
   },
   {
-    "name": "Arema Malang vs Malut United Live",
+    "name": "Gamba Osaka vs Urawa Reds Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F55cba4a142146e2cdc317d21eb4daf76.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4ypv2s4qn&s=8xrov7p5y5223p5lehjjf"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763ipvn59ao7r&s=l53q3kczp09sxahxa40n"
   },
   {
-    "name": "PSIM Yogyakarta vs CLB PSS Sleman Live",
+    "name": "Kyoto Sanga vs Sanfrecce Hiroshima Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a64731cd883e9d734e29a83301ea849.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g676315xj28co7r&s=9jcl8fypkfbgvpx29aki"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7d6fa50ea67cde7d66612a8189897ba5.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirz98nfv75&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "PSIM Yogyakarta vs CLB PSS Sleman Live",
+    "name": "Kyoto Sanga vs Sanfrecce Hiroshima Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a64731cd883e9d734e29a83301ea849.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g676315xj28co7r&s=7jpsvc1ry2plkdk3oo23"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7d6fa50ea67cde7d66612a8189897ba5.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirz98nfv75&s=a6tzupt4k11lfwqqx8tvv"
+  },
+  {
+    "name": "Machida vs Tokyo Verdy Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F539c489a7bd94dd9d785308fd0f0a6b9.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmli9x4wwsrkv&s=1vacrh12ua21ht0go4p9fq"
+  },
+  {
+    "name": "Machida vs Tokyo Verdy Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F539c489a7bd94dd9d785308fd0f0a6b9.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmli9x4wwsrkv&s=13h2gux66v81jzdlmqlrex"
+  },
+  {
+    "name": "Kashiwa Reysol vs Fagiano Okayama Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd272859d78eb8ca7a14753f4293fbf45.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi41804fgqo&s=fou7i4sfc01wwcc6ngra"
+  },
+  {
+    "name": "Kashiwa Reysol vs Fagiano Okayama Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd272859d78eb8ca7a14753f4293fbf45.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi41804fgqo&s=eknmvm1vkr10lf6kvy32x"
+  },
+  {
+    "name": "Kawasaki Frontale vs Yokohama F. Marinos Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F937795c0851c1e794e96a5cb660fcd59.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijn03zf1kn&s=1c1lijvvmfr17haw20o3cy"
+  },
+  {
+    "name": "Kawasaki Frontale vs Yokohama F. Marinos Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F937795c0851c1e794e96a5cb660fcd59.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijn03zf1kn&s=1tpz1q668idn9dvu46wm1"
+  },
+  {
+    "name": "Kashima Antlers vs Cerezo Osaka Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F90ca524b1b1c17911b1bf8e425c8d96d.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29r8pc879&s=1dexvozoblcja1apg5mwh"
+  },
+  {
+    "name": "Kashima Antlers vs Cerezo Osaka Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F90ca524b1b1c17911b1bf8e425c8d96d.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi29r8pc879&s=gzy9iv3jf4thcnftvkmf"
+  },
+  {
+    "name": "Yokohama FC vs CLB Tokyo Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F97316a8300d28bfd97a6da0aff5dc0ea.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i820zlie76&s=1adzv8xi3llfuoa84ampo"
+  },
+  {
+    "name": "Yokohama FC vs CLB Tokyo Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F97316a8300d28bfd97a6da0aff5dc0ea.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i820zlie76&s=2165sk77woscjvk8xg3za"
+  },
+  {
+    "name": "Vissel Kobe vs Shimizu S-Pulse Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd85cce27ab583e5b3cead155f02b098a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1mr4yswql&s=1msg8ehthyr18bnw5wbp1k"
+  },
+  {
+    "name": "Vissel Kobe vs Shimizu S-Pulse Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd85cce27ab583e5b3cead155f02b098a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1mr4yswql&s=1bv7otsfvfpelptyo6jsc"
   },
   {
     "name": "Sonar Bangla",
