@@ -6,6 +6,30 @@
     "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
   },
   {
+    "name": "Arema Malang vs Malut United Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F55cba4a142146e2cdc317d21eb4daf76.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4ypv2s4qn&s=1zm2125s5m2qr9ve1215f"
+  },
+  {
+    "name": "Arema Malang vs Malut United Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F55cba4a142146e2cdc317d21eb4daf76.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4ypv2s4qn&s=8xrov7p5y5223p5lehjjf"
+  },
+  {
+    "name": "PSIM Yogyakarta vs CLB PSS Sleman Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a64731cd883e9d734e29a83301ea849.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g676315xj28co7r&s=9jcl8fypkfbgvpx29aki"
+  },
+  {
+    "name": "PSIM Yogyakarta vs CLB PSS Sleman Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a64731cd883e9d734e29a83301ea849.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g676315xj28co7r&s=7jpsvc1ry2plkdk3oo23"
+  },
+  {
     "name": "Sonar Bangla",
     "group": "Bangla",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
