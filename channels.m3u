@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F043a70a1b54a7fcc970fbe3053996fa0.png!w80" group-title="Live Event",Cartagena vs CLB Envigado Live
-https://teleghor.online/api/events/proxy.m3u8?m=edq09i2p5d8feqx&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F88bf2a10fe7e8d3f9a21b73f3f77fcde.png!w80" group-title="Live Event",CLB Millonarios vs CLB Deportivo Cali Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e5y8he76&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F415e4ed317b0b0a4aea7c8ddc5cdd658.png!w80" group-title="Live Event",U. de Deportes vs Alianza Lima Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28rxgaxq3&s=zd3sdc2rvt2er3wum8tyo
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80" group-title="Live Event",CLB America de Cali vs Bucaramanga Live
+https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mlw8i879&s=29o2w1gi6z01gx0l6sgmz8
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
@@ -16,9 +16,6 @@ http://live.balajibroadband.com:3500/live/1341.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Bangla",Quran TV
 http://m.live.net.sa:1935/live/quran/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="Bangla",Al Sunnah TV
-http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Documentary",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/469e66fc-bf14-4510-a26d-62cc0eb945f1/0.m3u8
@@ -905,9 +902,6 @@ https://fta.ektv.in/live/202/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sgcn-music.png" group-title="Bangla",SGCN Music
 https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png" group-title="Bangla",SNB Cinema
-http://103.182.83.246/hls/snbcinema.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/srk_tv.png" group-title="Bangla",SRK TV
 https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
 
@@ -1513,3 +1507,24 @@ https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Indian Bangla",Jalsha Movies
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_plus_hd.png" group-title="Bangla",Bangla+ HD
+https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/biswa_bangla_24.png" group-title="Bangla",Biswa Bangla 24
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jankhar_tv.png" group-title="Bangla",Jankhar TV
+https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/me_tv.png" group-title="Bangla",Me TV
+https://iptvbd.live/metv1080/1080.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/time_television.png" group-title="Bangla",Time Television
+https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Cartoon",ZB Cartoon HD
+https://server.zillarbarta.com/zbcatun/video.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Documentary",M3U World 4K
+https://m3uworld4k.paid4k.workers.dev/index.m3u8

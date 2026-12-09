@@ -1,27 +1,27 @@
 [
   {
-    "name": "Cartagena vs CLB Envigado Live",
+    "name": "CLB Millonarios vs CLB Deportivo Cali Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F043a70a1b54a7fcc970fbe3053996fa0.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09i2p5d8feqx&s=13fh4g6htmjxrohkskn18"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F88bf2a10fe7e8d3f9a21b73f3f77fcde.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e5y8he76&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "Cartagena vs CLB Envigado Live",
+    "name": "CLB Millonarios vs CLB Deportivo Cali Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F043a70a1b54a7fcc970fbe3053996fa0.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09i2p5d8feqx&s=a6tzupt4k11lfwqqx8tvv"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F88bf2a10fe7e8d3f9a21b73f3f77fcde.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e5y8he76&s=a6tzupt4k11lfwqqx8tvv"
   },
   {
-    "name": "U. de Deportes vs Alianza Lima Live",
+    "name": "CLB America de Cali vs Bucaramanga Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F415e4ed317b0b0a4aea7c8ddc5cdd658.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28rxgaxq3&s=zd3sdc2rvt2er3wum8tyo"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mlw8i879&s=29o2w1gi6z01gx0l6sgmz8"
   },
   {
-    "name": "U. de Deportes vs Alianza Lima Live",
+    "name": "CLB America de Cali vs Bucaramanga Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F415e4ed317b0b0a4aea7c8ddc5cdd658.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28rxgaxq3&s=14qm223dvjlpxvp2m41a"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mlw8i879&s=l53q3kczp09sxahxa40n"
   },
   {
     "name": "Sonar Bangla",
@@ -46,12 +46,6 @@
     "group": "Bangla",
     "logo": "",
     "url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8"
-  },
-  {
-    "name": "Al Sunnah TV",
-    "group": "Bangla",
-    "logo": "",
-    "url": "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8"
   },
   {
     "name": "Autentic History",
@@ -2050,12 +2044,6 @@
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sgcn-music.png",
     "url": "https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8"
-  },
-  {
-    "name": "SNB Cinema",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png",
-    "url": "http://103.182.83.246/hls/snbcinema.m3u8"
   },
   {
     "name": "SRK TV",
@@ -4678,5 +4666,95 @@
     "group": "Documentary",
     "logo": "",
     "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/469e66fc-bf14-4510-a26d-62cc0eb945f1/1.m3u8"
+  },
+  {
+    "name": "Bangla+ HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_plus_hd.png",
+    "url": "https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8"
+  },
+  {
+    "name": "Biswa Bangla 24",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/biswa_bangla_24.png",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8"
+  },
+  {
+    "name": "Jankhar TV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jankhar_tv.png",
+    "url": "https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8"
+  },
+  {
+    "name": "Me TV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/me_tv.png",
+    "url": "https://iptvbd.live/metv1080/1080.m3u8"
+  },
+  {
+    "name": "Time Television",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/time_television.png",
+    "url": "https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8"
+  },
+  {
+    "name": "ZB Cartoon HD",
+    "group": "Cartoon",
+    "logo": "",
+    "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+  },
+  {
+    "name": "M3U World 4K",
+    "group": "Documentary",
+    "logo": "https://i.imgur.com/9V6lrgV.png",
+    "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
+  },
+  {
+    "name": "Channel S",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png",
+    "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8"
+  },
+  {
+    "name": "DD Bangla",
+    "group": "Indian Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_bangla.png",
+    "url": "http://103.175.73.12:8080/live/197/197_0.m3u8"
+  },
+  {
+    "name": "DTV USA",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dtv_usa.png",
+    "url": "https://cdn.dtvusa.com/dtv/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Global TV HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_television_bd.png",
+    "url": "http://190.93.224.42/GLOBAL/index.m3u8"
+  },
+  {
+    "name": "Rajdhani TV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rajdhani_tv.png",
+    "url": "http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+  },
+  {
+    "name": "Sonar Bangla",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonar_bangla.png",
+    "url": "https://mumt04.tangotv.in/m18aqlK4SONARBANGLA/index.m3u8"
+  },
+  {
+    "name": "Tara TV",
+    "group": "News",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tara_tv.png",
+    "url": "https://legitpro.co.in/taratv/taratv/index.m3u8"
+  },
+  {
+    "name": "B Prime Bangla",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png",
+    "url": "https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8"
   }
 ]
