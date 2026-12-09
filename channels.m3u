@@ -1,24 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Australia vs New Zealand Live
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd6f5debc456da1119256ab66462ab510.png!w80" group-title="Live Event",Arsenal vs Real Madrid CF Live
+https://teleghor.online/api/events/proxy.m3u8?m=jek33i82053a9ko&s=29xe8m7v9rg37mfagaz9t
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F018e260ad68bdad741c61e3171c4c608.png!w80" group-title="Live Event",Real Betis Balompié vs Calcio Como Live
-https://teleghor.online/api/events/proxy.m3u8?m=34kgmior8enueko&s=1kskkk7yht13zvcru2k59
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1cb3d08adac0e2dc1c4f10429d055bfe.png!w80" group-title="Live Event",Liverpool vs Porto Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i4o2nja47e&s=2ejlp6iu3q01h6rliua2o6
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e220a74791be9e0eb13507f0ce444db.png!w80" group-title="Live Event",CLB Slovan Bratislava vs Shakhtar Donetsk Live
-https://teleghor.online/api/events/proxy.m3u8?m=69759igo9r0bgk2&s=c5h6n7hmuiyztnl7o3v1
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fbbfacbdbe67705172c6414d7e9c21b58.png!w80" group-title="Live Event",Borussia Dortmund vs Inter Milan Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15izjlwdfe76&s=1vacrh12ua21ht0go4p9fq
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe6a85b64d28f448601e90857eb799140.png!w80" group-title="Live Event",Palmeiras vs Toluca Live
-https://teleghor.online/api/events/proxy.m3u8?m=l6kegirzdedcv75&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcad5af4d1ff0e6f3119af3d273d95d31.png!w80" group-title="Live Event",PSV Eindhoven vs Atlético Madrid Live
+https://teleghor.online/api/events/proxy.m3u8?m=vmqy9ivg3vehgk9&s=1dexvozoblcja1apg5mwh
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F17e3cb55af2ada9d234099c573f8a81e.png!w80" group-title="Live Event",Al Zawraa vs Qatar SC Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2di302n3iz73&s=y54mq4cpz6263plzg7gzq
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb8c5038ebb0e21b09a72008b7cb6219f.png!w80" group-title="Live Event",RC Lens vs Bodo Glimt Live
+https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4z65ztwql&s=qshuq0lxswi4d2n8wbqv
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb8e39abb18bb1c69396c59ff73ecf124.png!w80" group-title="Live Event",Hellas Verona F.C. vs Avellino Live
-https://teleghor.online/api/events/proxy.m3u8?m=o07dni5r3jjbmkn&s=780pwvknpo26iggc4plux
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4623d3fa1cda20d1f289dce9dc803527.png!w80" group-title="Live Event",Southampton vs CLB Burnley Live
+https://teleghor.online/api/events/proxy.m3u8?m=jek33i8w99ls9ko&s=c5h6n7hmuiyztnl7o3v1
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6ad4e821a96f050ba29f431fbf57801e.png!w80" group-title="Live Event",Zamalek vs El Masry Live
-https://teleghor.online/api/events/proxy.m3u8?m=j374oi0jxynugqo&s=fou7i4sfc01wwcc6ngra
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fbfdd500484330d63a723cbc396df762c.png!w80" group-title="Live Event",VfB Stuttgart vs Lille OSC Live
+https://teleghor.online/api/events/proxy.m3u8?m=j374oi02x6jigqo&s=y54mq4cpz6263plzg7gzq
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5d33f831f779428858138d28c9dd4480.png!w80" group-title="Live Event",LASK Linz vs Fenerbahce Live
+https://teleghor.online/api/events/proxy.m3u8?m=ezk96i3v9p1b1kn&s=fou7i4sfc01wwcc6ngra
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
