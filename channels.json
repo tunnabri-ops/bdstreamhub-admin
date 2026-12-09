@@ -1,27 +1,21 @@
 [
   {
-    "name": "CLB Millonarios vs CLB Deportivo Cali Live",
+    "name": "Australia vs New Zealand Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F88bf2a10fe7e8d3f9a21b73f3f77fcde.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e5y8he76&s=13fh4g6htmjxrohkskn18"
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png",
+    "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
   },
   {
-    "name": "CLB Millonarios vs CLB Deportivo Cali Live",
+    "name": "Inac Kobe Leonesa vs Albirex Niigata Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F88bf2a10fe7e8d3f9a21b73f3f77fcde.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e5y8he76&s=a6tzupt4k11lfwqqx8tvv"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8fca1fffae59337b22952101b1c22dd1.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8w6lot879&s=9jcl8fypkfbgvpx29aki"
   },
   {
-    "name": "CLB America de Cali vs Bucaramanga Live",
+    "name": "Inac Kobe Leonesa vs Albirex Niigata Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mlw8i879&s=29o2w1gi6z01gx0l6sgmz8"
-  },
-  {
-    "name": "CLB America de Cali vs Bucaramanga Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mlw8i879&s=l53q3kczp09sxahxa40n"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8fca1fffae59337b22952101b1c22dd1.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8w6lot879&s=7jpsvc1ry2plkdk3oo23"
   },
   {
     "name": "Sonar Bangla",
