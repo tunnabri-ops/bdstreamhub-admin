@@ -2,47 +2,29 @@
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Australia vs New Zealand Live
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F23dc72567ad2999491dfe56b50f7df62.png!w80" group-title="Live Event",CLB Tampines vs Thành phố Hồ Chí Minh Live
-https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4j483awql&s=29xe8m7v9rg37mfagaz9t
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F69625f17e031ad1fcb33823338b74d95.png!w80" group-title="Live Event",Gol Gohar vs Al-Muharraq Live
+https://teleghor.online/api/events/proxy.m3u8?m=j374oi025djsgqo&s=29xe8m7v9rg37mfagaz9t
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F81f5727743f8759ae7a99b8d7f2557e3.png!w80" group-title="Live Event",Kuching City FC vs Pusamania Borneo FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=jek33i8rl2eb9ko&s=1u567suc62d2bvbonpg27n
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Faad022bfac5c480bed8d0dc2a710281e.png!w80" group-title="Live Event",FC bạn bè vs Al Jazira Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15izjmgebe76&s=1dexvozoblcja1apg5mwh
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fca2b8d70931647840c78209be51763a3.png!w80" group-title="Live Event",Ratchaburi vs Manila Digger FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i30enda47e&s=1ayix11w86e1we5oej7wqr
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F361260e39f38a6fdd23d64eec1530ba1.png!w80" group-title="Live Event",Arsenal U19 vs Real Madrid U19 Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4w40of4qn&s=16ge081ixaa6ifmcy39ja
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F97316a8300d28bfd97a6da0aff5dc0ea.png!w80" group-title="Live Event",Yokohama FC vs CLB Tokyo Live
-https://teleghor.online/api/events/proxy.m3u8?m=m2q15i820zlie76&s=1adzv8xi3llfuoa84ampo
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1c99cfa824629a2c1039a7a61c41ef56.png!w80" group-title="Live Event",Dortmund U19 vs Inter Milan Youth Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndqmliw1w9zbrkv&s=1msg8ehthyr18bnw5wbp1k
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd85cce27ab583e5b3cead155f02b098a.png!w80" group-title="Live Event",Vissel Kobe vs Shimizu S-Pulse Live
-https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1mr4yswql&s=1msg8ehthyr18bnw5wbp1k
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc863a4b1a4f380bee4964d5e3ff2f171.png!w80" group-title="Live Event",Avia Swidnik vs Gornik Zabrze Live
+https://teleghor.online/api/events/proxy.m3u8?m=o07dnind5yeumkn&s=fou7i4sfc01wwcc6ngra
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb74f26f7b473f4ec8b310c2a1dc53d31.png!w80" group-title="Live Event",Mahasarakham United FC vs Chiangrai Utd Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5yy06bm7x&s=16ge081ixaa6ifmcy39ja
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F94f4b5c04d9b9d9e41c9d0cdabbb9e21.png!w80" group-title="Live Event",Mohun Bagan vs Bengaluru Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegir9deguv75&s=1zm2125s5m2qr9ve1215f
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe468328a4c4e6599b345baba80b8c6d6.png!w80" group-title="Live Event",Songkhla FC vs Pattani Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i288zltxq3&s=qshuq0lxswi4d2n8wbqv
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa5806060f668a712a8c29c30a61e157d.png!w80" group-title="Live Event",Fiorentina U19 vs Dinamo Tbilisi U19 Live
+https://teleghor.online/api/events/proxy.m3u8?m=oj7x9imrgvgb47g&s=23wu41tsdc4139tqkhk3t6
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d077ef19824852efe128dd9ddeae68a.png!w80" group-title="Live Event",Nong Bua Pitchaya vs Uthai Thani Live
-https://teleghor.online/api/events/proxy.m3u8?m=edq09i2ppmwueqx&s=y54mq4cpz6263plzg7gzq
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a4ee95c786c21ca8d55cc3e01bae44f.png!w80" group-title="Live Event",Odisha vs Goa Live
-https://teleghor.online/api/events/proxy.m3u8?m=ezk96ij095ls1kn&s=2ejlp6iu3q01h6rliua2o6
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffe12e86ba67a43baed4f8aee53903743.png!w80" group-title="Live Event",Nakhon Pathom vs Ayutthaya Utd Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1ddp1sokr&s=c5h6n7hmuiyztnl7o3v1
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F837cf9a178940067578b7343018e003a.png!w80" group-title="Live Event",Bhayangkara Solo vs Garudayaksa FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwl6pmarkv&s=1kskkk7yht13zvcru2k59
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91156506cd7a00a9db1343cd50d4a9f3.png!w80" group-title="Live Event",Real Betis U19 vs Como U19 Live
-https://teleghor.online/api/events/proxy.m3u8?m=jr7owipeopgcgq0&s=fou7i4sfc01wwcc6ngra
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6cc89f047baae7e8a28b6956014475ae.png!w80" group-title="Live Event",Khonkaen Utd vs Sisaket United Live
-https://teleghor.online/api/events/proxy.m3u8?m=34kgmigyy25ueko&s=29o2w1gi6z01gx0l6sgmz8
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F66307444901ddb38c881129b7ea0105e.png!w80" group-title="Live Event",Persebaya vs Dewa United FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=j374oi0jxlyugqo&s=1c1lijvvmfr17haw20o3cy
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fbd2f7046b89c07c685e79343f976ec9e.jpg!w80" group-title="Live Event",Al Riffa vs Al Nasr Dubai Live
+https://teleghor.online/api/events/proxy.m3u8?m=69759irwm6gigk2&s=13fh4g6htmjxrohkskn18
 
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3304b66faaa7843336b931db14e7fbc7.png!w80" group-title="Live Event",Muang Thong Utd vs Chiến binh Lamphun Live
 https://teleghor.online/api/events/proxy.m3u8?m=69759iryy3ecgk2&s=1vacrh12ua21ht0go4p9fq
