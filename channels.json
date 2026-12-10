@@ -5194,5 +5194,71 @@
   "group": "Movies",
   "logo": "",
   "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+ },
+ {
+  "name": "Charade (1963)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/la35ca-Cinema_35_-_Charade_1963",
+  "url": "https://archive.org/download/la35ca-Cinema_35_-_Charade_1963/Cinema_35_-_Charade_1963.mp4"
+ },
+ {
+  "name": "Plan 9 from Outer Space (1959)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/774-plan-9-from-outer-space",
+  "url": "https://archive.org/download/774-plan-9-from-outer-space/774-Plan9FromOuterSpace.mp4"
+ },
+ {
+  "name": "The General (1926)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/TheGeneral1926",
+  "url": "https://archive.org/download/TheGeneral1926/The_General_1926_720p.mp4"
+ },
+ {
+  "name": "Nosferatu (1922)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/Nosferatu1922",
+  "url": "https://archive.org/download/Nosferatu1922/Nosferatu.mp4"
+ },
+ {
+  "name": "His Girl Friday (1940)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/his_girl_friday",
+  "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4"
+ },
+ {
+  "name": "Detour (1945)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/detour-1945",
+  "url": "https://archive.org/download/detour-1945/Detour%201945.mp4"
+ },
+ {
+  "name": "House on Haunted Hill (1959)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/HouseOnHauntedHill1959",
+  "url": "https://archive.org/download/HouseOnHauntedHill1959/House-On-Haunted-Hill.mp4"
+ },
+ {
+  "name": "Carnival of Souls (1962)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/CarnivalofSouls",
+  "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4"
+ },
+ {
+  "name": "The Little Shop of Horrors (1960)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960_765",
+  "url": "https://archive.org/download/TheLittleShopOfHorrors1960_765/TheLittleShopOfHorrors1960.mp4"
+ },
+ {
+  "name": "McLintock! (1963)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/mclintok_widescreen",
+  "url": "https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4"
+ },
+ {
+  "name": "D.O.A. (1950)",
+  "group": "Movies",
+  "logo": "https://archive.org/services/img/DOA1950",
+  "url": "https://archive.org/download/DOA1950/DOA%20%281950%29.mp4"
  }
 ]

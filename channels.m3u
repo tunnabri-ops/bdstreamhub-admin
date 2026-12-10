@@ -1756,3 +1756,36 @@ https://www.w3schools.com/html/mov_bbb.mp4
 
 #EXTINF:-1 tvg-logo="" group-title="Movies",Flower MP4
 https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/la35ca-Cinema_35_-_Charade_1963" group-title="Movies",Charade (1963)
+https://archive.org/download/la35ca-Cinema_35_-_Charade_1963/Cinema_35_-_Charade_1963.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/774-plan-9-from-outer-space" group-title="Movies",Plan 9 from Outer Space (1959)
+https://archive.org/download/774-plan-9-from-outer-space/774-Plan9FromOuterSpace.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/TheGeneral1926" group-title="Movies",The General (1926)
+https://archive.org/download/TheGeneral1926/The_General_1926_720p.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Nosferatu1922" group-title="Movies",Nosferatu (1922)
+https://archive.org/download/Nosferatu1922/Nosferatu.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/his_girl_friday" group-title="Movies",His Girl Friday (1940)
+https://archive.org/download/his_girl_friday/his_girl_friday.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/detour-1945" group-title="Movies",Detour (1945)
+https://archive.org/download/detour-1945/Detour%201945.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/HouseOnHauntedHill1959" group-title="Movies",House on Haunted Hill (1959)
+https://archive.org/download/HouseOnHauntedHill1959/House-On-Haunted-Hill.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/CarnivalofSouls" group-title="Movies",Carnival of Souls (1962)
+https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/TheLittleShopOfHorrors1960_765" group-title="Movies",The Little Shop of Horrors (1960)
+https://archive.org/download/TheLittleShopOfHorrors1960_765/TheLittleShopOfHorrors1960.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/mclintok_widescreen" group-title="Movies",McLintock! (1963)
+https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4
+
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/DOA1950" group-title="Movies",D.O.A. (1950)
+https://archive.org/download/DOA1950/DOA%20%281950%29.mp4
