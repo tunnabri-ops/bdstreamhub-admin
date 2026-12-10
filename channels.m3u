@@ -1,4 +1,31 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff3dde7370cf875e4e657b4331b1b4a31.png!w80" group-title="Live Event",Cong An Ha Noi FC vs Vikingur Reykjavik Nữ Live
+https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iv92g9cgk9&s=29xe8m7v9rg37mfagaz9t
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa17724405028a3e21a2a2372736aa757.png!w80" group-title="Live Event",Lion City vs CLB Persib Bandung Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pjiom52dty7j&s=cnagvx712etc009uvapa
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3ab85cf20a3ed001a60a9fcd8ec09afe.png!w80" group-title="Live Event",CLB Johor Darul Takzim vs Sơn Vương Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni01no8i4qn&s=qshuq0lxswi4d2n8wbqv
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff4bd932b7d276a93696f4491f334c932.png!w80" group-title="Live Event",Persijap Jepara vs Persita Live
+https://teleghor.online/api/events/proxy.m3u8?m=ezk96i389y9h1kn&s=1adzv8xi3llfuoa84ampo
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb3aa22f8a2dec46b030d43c4df1b255a.png!w80" group-title="Live Event",Kerala Blasters vs Hyderabad Live
+https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2rjogi879&s=1msg8ehthyr18bnw5wbp1k
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F71498ba69f8f5738fd59770c6a44ad7f.png!w80" group-title="Live Event",Borac 1926 vs FK Dubocica Live
+https://teleghor.online/api/events/proxy.m3u8?m=63kv9igyz9zhx7e&s=1c1lijvvmfr17haw20o3cy
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd38ebf2235f13b48c27432c4739e6b7a.png!w80" group-title="Live Event",Al Shimali vs CLB MOIK Live
+https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4jxn0awql&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F77262bf30fc207b07b935bb84bcaf8f2.png!w80" group-title="Live Event",Metalac vs Vozdovac Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4y1vnb4qn&s=23wu41tsdc4139tqkhk3t6
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc3b8d20e9dfa2c4e81773a78b673413d.png!w80" group-title="Live Event",Abha vs Al-Riyadh Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1xe4dam7x&s=16ge081ixaa6ifmcy39ja
+
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
 https://starsportshindiii.pages.dev/720p.m3u8
 
