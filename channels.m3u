@@ -1,12 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F77da2f07ed6c94afa27b5f113bea7ebe.png!w80" group-title="Live Event",Peru vs Panama Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28x9zfxq3&s=13fh4g6htmjxrohkskn18
-
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4ee24366d09a9239bb2c4207a5008111.png!w80" group-title="Live Event",Atletico Nacional vs CLB Once Caldas Live
 https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1loypiwql&s=29o2w1gi6z01gx0l6sgmz8
 
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3e5d2a8571f005656c62c1b0bdbaae03.png!w80" group-title="Live Event",CLB Santa Fe vs Medellin Independiente Live
 https://teleghor.online/api/events/proxy.m3u8?m=oj7x9imw9g2b47g&s=1vacrh12ua21ht0go4p9fq
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F50dbc9a21f9981c226058e1dd40c7bfd.png!w80" group-title="Live Event",Real Espana vs Olimpia Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28gn5sxq3&s=zd3sdc2rvt2er3wum8tyo
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80" group-title="Live Event",Alajuelense vs CLB Deportivo Saprissa Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rzvwsy7j&s=9jcl8fypkfbgvpx29aki
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1b3145c36b91e56bd3e1329351ad2258.png!w80" group-title="Live Event",Chivas Guadalajara Women vs Monterrey Women Live
+https://teleghor.online/api/events/proxy.m3u8?m=63kv9i6mpevcx7e&s=1dexvozoblcja1apg5mwh
+
+#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
+https://starsportshindiii.pages.dev/720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
@@ -16,9 +25,6 @@ https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00
 
 #EXTINF:-1 tvg-logo="" group-title="Cartoon",Nick Bangla
 http://live.balajibroadband.com:3500/live/1341.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="Bangla",Quran TV
-http://m.live.net.sa:1935/live/quran/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Documentary",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/469e66fc-bf14-4510-a26d-62cc0eb945f1/0.m3u8
@@ -1178,9 +1184,6 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Religious",Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Documentary",Alone By History
-https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="Sports",Bein Sports 1
 http://27.124.71.27/beIN_Sports_1/index.m3u8
 
@@ -1370,9 +1373,6 @@ https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Kids",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2snahLk.png" group-title="Bangla",JonmoBhumi TV
-https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://jtbsclassic.dpdns.org/logo.png" group-title="Bangla",JTBS Classic
 https://jtbsclassic.dpdns.org/live.m3u8
 
@@ -1417,6 +1417,9 @@ https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chu
 
 #EXTINF:-1 tvg-logo="" group-title="Kids",Baby Shark TV [Backup 1]
 https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/2c0c7ee0-9bd0-4a78-8719-57daf38309a0/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Alone By History
+https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Kids",Toon Goggles Junior [Backup 1]
 https://d3i6upqaqzosi1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/5a15353a-7d2c-4c35-bcec-7f604f450603/0.m3u8
@@ -1531,3 +1534,33 @@ https://server.zillarbarta.com/zbcatun/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Documentary",M3U World 4K
 https://m3uworld4k.paid4k.workers.dev/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="Bangla",News 21 Bangla TV
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png" group-title="Religious",ZB Bhakti
+https://server.zillarbarta.com/zbbhakti/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="Bangla News",ZillarBarta News
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png" group-title="Bangla",SNB Cinema
+http://103.182.83.246/hls/snbcinema.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-59-483.png" group-title="Bangla",Rana Cable TV
+https://ranacable.duckdns.org/RanaCableTV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-02-882.png" group-title="Music",Rana Cable Music
+https://ranacable.duckdns.org/RanaCableMusic/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_channel_1.png" group-title="Bangla News",Channel 1
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ktv_bangla.png" group-title="Bangla",KTV Bangla
+https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atv.png" group-title="Bangla",ATV USA
+http://cdn.live247stream.com/atvusa/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/community-tv.png" group-title="Bangla",Community TV
+https://cdn.streamcast.xyz/ctvusa/index.fmp4.m3u8

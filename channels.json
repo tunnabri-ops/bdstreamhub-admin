@@ -1,17 +1,5 @@
 [
  {
-  "name": "Peru vs Panama Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F77da2f07ed6c94afa27b5f113bea7ebe.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28x9zfxq3&s=13fh4g6htmjxrohkskn18"
- },
- {
-  "name": "Peru vs Panama Live",
-  "group": "Live Event",
-  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F77da2f07ed6c94afa27b5f113bea7ebe.png!w80",
-  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28x9zfxq3&s=a6tzupt4k11lfwqqx8tvv"
- },
- {
   "name": "Atletico Nacional vs CLB Once Caldas Live",
   "group": "Live Event",
   "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4ee24366d09a9239bb2c4207a5008111.png!w80",
@@ -36,6 +24,54 @@
   "url": "https://teleghor.online/api/events/proxy.m3u8?m=oj7x9imw9g2b47g&s=13h2gux66v81jzdlmqlrex"
  },
  {
+  "name": "Real Espana vs Olimpia Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F50dbc9a21f9981c226058e1dd40c7bfd.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28gn5sxq3&s=zd3sdc2rvt2er3wum8tyo"
+ },
+ {
+  "name": "Real Espana vs Olimpia Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F50dbc9a21f9981c226058e1dd40c7bfd.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28gn5sxq3&s=14qm223dvjlpxvp2m41a"
+ },
+ {
+  "name": "Alajuelense vs CLB Deportivo Saprissa Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rzvwsy7j&s=9jcl8fypkfbgvpx29aki"
+ },
+ {
+  "name": "Alajuelense vs CLB Deportivo Saprissa Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rzvwsy7j&s=7jpsvc1ry2plkdk3oo23"
+ },
+ {
+  "name": "Chivas Guadalajara Women vs Monterrey Women Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1b3145c36b91e56bd3e1329351ad2258.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9i6mpevcx7e&s=1dexvozoblcja1apg5mwh"
+ },
+ {
+  "name": "Chivas Guadalajara Women vs Monterrey Women Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1b3145c36b91e56bd3e1329351ad2258.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=63kv9i6mpevcx7e&s=gzy9iv3jf4thcnftvkmf"
+ },
+ {
+  "name": "Australia vs New Zealand Live",
+  "group": "Live Event",
+  "logo": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
+  "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+ },
+ {
+  "name": "Australia vs New Zealand Live",
+  "group": "Live Event",
+  "logo": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
+  "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+ },
+ {
   "name": "Sonar Bangla",
   "group": "Bangla",
   "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
@@ -52,12 +88,6 @@
   "group": "Cartoon",
   "logo": "",
   "url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
- },
- {
-  "name": "Quran TV",
-  "group": "Bangla",
-  "logo": "",
-  "url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8"
  },
  {
   "name": "Autentic History",
@@ -2670,12 +2700,6 @@
   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
  },
  {
-  "name": "Alone By History",
-  "group": "Documentary",
-  "logo": "",
-  "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8"
- },
- {
   "name": "Bein Sports 1",
   "group": "Sports",
   "logo": "",
@@ -3612,18 +3636,6 @@
   "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_5.m3u8"
  },
  {
-  "name": "Alone By History",
-  "group": "Documentary",
-  "logo": "",
-  "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261013T134051.m3u8"
- },
- {
-  "name": "Alone By History",
-  "group": "Documentary",
-  "logo": "",
-  "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261013T134051.m3u8"
- },
- {
   "name": "Shubh Cinema TV",
   "group": "Movies",
   "logo": "",
@@ -3880,12 +3892,6 @@
   "group": "Kids",
   "logo": "",
   "url": "https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8"
- },
- {
-  "name": "JonmoBhumi TV",
-  "group": "Bangla",
-  "logo": "https://i.imgur.com/2snahLk.png",
-  "url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
  },
  {
   "name": "JTBS Classic",
@@ -4768,5 +4774,71 @@
   "group": "Bangla",
   "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png",
   "url": "https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8"
+ },
+ {
+  "name": "News 21 Bangla TV",
+  "group": "Bangla",
+  "logo": "https://i.imgur.com/ijuJfmd.png",
+  "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+ },
+ {
+  "name": "ZB Bhakti",
+  "group": "Religious",
+  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png",
+  "url": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
+ },
+ {
+  "name": "ZillarBarta News",
+  "group": "Bangla News",
+  "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
+  "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8"
+ },
+ {
+  "name": "Jalsha Movies",
+  "group": "Indian Bangla",
+  "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jalsha_movies_hd.png",
+  "url": "https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8"
+ },
+ {
+  "name": "SNB Cinema",
+  "group": "Bangla",
+  "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png",
+  "url": "http://103.182.83.246/hls/snbcinema.m3u8"
+ },
+ {
+  "name": "Rana Cable TV",
+  "group": "Bangla",
+  "logo": "https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-59-483.png",
+  "url": "https://ranacable.duckdns.org/RanaCableTV/index.m3u8"
+ },
+ {
+  "name": "Rana Cable Music",
+  "group": "Music",
+  "logo": "https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-02-882.png",
+  "url": "https://ranacable.duckdns.org/RanaCableMusic/index.m3u8"
+ },
+ {
+  "name": "Channel 1",
+  "group": "Bangla News",
+  "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_channel_1.png",
+  "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
+ },
+ {
+  "name": "KTV Bangla",
+  "group": "Bangla",
+  "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ktv_bangla.png",
+  "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8"
+ },
+ {
+  "name": "ATV USA",
+  "group": "Bangla",
+  "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atv.png",
+  "url": "http://cdn.live247stream.com/atvusa/tv/playlist.m3u8"
+ },
+ {
+  "name": "Community TV",
+  "group": "Bangla",
+  "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/community-tv.png",
+  "url": "https://cdn.streamcast.xyz/ctvusa/index.fmp4.m3u8"
  }
 ]
