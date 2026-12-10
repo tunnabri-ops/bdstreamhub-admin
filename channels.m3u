@@ -1,13 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F50dbc9a21f9981c226058e1dd40c7bfd.png!w80" group-title="Live Event",Real Espana vs Olimpia Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i28gn5sxq3&s=zd3sdc2rvt2er3wum8tyo
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80" group-title="Live Event",Alajuelense vs CLB Deportivo Saprissa Live
-https://teleghor.online/api/events/proxy.m3u8?m=o17pji4rzvwsy7j&s=9jcl8fypkfbgvpx29aki
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1b3145c36b91e56bd3e1329351ad2258.png!w80" group-title="Live Event",Chivas Guadalajara Women vs Monterrey Women Live
-https://teleghor.online/api/events/proxy.m3u8?m=63kv9i6mpevcx7e&s=1dexvozoblcja1apg5mwh
-
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
 https://starsportshindiii.pages.dev/720p.m3u8
 
