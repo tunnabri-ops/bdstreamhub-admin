@@ -1552,3 +1552,195 @@ http://cdn.live247stream.com/atvusa/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/community-tv.png" group-title="Bangla",Community TV
 https://cdn.streamcast.xyz/ctvusa/index.fmp4.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",Love Island Danmark HD
+https://jmp2.uk/plu-61c19bfb3bf4940007804d32.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",Luxusfaelden
+https://jmp2.uk/plu-61c19165decece0007e9b2f3.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",Pluto TV Danske klassiker
+https://jmp2.uk/plu-67d2b814fe36d6e7b1d2318a.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Pluto TV Juniorklubben
+https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",Pluto TV Komedie
+https://jmp2.uk/plu-61c1e3a679a4390007c78136.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Cartoon",Pluto TV Tegnefilm
+https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",Pluto TV Ungdomsserier
+https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",T13
+https://redirector.dps.live/hls/t13/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",13 Cultura
+https://redirector.dps.live/hls/13cultura/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="International",13 Go
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="International",13 Internacional
+https://redirector.dps.live/hls/13intav/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",13 Festival
+https://redirector.dps.live/hls/13festival/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",13 Cocina
+https://redirector.dps.live/hls/13cocina/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",13 Viajes
+https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",13 Pop
+https://redirector.dps.live/hls/13pop/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",13 Realities
+https://redirector.dps.live/hls/13realities/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",13 Teleseries
+https://redirector.dps.live/hls/13t/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="" group-title="International",TVN 3
+https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 2 - San Antonio
+http://unlimited1-us.dps.live/canal2/canal2.smil/canal2/livestream1/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",NET TV HD
+https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Garage TV
+https://stream1.sersat.com/hls/garagetv.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Telemax HD
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Argentinisima Satelital
+https://stream1.sersat.com/hls/argentinisima.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Chaco TV
+https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",RTN Neuquén
+http://media.neuquen.gov.ar/rtn/television/chunklist_w1330236482.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Power HD - Pinamar
+https://live2.tensila.com/1-1-1.power-tv/hls/live/mystream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 2 Telpin - Pinamar
+https://mistserver.telpin.com.ar:8443/hls/telpinlive/main_stream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 4 - Esquel
+http://streaming.arcast.com.ar:1935/canal4esquel/canal4esquel/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 4 - Posadas
+https://iptv.ixfo.com.ar:30443/live-HD/C4POS/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 7 - Catamarca
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 7 - Jujuy
+https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canal 13 - La Rioja
+http://arcast.net:1935/mp/mp/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Metro TV
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Orbit TV
+https://edge.essastream.com/orbittv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Radio",Radio Soberania
+https://tls-cl.cdnz.cl/radiosoberania/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",Retro TV
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Mexiquense
+https://5ca3e84a76d30.streamlock.net:443/mexiquense/videomexiquense/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Cultura 24 TV
+https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Sports",Ovación
+http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",RT Documentary Channel
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_800Kb.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International News",RT en Español
+https://rt-esp.rttv.com/live/rtesp/playlist_800Kb.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",EBNEZER TV
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/chunklist_w1890510547_b1256000.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Naranja TV
+https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International News",Telesur
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",America TeVé
+https://live.gideo.video/americateve2/master.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",AKC TV
+https://install.akctvcontrol.com/speed/broadcast/140/desktop-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Movies",American Horrors
+http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",BET Pluto
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ca670f6593a5d78f0e85aed/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c271cb2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9e4dfe90-0228-4bbb-b7cd-1e422a0e7cbb
+
+#EXTINF:-1 tvg-logo="" group-title="International News",Boston 25 News
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/632b62b3982d0d000755a2be/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2743c6-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f6390858-5ff7-40b8-83c2-2d2baded2800
+
+#EXTINF:-1 tvg-logo="" group-title="International News",CBS New York
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Classic Arts Showcase
+https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Key TV
+http://media4.tripsmarter.com:1935/LiveTV/KTVHD/chunklist_w363623166.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International News",Weather Nation
+https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",HSE24
+https://hse24.akamaized.net/hls/live/2006663/hse24/master_900p25.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International News",CGTN Français
+https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist480p.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Canale 7
+http://wms.shared.streamshow.it:1935/canale7/canale7/chunklist_w2119880980.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Super TV
+http://wms.shared.streamshow.it:1935/supertv/supertv/chunklist_w576569944.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Bethel
+https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Radio",Radio Agricultura (Chile)
+https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",E-Parana
+http://200.189.113.201/hls/tve.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",PUC TV Goias
+https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Movies",The Beast (2026)
+http://sad265724.sadrip.com/files/aa/VIRnwOW82DzsTPUrMw3nA9gEZ1Y9yqCwkFp.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entertainment",FOX SOUL
+https://foxsoul-vizio.amagi.tv/playlist.m3u8
