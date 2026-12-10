@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F33da8849c2f088cfd0f49830c674c9a2.png!w80" group-title="Live Event",Udon Banjan United vs Rayong FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2di3ooglhz73&s=9jcl8fypkfbgvpx29aki
+
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
 https://starsportshindiii.pages.dev/720p.m3u8
 
