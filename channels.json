@@ -1,5 +1,17 @@
 [
  {
+  "name": "CLB Independiente del Valle vs CLB Universidad Catolica Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcb9797fa8614b9664231a4861ed71875.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2di3gmdgsz73&s=13fh4g6htmjxrohkskn18"
+ },
+ {
+  "name": "CLB Independiente del Valle vs CLB Universidad Catolica Live",
+  "group": "Live Event",
+  "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcb9797fa8614b9664231a4861ed71875.png!w80",
+  "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2di3gmdgsz73&s=a6tzupt4k11lfwqqx8tvv"
+ },
+ {
   "name": "Australia vs New Zealand Live",
   "group": "Live Event",
   "logo": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
