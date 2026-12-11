@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a79a11cfb91e468fed7174e9a6b58f3.png!w80" group-title="Live Event",Adelaide Nữ vs Sydney Nữ Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owip5y83bgq0&s=1kskkk7yht13zvcru2k59
+
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
 https://starsportshindiii.pages.dev/720p.m3u8
 
