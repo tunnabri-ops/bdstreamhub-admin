@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6dff2291fe2e822de2e8068a182c4759.jpg!w80" group-title="Live Event",Preston Lions vs South Melbourne Live
-https://teleghor.online/api/events/proxy.m3u8?m=j374oi4dv43tgqo&s=1adzv8xi3llfuoa84ampo
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6793db4ef5830c24f59b143704abadb1.png!w80" group-title="Live Event",Sabah vs Kuala Lumpur City FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwey1gtrkv&s=9jcl8fypkfbgvpx29aki
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F37d454553ae43e27e90cfa76be033b88.png!w80" group-title="Live Event",Keshla vs Sumgayit FK Live
-https://teleghor.online/api/events/proxy.m3u8?m=m2q15izyw8nie76&s=1c1lijvvmfr17haw20o3cy
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9610ddd41e9e46f5db6a61850e1e0183.png!w80" group-title="Live Event",Đại học Văn Hiến vs Than Quảng Ninh Live
-https://teleghor.online/api/events/proxy.m3u8?m=o17pjio5ln4hy7j&s=1msg8ehthyr18bnw5wbp1k
-
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
 https://starsportshindiii.pages.dev/720p.m3u8
 
