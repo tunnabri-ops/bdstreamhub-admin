@@ -1,12 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d9f49c182f05d684f38fbb480eba34b.png!w80" group-title="Live Event",CLB Deportivo Saprissa vs Alajuelense Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5y3mzam7x&s=fou7i4sfc01wwcc6ngra
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F527dcdb6260004a2c8f61fae9345f133.png!w80" group-title="Live Event",Vancouver Whitecaps vs Thành phố St. Louis SC Live
-https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1l090twql&s=29o2w1gi6z01gx0l6sgmz8
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc32ddb0be3a23ceca9a2ccfb599438eb.png!w80" group-title="Live Event",Monterrey Nữ vs Chivas Guadalajara Nữ Live
-https://teleghor.online/api/events/proxy.m3u8?m=vrqwni0od59t4qn&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F78ddaaa79d9502f5e2df0fbb6261f937.png!w80" group-title="Live Event",Yokohama F. Marinos vs V Varen Nagasaki Live
+https://teleghor.online/api/events/proxy.m3u8?m=jek33i8rv8ni9ko&s=9jcl8fypkfbgvpx29aki
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/2.png" group-title="Live Event",Australia vs New Zealand Live
 https://starsportshindiii.pages.dev/720p.m3u8
