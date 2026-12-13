@@ -1,27 +1,39 @@
 [
   {
-    "name": "CLB New England Revolution vs Charlotte FC Live",
+    "name": "CLB Deportivo Saprissa vs Alajuelense Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e1gmae76&s=780pwvknpo26iggc4plux"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d9f49c182f05d684f38fbb480eba34b.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5y3mzam7x&s=fou7i4sfc01wwcc6ngra"
   },
   {
-    "name": "CLB New England Revolution vs Charlotte FC Live",
+    "name": "CLB Deportivo Saprissa vs Alajuelense Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e1gmae76&s=26qv30elf62i37sqz5c91"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d9f49c182f05d684f38fbb480eba34b.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5y3mzam7x&s=eknmvm1vkr10lf6kvy32x"
   },
   {
-    "name": "CLB Rosario Central vs River Plate Live",
+    "name": "Vancouver Whitecaps vs Thành phố St. Louis SC Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F925e9365900b159acf4493eb401fdc18.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxyy3av75&s=13fh4g6htmjxrohkskn18"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F527dcdb6260004a2c8f61fae9345f133.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1l090twql&s=29o2w1gi6z01gx0l6sgmz8"
   },
   {
-    "name": "CLB Rosario Central vs River Plate Live",
+    "name": "Vancouver Whitecaps vs Thành phố St. Louis SC Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F925e9365900b159acf4493eb401fdc18.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxyy3av75&s=a6tzupt4k11lfwqqx8tvv"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F527dcdb6260004a2c8f61fae9345f133.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1l090twql&s=l53q3kczp09sxahxa40n"
+  },
+  {
+    "name": "Monterrey Nữ vs Chivas Guadalajara Nữ Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc32ddb0be3a23ceca9a2ccfb599438eb.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni0od59t4qn&s=13fh4g6htmjxrohkskn18"
+  },
+  {
+    "name": "Monterrey Nữ vs Chivas Guadalajara Nữ Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc32ddb0be3a23ceca9a2ccfb599438eb.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni0od59t4qn&s=a6tzupt4k11lfwqqx8tvv"
   },
   {
     "name": "Australia vs New Zealand Live",
@@ -1776,12 +1788,6 @@
     "url": "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
   },
   {
-    "name": "Channel Europe",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_europe.png",
-    "url": "https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8"
-  },
-  {
     "name": "Channel S UK",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png",
@@ -3136,12 +3142,6 @@
     "group": "Sports",
     "logo": "",
     "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-  },
-  {
-    "name": "Arena Sport 1",
-    "group": "Sports",
-    "logo": "",
-    "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
   },
   {
     "name": "Rajdhani TV",
@@ -4650,12 +4650,6 @@
     "url": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
   },
   {
-    "name": "ZillarBarta News",
-    "group": "Bangla News",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
-    "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8"
-  },
-  {
     "name": "SNB Cinema",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png",
@@ -5278,5 +5272,23 @@
     "group": "Sports",
     "logo": "https://i.imgur.com/ZkuZmIo.png",
     "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+  },
+  {
+    "name": "JonmoBhumi TV",
+    "group": "Bangla",
+    "logo": "https://i.imgur.com/2snahLk.png",
+    "url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
+  },
+  {
+    "name": "Matribhumi TV",
+    "group": "Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
+    "url": "http://live.playmax.live/matribhumi/index.m3u8"
+  },
+  {
+    "name": "Sananda Tv",
+    "group": "Entertainment",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d0/Sananda_TV_Logo.jpg/330px-Sananda_TV_Logo.jpg",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8"
   }
 ]
