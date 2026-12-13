@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png!w80" group-title="Live Event",CLB New England Revolution vs Charlotte FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e1gmae76&s=780pwvknpo26iggc4plux
+
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F925e9365900b159acf4493eb401fdc18.png!w80" group-title="Live Event",CLB Rosario Central vs River Plate Live
 https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxyy3av75&s=13fh4g6htmjxrohkskn18
 
