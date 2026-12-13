@@ -1,9 +1,15 @@
 [
   {
-    "name": "India vs Sri Lanka Live",
+    "name": "CLB Coventry City vs Aston Villa Live",
     "group": "Live Event",
-    "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796885128540x302.jpg",
-    "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F759f19ccaecadd33a5c09b535e543410.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjiomdexhy7j&s=29xe8m7v9rg37mfagaz9t"
+  },
+  {
+    "name": "CLB Coventry City vs Aston Villa Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F759f19ccaecadd33a5c09b535e543410.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjiomdexhy7j&s=1irtwkakf8nfg5tbd3xd"
   },
   {
     "name": "Tây Ban Nha U17 vs Ý U17 Live",
@@ -18,6 +24,18 @@
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imjgd4t9ko&s=cp3en7yt401ri7k2usss"
   },
   {
+    "name": "TSG 1899 Hoffenheim vs FC Bayern München Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F72ab7862a610b350aef7650ec0e06e06.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96i31e3gh1kn&s=cnagvx712etc009uvapa"
+  },
+  {
+    "name": "TSG 1899 Hoffenheim vs FC Bayern München Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F72ab7862a610b350aef7650ec0e06e06.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96i31e3gh1kn&s=juzq0s018x1kqs7rx5fx3"
+  },
+  {
     "name": "Dep. La Coruna vs Athletic Bilbao Live",
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe28443c9a1a5b87394ed79c3690ebbd7.png!w80",
@@ -30,16 +48,16 @@
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwvd2xarkv&s=gzy9iv3jf4thcnftvkmf"
   },
   {
-    "name": "1. FSV Mainz 05 vs SC Freiburg Live",
+    "name": "Stade Rennais vs AS Monaco Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F903089d338485f6c68fbc5da690a0628.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8pg00u879&s=1msg8ehthyr18bnw5wbp1k"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Feab8f0e847742fd328bb581299bd99ca.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ige52rugk2&s=c5h6n7hmuiyztnl7o3v1"
   },
   {
-    "name": "1. FSV Mainz 05 vs SC Freiburg Live",
+    "name": "Stade Rennais vs AS Monaco Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F903089d338485f6c68fbc5da690a0628.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8pg00u879&s=1bv7otsfvfpelptyo6jsc"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Feab8f0e847742fd328bb581299bd99ca.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ige52rugk2&s=1vzgbgtkh9q2f8e4avqvjc"
   },
   {
     "name": "Moreirense vs Famalicao Live",
@@ -100,18 +118,6 @@
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdff00f1fd4a7dd2feac000b462416867.png!w80",
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5j3j9uo7r&s=8a9vq41p679p6yjetik3"
-  },
-  {
-    "name": "Stade Rennais vs AS Monaco Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Feab8f0e847742fd328bb581299bd99ca.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ige52rugk2&s=c5h6n7hmuiyztnl7o3v1"
-  },
-  {
-    "name": "Stade Rennais vs AS Monaco Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Feab8f0e847742fd328bb581299bd99ca.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ige52rugk2&s=1vzgbgtkh9q2f8e4avqvjc"
   },
   {
     "name": "Sonar Bangla",
