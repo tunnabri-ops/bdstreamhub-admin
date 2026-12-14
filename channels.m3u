@@ -1,21 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F262691204102d2200797f0ac34efb316.png!w80" group-title="Live Event",CLB Hull City vs Tottenham Hotspur Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xivzr3dsokr&s=29xe8m7v9rg37mfagaz9t
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F214049d4df11756a2eb21bbd8266e2a1.png!w80" group-title="Live Event",CLB Espanyol vs Celta Vigo Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763i5846wuo7r&s=c5h6n7hmuiyztnl7o3v1
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdc0e43b95c6676c54415bac168472aa4.png!w80" group-title="Live Event",Juventus F.C. vs A.C. Monza Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirpgj2cz73&s=cnagvx712etc009uvapa
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1d6e461df015562ab49d5b6af780d256.png!w80" group-title="Live Event",Eldense vs Andorra Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8pv0ji879&s=qshuq0lxswi4d2n8wbqv
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa1591aae4ee4d750684ee71c6c78a332.png!w80" group-title="Live Event",Sochaux vs Montpellier HSC Live
-https://teleghor.online/api/events/proxy.m3u8?m=ezk96i3rm43t1kn&s=1c1lijvvmfr17haw20o3cy
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F78360445c12fa3fdc8b489486fff4eb6.png!w80" group-title="Live Event",Benfica vs Braga Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763i5j232fo7r&s=fou7i4sfc01wwcc6ngra
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2c51e33f6e7a7a3eed10d03fdb9ffb8.png!w80" group-title="Live Event",U. Catolica vs Everton Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxmelbv75&s=29o2w1gi6z01gx0l6sgmz8
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
@@ -1631,9 +1616,6 @@ https://5ca3e84a76d30.streamlock.net:443/mexiquense/videomexiquense/playlist.m3u
 #EXTINF:-1 tvg-logo="" group-title="Documentary",Cultura 24 TV
 https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Sports",Ovación
-http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="Documentary",RT Documentary Channel
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_800Kb.m3u8
 
@@ -1804,3 +1786,66 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 
 #EXTINF:-1 tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" group-title="News",NAN TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",AMC Thrillers
+https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Bahrain Quran
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w819313000_b2487000.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",AMC Presents
+https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Sports",ACE TV Sports
+https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/1280x720_2500000/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",LooLoo Kids TV
+https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/1280x720_3000140/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Ax Men
+https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/27f4e652-b00c-4b90-8956-16fbbe4cdb9b/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Movies",Epic Bhojpuri Digital
+https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/5327eed1-3f88-48f3-bbc8-49642a30b689/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",DocuBay TV
+https://cc-mgr91yrk4pehy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/526e6c0f-6c91-4756-b398-efe8b1ac531a/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Epic Kids
+https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/44f20346-5ba5-42a7-ab7a-646f4f49aa1c/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Epic Crimes
+https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/c91d0426-d392-4492-990c-c49586e797be/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Deadly Women
+https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Crime Scene TV
+https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Crime & Justice
+https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/3ed733ff-d7b8-4991-957e-81ce6596caff/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Barbie and Friends
+https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Kartoon Channel!
+https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/f2a5f89c-0ee1-45fc-bdbe-da90fff736c4/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",ADN TV+
+https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/7970f32d-0c52-4763-8170-53040e4e56d9/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Duck TV
+https://d6lk10bkdgfae.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/001d9b6c-1830-4fd2-8c76-bedfbdd4cc2e/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Lego Channel
+https://dltiqboxjw21d.cloudfront.net/index/1.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Movies",Colour Blind
+https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/c25f5b73838af53c89eed810c6a4d954/0.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Sports",Chrono
+https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/3f08149cf89e0a1edab2538d40922abb/0.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="News",News 21 Bangla TV
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
