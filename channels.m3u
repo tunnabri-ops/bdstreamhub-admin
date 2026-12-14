@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda85ffb03146e72ce9928729dcabda51.png!w80" group-title="Live Event",Persita vs Bhayangkara Solo Live
-https://teleghor.online/api/events/proxy.m3u8?m=o17pjioxg1rfy7j&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F545790121cf7b80b0f02caec40a31ea6.png!w80" group-title="Live Event",Yangon Utd vs Shan United Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xivoz3dsokr&s=9jcl8fypkfbgvpx29aki
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1a64731cd883e9d734e29a83301ea849.png!w80" group-title="Live Event",PSIM Yogyakarta vs Arema Malang Live
-https://teleghor.online/api/events/proxy.m3u8?m=jr7owip09zjhgq0&s=29o2w1gi6z01gx0l6sgmz8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F19ec1494454de9b2f61bdf76bdaf5838.png!w80" group-title="Live Event",Rajasthan Club vs FC Bengaluru United Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pji40ryehy7j&s=1msg8ehthyr18bnw5wbp1k
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
