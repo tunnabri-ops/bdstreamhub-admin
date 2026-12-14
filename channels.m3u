@@ -1,6 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8941e026a8debbd82633b019552e1515.png!w80" group-title="Live Event",Alianza Lima vs U. de Deportes Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i39pj1u47e&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3e5d2a8571f005656c62c1b0bdbaae03.png!w80" group-title="Live Event",Santa Fe vs Bucaramanga Live
+https://teleghor.online/api/events/proxy.m3u8?m=o07dnin6vz6smkn&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb3c66f6f52c354c8f7281e49485b2f2b.png!w80" group-title="Live Event",Antigua GFC vs Xelaju Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owiyln30tgq0&s=13fh4g6htmjxrohkskn18
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
