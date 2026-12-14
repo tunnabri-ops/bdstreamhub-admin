@@ -1,9 +1,18 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F545790121cf7b80b0f02caec40a31ea6.png!w80" group-title="Live Event",Yangon Utd vs Shan United Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xivoz3dsokr&s=9jcl8fypkfbgvpx29aki
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc80d70c62b8f67dd121a1be0d574bfd5.png!w80" group-title="Live Event",CLB Persik Kediri vs Persijap Jepara Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3w4xxcxq3&s=1kskkk7yht13zvcru2k59
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F19ec1494454de9b2f61bdf76bdaf5838.png!w80" group-title="Live Event",Rajasthan Club vs FC Bengaluru United Live
-https://teleghor.online/api/events/proxy.m3u8?m=o17pji40ryehy7j&s=1msg8ehthyr18bnw5wbp1k
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb2004093bf25a5a8d1768970d6e49d71.png!w80" group-title="Live Event",CLB Persib Bandung vs CLB PSS Sleman Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi182noim7x&s=1dexvozoblcja1apg5mwh
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" group-title="Live Event",Al Taee vs Al Najma Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3pwy4uxq3&s=1adzv8xi3llfuoa84ampo
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb728ec120708bb81d6b9ab29a32d7a52.png!w80" group-title="Live Event",Police Tero vs Chiangmai Utd Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owipg4gdhgq0&s=16ge081ixaa6ifmcy39ja
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcafc44f8b7a062e47efc9d224354cbfa.png!w80" group-title="Live Event",Tripoli vs Nejmeh SC Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni01m8gf4qn&s=9jcl8fypkfbgvpx29aki
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
