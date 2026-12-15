@@ -1,17 +1,5 @@
 [
   {
-    "name": "Club America Nữ vs U.N.A.M.- Pumas Nữ Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F988d4c293006d45d1f453c9ee2884022.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dnindrpvamkn&s=13fh4g6htmjxrohkskn18"
-  },
-  {
-    "name": "Club America Nữ vs U.N.A.M.- Pumas Nữ Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F988d4c293006d45d1f453c9ee2884022.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dnindrpvamkn&s=a6tzupt4k11lfwqqx8tvv"
-  },
-  {
     "name": "Sonar Bangla",
     "group": "Bangla",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
@@ -2004,12 +1992,6 @@
     "url": "http://94.136.188.21:8000/live/rctvsangbad/index.m3u8"
   },
   {
-    "name": "RTV",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rtv.svg",
-    "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
-  },
-  {
     "name": "Rana Cables",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rana_cables.png",
@@ -2254,12 +2236,6 @@
     "group": "International News",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_news.png",
     "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "France 24 English",
-    "group": "International News",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/france_24.png",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/fr24.stream/playlist.m3u8"
   },
   {
     "name": "Free Speech TV",
@@ -5590,5 +5566,209 @@
     "group": "News",
     "logo": "https://i.imgur.com/ijuJfmd.png",
     "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+  },
+  {
+    "name": "Channel Europe",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8"
+  },
+  {
+    "name": "AYM Sports",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://aym-as.otteravision.com/aym/as/as_1080p.m3u8"
+  },
+  {
+    "name": "BEK TV Sports",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/chunklist_b3596000_slENG.m3u8"
+  },
+  {
+    "name": "Big 12 Studios",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://d18pj8s9gbivdq.cloudfront.net/1080p-vtt/index.m3u8"
+  },
+  {
+    "name": "ACC Digital Network",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://raycom-accdn-firetv.amagi.tv/1080p-cc/index.m3u8"
+  },
+  {
+    "name": "2TV Sport",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8"
+  },
+  {
+    "name": "Astrakhan RU Sport",
+    "group": "Sports",
+    "logo": "",
+    "url": "http://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+  },
+  {
+    "name": "BabyFirst",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+  },
+  {
+    "name": "KiKA",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8"
+  },
+  {
+    "name": "EBS Kids",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/chunklist.m3u8"
+  },
+  {
+    "name": "Mattel Jr",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://dc6v647pwrp79.cloudfront.net/matjr.m3u8"
+  },
+  {
+    "name": "Clan (RTVE)",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8"
+  },
+  {
+    "name": "Asianet Cinema",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://b-tr1.planetcast.in/asianet/master.m3u8"
+  },
+  {
+    "name": "Asianet Movies",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Asianet",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "B4U Movies",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://cdn.pishow.tv/ott/live/419/419_0.m3u8"
+  },
+  {
+    "name": "B4U Kadak",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://cdn.pishow.tv/ott/live/227/227_0.m3u8"
+  },
+  {
+    "name": "And Picture",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8"
+  },
+  {
+    "name": "And TV",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8"
+  },
+  {
+    "name": "Colors Gujarati",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:etvguj1.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Amrita TV",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/a991fdc6-fd5b-46d4-b032-f246c9aa8963/4.m3u8"
+  },
+  {
+    "name": "DocuBox",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8"
+  },
+  {
+    "name": "Discovering China",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8"
+  },
+  {
+    "name": "Discover Pakistan",
+    "group": "Documentary",
+    "logo": "",
+    "url": "https://livecdn.live247stream.com/discoverpakistan/web/discoverpakistan/stream1/chunks.m3u8"
+  },
+  {
+    "name": "ARY QTV",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_1080p.m3u8"
+  },
+  {
+    "name": "Ahlulbayt TV",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8"
+  },
+  {
+    "name": "Ary Digital",
+    "group": "International",
+    "logo": "",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8"
+  },
+  {
+    "name": "Green Entertainment",
+    "group": "International",
+    "logo": "",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/166M/chunks.m3u8"
+  },
+  {
+    "name": "A Plus",
+    "group": "International",
+    "logo": "",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8"
+  },
+  {
+    "name": "HUM Sitaray",
+    "group": "International",
+    "logo": "",
+    "url": "https://j6nfugukcl.gpcdn.net/tile_2/1080p.m3u8"
+  },
+  {
+    "name": "7X Punjabi",
+    "group": "Music",
+    "logo": "",
+    "url": "https://7xshreeshyam.akamaized.net/7XPunjabi/tracks-v6a1/mono.m3u8"
+  },
+  {
+    "name": "Balle Balle",
+    "group": "Music",
+    "logo": "",
+    "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8"
+  },
+  {
+    "name": "BritAsiaTV",
+    "group": "Music",
+    "logo": "",
+    "url": "https://hls.autopo.st/hls/britasiatv/index.m3u8"
+  },
+  {
+    "name": "Channel Y",
+    "group": "Music",
+    "logo": "",
+    "url": "http://cdn19.live247stream.com/channely/tv/playlist.m3u8"
   }
 ]
