@@ -1,13 +1,22 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Brisbane Heat vs Sydney Sixers Live
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fedc92b9e77bc242d84f4d1332d09d311.png!w80" group-title="Live Event",Farense U23 vs Felgueiras U23 Live
+https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4x5rnfwql&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="Live Event",Pakistan Women U19 vs Indonesia Women U19 Live
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda173090450e8e2bc9722c7a386a49ae.png!w80" group-title="Live Event",Genoa U19 vs Cagliari U19 Live
+https://teleghor.online/api/events/proxy.m3u8?m=edq09ilzwnyceqx&s=1msg8ehthyr18bnw5wbp1k
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F205111004b08c5b99ee531ade038964e.png!w80" group-title="Live Event",FC Chanmari vs Gokulam Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50y6msm7x&s=29o2w1gi6z01gx0l6sgmz8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3787e09608acdc458bb8a10e9d8dfbb6.png!w80" group-title="Live Event",CLB Shabab Sahel vs CLB Al Akhaahli Alay Live
+https://teleghor.online/api/events/proxy.m3u8?m=o07dniny86msmkn&s=1adzv8xi3llfuoa84ampo
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F47ce004437d16609ce761b32e2df08d7.png!w80" group-title="Live Event",Riyadi Abbasiya vs Tadamon Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2di30wonhz73&s=y54mq4cpz6263plzg7gzq
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F608b8974ad512df1293585825bef3cee.png!w80" group-title="Live Event",Al Bukayriyah vs CLB AL Rabeea Jeddah Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1x8edfm7x&s=1kskkk7yht13zvcru2k59
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5f0fa2c7f5502f43700281d32ee636d2.png!w80" group-title="Live Event",Dhamk vs Al-Raed Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i4dgxdf47e&s=1vacrh12ua21ht0go4p9fq
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8

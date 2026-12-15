@@ -1,27 +1,75 @@
 [
   {
-    "name": "Brisbane Heat vs Sydney Sixers Live",
+    "name": "Farense U23 vs Felgueiras U23 Live",
     "group": "Live Event",
-    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png",
-    "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fedc92b9e77bc242d84f4d1332d09d311.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4x5rnfwql&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "Pakistan Women U19 vs Indonesia Women U19 Live",
+    "name": "Farense U23 vs Felgueiras U23 Live",
     "group": "Live Event",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fedc92b9e77bc242d84f4d1332d09d311.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4x5rnfwql&s=a6tzupt4k11lfwqqx8tvv"
   },
   {
-    "name": "FC Chanmari vs Gokulam Live",
+    "name": "Genoa U19 vs Cagliari U19 Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F205111004b08c5b99ee531ade038964e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50y6msm7x&s=29o2w1gi6z01gx0l6sgmz8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda173090450e8e2bc9722c7a386a49ae.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilzwnyceqx&s=1msg8ehthyr18bnw5wbp1k"
   },
   {
-    "name": "FC Chanmari vs Gokulam Live",
+    "name": "Genoa U19 vs Cagliari U19 Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F205111004b08c5b99ee531ade038964e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50y6msm7x&s=l53q3kczp09sxahxa40n"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda173090450e8e2bc9722c7a386a49ae.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09ilzwnyceqx&s=1bv7otsfvfpelptyo6jsc"
+  },
+  {
+    "name": "CLB Shabab Sahel vs CLB Al Akhaahli Alay Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3787e09608acdc458bb8a10e9d8dfbb6.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dniny86msmkn&s=1adzv8xi3llfuoa84ampo"
+  },
+  {
+    "name": "CLB Shabab Sahel vs CLB Al Akhaahli Alay Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3787e09608acdc458bb8a10e9d8dfbb6.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dniny86msmkn&s=2165sk77woscjvk8xg3za"
+  },
+  {
+    "name": "Riyadi Abbasiya vs Tadamon Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F47ce004437d16609ce761b32e2df08d7.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2di30wonhz73&s=y54mq4cpz6263plzg7gzq"
+  },
+  {
+    "name": "Riyadi Abbasiya vs Tadamon Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F47ce004437d16609ce761b32e2df08d7.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2di30wonhz73&s=t8vd0c3woaxjvsr8l4y7"
+  },
+  {
+    "name": "Al Bukayriyah vs CLB AL Rabeea Jeddah Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F608b8974ad512df1293585825bef3cee.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1x8edfm7x&s=1kskkk7yht13zvcru2k59"
+  },
+  {
+    "name": "Al Bukayriyah vs CLB AL Rabeea Jeddah Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F608b8974ad512df1293585825bef3cee.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1x8edfm7x&s=a1gmyfzoe61g1ufjpki95"
+  },
+  {
+    "name": "Dhamk vs Al-Raed Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5f0fa2c7f5502f43700281d32ee636d2.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4dgxdf47e&s=1vacrh12ua21ht0go4p9fq"
+  },
+  {
+    "name": "Dhamk vs Al-Raed Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5f0fa2c7f5502f43700281d32ee636d2.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4dgxdf47e&s=13h2gux66v81jzdlmqlrex"
   },
   {
     "name": "Sonar Bangla",
