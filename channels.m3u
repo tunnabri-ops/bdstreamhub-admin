@@ -1933,3 +1933,129 @@ https://hls.autopo.st/hls/britasiatv/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Music",Channel Y
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Tag TV
+http://cdn11.live247stream.com/tag/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",1Mus
+http://hz1.teleport.cc/HLS/HD.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",4 Kurd
+https://4kuhls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Kids",Afarin TV
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",CCTV Kunnamkulam
+https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Afra Film
+https://afrafhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Artflix Movie Classics
+https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Amozhgary TV
+https://app-live.org/live/3268334b/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Al Sunnah Al Nabawiyah
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Atomic TV
+https://atomic.streamnet.ro/atomictv.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Eman Channel
+https://cd198.anystream.uk:9092/web/emnhdweb/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Chithiram
+https://cdn.pishow.tv/ott/live/1243/master.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Anjan TV
+https://cdn.pishow.tv/ott/live/993/master.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Jalwa TV
+https://cdn4.mjunoon.tv:8087/streamtest/135M/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Dhool TV
+https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Documentary",Alone
+https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261207T144918.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Alright! TV
+https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",360TuneBox
+https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Baraza Music TV
+https://eco.streams.ovh:8081/barazatv/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Eslah TV
+https://eslahtvhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Falak TV
+https://falak.rst.ae/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",All Time Movies
+https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Avang TV
+https://hls.avang.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Bollywood Classic
+https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Al-Mahdi TV
+https://iptv.almahditv.com/almahditv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International News",Al Jazeera
+https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Al Istiqama
+https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Al-Ataba Al-Alawiya Quran TV
+https://ktvlive.online/stream/hls/ch1.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Bollywood Masala
+https://lamhas.net/bollywoodmasala/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Sports",Bicolor+ Premium
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Al-Zahra TV Turkic
+https://live.al-zahratv.com/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Baiscope TV
+https://live.ekamraott.com/baiscope/baiscope/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Ekamra Manoranjan
+https://live.ekamraott.com/manoranjan/manoranjan/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Ekamra Musiq
+https://live.ekamraott.com/musiq/musiq/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",City Vision Kannur
+https://live.skystream.in/live/citykannurcity/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",City Channel
+https://live.skystream.in/live/citytv2924/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",Joo Music
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",Alankar TV
+https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",DS9 Music
+https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Indian",B4U Bhojpuri
+https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="International",4 Music
+https://musichls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Religious",Dua Channel
+https://newyork.zeuscdn724.com/H9/index.m3u8
