@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F988d4c293006d45d1f453c9ee2884022.png!w80" group-title="Live Event",Club America Nữ vs U.N.A.M.- Pumas Nữ Live
 https://teleghor.online/api/events/proxy.m3u8?m=o07dnindrpvamkn&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2c51e33f6e7a7a3eed10d03fdb9ffb8.png!w80" group-title="Live Event",U. Catolica vs Everton Live
-https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxmelbv75&s=29o2w1gi6z01gx0l6sgmz8
-
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
@@ -1346,9 +1343,6 @@ https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="Indian Bangla",R Plus
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png" group-title="Indian Bangla",Sony Aath
-http://27.124.71.27/Sony_Aath/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png" group-title="Entertainment",Sristi TV
 https://stream.ottlive.co.in/sristitv/index.m3u8
 
@@ -1483,9 +1477,6 @@ https://m3uworld4k.paid4k.workers.dev/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png" group-title="Religious",ZB Bhakti
 https://server.zillarbarta.com/zbbhakti/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png" group-title="Bangla",SNB Cinema
-http://103.182.83.246/hls/snbcinema.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-59-483.png" group-title="Bangla",Rana Cable TV
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
@@ -1721,14 +1712,8 @@ https://archive.org/download/TheGeneral1926/The_General_1926_720p.mp4
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/Nosferatu1922" group-title="Movies",Nosferatu (1922)
 https://archive.org/download/Nosferatu1922/Nosferatu.mp4
 
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/his_girl_friday" group-title="Movies",His Girl Friday (1940)
-https://archive.org/download/his_girl_friday/his_girl_friday.mp4
-
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/detour-1945" group-title="Movies",Detour (1945)
 https://archive.org/download/detour-1945/Detour%201945.mp4
-
-#EXTINF:-1 tvg-logo="https://archive.org/services/img/HouseOnHauntedHill1959" group-title="Movies",House on Haunted Hill (1959)
-https://archive.org/download/HouseOnHauntedHill1959/House-On-Haunted-Hill.mp4
 
 #EXTINF:-1 tvg-logo="https://archive.org/services/img/CarnivalofSouls" group-title="Movies",Carnival of Souls (1962)
 https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4

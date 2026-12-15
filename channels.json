@@ -12,18 +12,6 @@
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dnindrpvamkn&s=a6tzupt4k11lfwqqx8tvv"
   },
   {
-    "name": "U. Catolica vs Everton Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2c51e33f6e7a7a3eed10d03fdb9ffb8.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxmelbv75&s=29o2w1gi6z01gx0l6sgmz8"
-  },
-  {
-    "name": "U. Catolica vs Everton Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2c51e33f6e7a7a3eed10d03fdb9ffb8.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxmelbv75&s=l53q3kczp09sxahxa40n"
-  },
-  {
     "name": "Sonar Bangla",
     "group": "Bangla",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
@@ -3918,12 +3906,6 @@
     "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
   },
   {
-    "name": "Sony Aath",
-    "group": "Indian Bangla",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
-    "url": "http://27.124.71.27/Sony_Aath/index.m3u8"
-  },
-  {
     "name": "Sristi TV",
     "group": "Entertainment",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png",
@@ -4776,12 +4758,6 @@
     "url": "https://server.zillarbarta.com/zbbhakti/index.m3u8"
   },
   {
-    "name": "SNB Cinema",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png",
-    "url": "http://103.182.83.246/hls/snbcinema.m3u8"
-  },
-  {
     "name": "Rana Cable TV",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-59-483.png",
@@ -5256,22 +5232,10 @@
     "url": "https://archive.org/download/Nosferatu1922/Nosferatu.mp4"
   },
   {
-    "name": "His Girl Friday (1940)",
-    "group": "Movies",
-    "logo": "https://archive.org/services/img/his_girl_friday",
-    "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4"
-  },
-  {
     "name": "Detour (1945)",
     "group": "Movies",
     "logo": "https://archive.org/services/img/detour-1945",
     "url": "https://archive.org/download/detour-1945/Detour%201945.mp4"
-  },
-  {
-    "name": "House on Haunted Hill (1959)",
-    "group": "Movies",
-    "logo": "https://archive.org/services/img/HouseOnHauntedHill1959",
-    "url": "https://archive.org/download/HouseOnHauntedHill1959/House-On-Haunted-Hill.mp4"
   },
   {
     "name": "Carnival of Souls (1962)",
