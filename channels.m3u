@@ -1,4 +1,8 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe5f515e5720cd281a1a53ce2950992b1.png!w80" group-title="Live Event",CLB Adelaide United vs CLB Brisbane Roar Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763i5zv53co7r&s=1zm2125s5m2qr9ve1215f
+
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
