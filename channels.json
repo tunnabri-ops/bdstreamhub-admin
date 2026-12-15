@@ -1,15 +1,27 @@
 [
   {
-    "name": "CLB Adelaide United vs CLB Brisbane Roar Live",
+    "name": "Brisbane Heat vs Sydney Sixers Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe5f515e5720cd281a1a53ce2950992b1.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5zv53co7r&s=1zm2125s5m2qr9ve1215f"
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png",
+    "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
   },
   {
-    "name": "CLB Adelaide United vs CLB Brisbane Roar Live",
+    "name": "Pakistan Women U19 vs Indonesia Women U19 Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe5f515e5720cd281a1a53ce2950992b1.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5zv53co7r&s=8xrov7p5y5223p5lehjjf"
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8"
+  },
+  {
+    "name": "FC Chanmari vs Gokulam Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F205111004b08c5b99ee531ade038964e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50y6msm7x&s=29o2w1gi6z01gx0l6sgmz8"
+  },
+  {
+    "name": "FC Chanmari vs Gokulam Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F205111004b08c5b99ee531ade038964e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50y6msm7x&s=l53q3kczp09sxahxa40n"
   },
   {
     "name": "Sonar Bangla",
