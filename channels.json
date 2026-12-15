@@ -1,29 +1,5 @@
 [
   {
-    "name": "Manchester City vs CLB Bradford City Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc4a6528a2ee147b99c9885ef24385a4e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82mlzie76&s=1ayix11w86e1we5oej7wqr"
-  },
-  {
-    "name": "Manchester City vs CLB Bradford City Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc4a6528a2ee147b99c9885ef24385a4e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82mlzie76&s=2e1043dyn0s2fmw9dd5v6e"
-  },
-  {
-    "name": "CLB Real Zaragoza vs FC Barcelona Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd81e653da8227acbde05b1bb265930eb.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dwzohokr&s=1u567suc62d2bvbonpg27n"
-  },
-  {
-    "name": "CLB Real Zaragoza vs FC Barcelona Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd81e653da8227acbde05b1bb265930eb.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dwzohokr&s=cp3en7yt401ri7k2usss"
-  },
-  {
     "name": "CLB Cartagena vs Sevilla FC Live",
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd5809db0321d41ee34ba5b481f86e01f.png!w80",
@@ -34,18 +10,6 @@
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd5809db0321d41ee34ba5b481f86e01f.png!w80",
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2di3o8l5uz73&s=8a9vq41p679p6yjetik3"
-  },
-  {
-    "name": "Bologna F.C. 1909 vs CLB Palermo Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc31f023a2cc8adbcc3e24344d81b9609.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4w20lc4qn&s=1dexvozoblcja1apg5mwh"
-  },
-  {
-    "name": "Bologna F.C. 1909 vs CLB Palermo Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc31f023a2cc8adbcc3e24344d81b9609.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4w20lc4qn&s=gzy9iv3jf4thcnftvkmf"
   },
   {
     "name": "Antequera CF vs Villarreal Live",
