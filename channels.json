@@ -1,15 +1,81 @@
 [
   {
-    "name": "Persija Jakarta vs CLB Madura United Live",
+    "name": "Kashima Antlers vs Machida Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F10db29eabad13994d9729d8983f8d21a.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4g2jpb47e&s=1zm2125s5m2qr9ve1215f"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F90ca524b1b1c17911b1bf8e425c8d96d.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8rp2agq0&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "Persija Jakarta vs CLB Madura United Live",
+    "name": "Kashima Antlers vs Machida Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F10db29eabad13994d9729d8983f8d21a.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4g2jpb47e&s=8xrov7p5y5223p5lehjjf"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F90ca524b1b1c17911b1bf8e425c8d96d.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8rp2agq0&s=a6tzupt4k11lfwqqx8tvv"
+  },
+  {
+    "name": "Gamba Osaka vs Kashiwa Reysol Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yl21uxq3&s=29o2w1gi6z01gx0l6sgmz8"
+  },
+  {
+    "name": "Gamba Osaka vs Kashiwa Reysol Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yl21uxq3&s=l53q3kczp09sxahxa40n"
+  },
+  {
+    "name": "Lecce U19 vs Như U20 Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F111187735403171f460903cb8cd42bcf.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio64wwseko&s=9jcl8fypkfbgvpx29aki"
+  },
+  {
+    "name": "Lecce U19 vs Như U20 Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F111187735403171f460903cb8cd42bcf.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio64wwseko&s=7jpsvc1ry2plkdk3oo23"
+  },
+  {
+    "name": "Shahdagh Qusar vs Al Shimali Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7825be2d4af7efb1b1abda2ec02f4ead.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i48gyrh47e&s=fou7i4sfc01wwcc6ngra"
+  },
+  {
+    "name": "Shahdagh Qusar vs Al Shimali Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7825be2d4af7efb1b1abda2ec02f4ead.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i48gyrh47e&s=eknmvm1vkr10lf6kvy32x"
+  },
+  {
+    "name": "Sông Lam Nghệ An vs SHB Đà Nẵng Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7f95b001711ce3978d498602e1d2c9fd.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivoezjsokr&s=cnagvx712etc009uvapa"
+  },
+  {
+    "name": "Sông Lam Nghệ An vs SHB Đà Nẵng Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7f95b001711ce3978d498602e1d2c9fd.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivoezjsokr&s=juzq0s018x1kqs7rx5fx3"
+  },
+  {
+    "name": "Manila Digger FC vs Buriram Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d79080ca3ed7143abccd7eda30cf692.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi12p8lfokr&s=1adzv8xi3llfuoa84ampo"
+  },
+  {
+    "name": "Manila Digger FC vs Buriram Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d79080ca3ed7143abccd7eda30cf692.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xi12p8lfokr&s=2165sk77woscjvk8xg3za"
+  },
+  {
+    "name": "Sri Lanka U19 Women vs Nepal U19 Women Live",
+    "group": "Live Event",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8"
   },
   {
     "name": "Sonar Bangla",

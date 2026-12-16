@@ -1,7 +1,25 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F10db29eabad13994d9729d8983f8d21a.png!w80" group-title="Live Event",Persija Jakarta vs CLB Madura United Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4g2jpb47e&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F90ca524b1b1c17911b1bf8e425c8d96d.png!w80" group-title="Live Event",Kashima Antlers vs Machida Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owip8rp2agq0&s=13fh4g6htmjxrohkskn18
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80" group-title="Live Event",Gamba Osaka vs Kashiwa Reysol Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3yl21uxq3&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F111187735403171f460903cb8cd42bcf.png!w80" group-title="Live Event",Lecce U19 vs Như U20 Live
+https://teleghor.online/api/events/proxy.m3u8?m=34kgmio64wwseko&s=9jcl8fypkfbgvpx29aki
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7825be2d4af7efb1b1abda2ec02f4ead.png!w80" group-title="Live Event",Shahdagh Qusar vs Al Shimali Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i48gyrh47e&s=fou7i4sfc01wwcc6ngra
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7f95b001711ce3978d498602e1d2c9fd.png!w80" group-title="Live Event",Sông Lam Nghệ An vs SHB Đà Nẵng Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xivoezjsokr&s=cnagvx712etc009uvapa
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9d79080ca3ed7143abccd7eda30cf692.png!w80" group-title="Live Event",Manila Digger FC vs Buriram Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xi12p8lfokr&s=1adzv8xi3llfuoa84ampo
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="Live Event",Sri Lanka U19 Women vs Nepal U19 Women Live
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
