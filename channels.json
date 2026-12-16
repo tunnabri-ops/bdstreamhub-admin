@@ -1,5 +1,11 @@
 [
   {
+    "name": "Bangladesh Women U19 vs UAE Women U19 Live",
+    "group": "Live Event",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8"
+  },
+  {
     "name": "Sonar Bangla",
     "group": "Bangla",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
@@ -1432,12 +1438,6 @@
     "group": "Indian Bangla",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_35e8912e73d3759eb0f9e21a815d1a80_playmist_network_10_400x400.jpg",
     "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
-  },
-  {
-    "name": "Dangal 2",
-    "group": "Indian",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c41a97b3f4c0f44bd3c609d7cbb57cef_playmist_dangal_2_400x400.jpg",
-    "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8"
   },
   {
     "name": "Discovery Turbo",
@@ -6208,5 +6208,35 @@
     "group": "Sports",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport.png",
     "url": "http://99.27.51.147:8080/Infosport/index.m3u8"
+  },
+  {
+    "name": "Global TV",
+    "group": "Bangla",
+    "logo": "https://limon-iptv-image.vercel.app/BD/Global-TV.png",
+    "url": "https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8"
+  },
+  {
+    "name": "Star Gold Select",
+    "group": "Indian",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/star-gold-select-in.png",
+    "url": "https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8"
+  },
+  {
+    "name": "Drive In Movie Channel",
+    "group": "Movies",
+    "logo": "",
+    "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/manifest.m3u8?ads.channel=6594&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=DriveInMovieChannel&ads.language=ENG&ads.user=0"
+  },
+  {
+    "name": "Gulli Girl",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://stream8.cinerama.uz/blocked/index.m3u8"
+  },
+  {
+    "name": "ACI Sport TV",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
   }
 ]
