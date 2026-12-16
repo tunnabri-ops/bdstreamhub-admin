@@ -3,7 +3,13 @@
     "name": "Bangladesh Women U19 vs UAE Women U19 Live",
     "group": "Live Event",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8"
+    "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8"
+  },
+  {
+    "name": "Portland Trail Blazers vs Denver Nuggets Live",
+    "group": "Live Event",
+    "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9dac047d-f920-41a3-8c05-00ac9f555560/master.m3u8"
   },
   {
     "name": "Sonar Bangla",
