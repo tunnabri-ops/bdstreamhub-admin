@@ -5920,5 +5920,293 @@
     "group": "Bangla",
     "logo": "https://yt3.googleusercontent.com/3JlJn-DN-H_pvVPOQKSYztOEM5BpeMBrP73UYWwsAKATSgIkfiGuMDNX",
     "url": "https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8"
+  },
+  {
+    "name": "Sony Sports Ten 2",
+    "group": "Sports",
+    "logo": "https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+  },
+  {
+    "name": "Sony Sports Ten 1",
+    "group": "Sports",
+    "logo": "https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+  },
+  {
+    "name": "SKY SPORTS GT",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_sports_gt.png",
+    "url": "http://45.171.64.30:2000/play/a08m/index.m3u8"
+  },
+  {
+    "name": "Sony Sports Ten 5 HD",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_5_hd.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8"
+  },
+  {
+    "name": "Sky Sports Cricket",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_sports_cricket.png",
+    "url": "http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8"
+  },
+  {
+    "name": "Nexus TV",
+    "group": "Bangla",
+    "logo": "https://i.imgur.com/XcJZKg4.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8"
+  },
+  {
+    "name": "Duronto TV",
+    "group": "Bangla",
+    "logo": "https://limon-iptv-image.vercel.app/Kids/Duronto.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/duronto_tv.m3u8"
+  },
+  {
+    "name": "Ekhon TV",
+    "group": "Bangla",
+    "logo": "https://payload-bucket.fringecore.sh/ekhon-tv-768x292.webp",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Independent TV",
+    "group": "Bangla",
+    "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Independent_Television_Logo.svg/330px-Independent_Television_Logo.svg.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8"
+  },
+  {
+    "name": "Mohona TV",
+    "group": "Bangla",
+    "logo": "https://mohona.tv/wp-content/uploads/2024/07/MohonaTV-Logo-Transparent.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8"
+  },
+  {
+    "name": "Willow Cricket 2 HD",
+    "group": "Sports",
+    "logo": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV360p.m3u8"
+  },
+  {
+    "name": "Star Sports 1 HD",
+    "group": "Sports",
+    "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg",
+    "url": "https://swapnofilx.duckdns.org/api/sports-channels/star-sports-1/live.m3u8"
+  },
+  {
+    "name": "Sony Entertainment Television",
+    "group": "Indian",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/d/de/Sony_TV_new.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8"
+  },
+  {
+    "name": "SONY SAB",
+    "group": "Indian",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SONY_SAB_SD_Logo_2022.png/330px-SONY_SAB_SD_Logo_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8"
+  },
+  {
+    "name": "SONY MAX",
+    "group": "Movies",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/SONY_MAX_Logo_2022.png/330px-SONY_MAX_Logo_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8"
+  },
+  {
+    "name": "Sony Max 2",
+    "group": "Movies",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-max-2-in.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8"
+  },
+  {
+    "name": "SONY PIX",
+    "group": "Movies",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-pix-in.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8"
+  },
+  {
+    "name": "SONY AATH",
+    "group": "Indian Bangla",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-aath-in.png",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8"
+  },
+  {
+    "name": "TEN Sports",
+    "group": "Sports",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sony_TEN_logo_new.png/330px-Sony_TEN_logo_new.png",
+    "url": "https://live.incableinternet.com/ten-sports/master.m3u8"
+  },
+  {
+    "name": "C Malayalam TV",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8"
+  },
+  {
+    "name": "Al Wafa Tarim TV",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8"
+  },
+  {
+    "name": "Ayna TV",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Channel WIN",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8"
+  },
+  {
+    "name": "Anand TV",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://live.legitpro.co.in/anandtv/index.m3u8"
+  },
+  {
+    "name": "Apna Punjab TV (Canada)",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8"
+  },
+  {
+    "name": "Apna Punjab TV (India)",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8"
+  },
+  {
+    "name": "Chhaya Chitram Telugu",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8"
+  },
+  {
+    "name": "Sindh TV",
+    "group": "International",
+    "logo": "",
+    "url": "https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8"
+  },
+  {
+    "name": "Afrobeats",
+    "group": "Music",
+    "logo": "",
+    "url": "https://stream.ecable.tv/afrobeats/index.m3u8"
+  },
+  {
+    "name": "+MaisUm",
+    "group": "International",
+    "logo": "",
+    "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+  },
+  {
+    "name": "Aaryaa TV",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8"
+  },
+  {
+    "name": "CTV",
+    "group": "Indian",
+    "logo": "",
+    "url": "https://stream.ottlive.co.in/ctv/index.m3u8"
+  },
+  {
+    "name": "Al Qamar",
+    "group": "Religious",
+    "logo": "",
+    "url": "https://streamer3.premio.link/alqamar/playlist.m3u8"
+  },
+  {
+    "name": "AS3 Sport TV",
+    "group": "Sports",
+    "logo": "",
+    "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
+  },
+  {
+    "name": "AVT Khyber",
+    "group": "International",
+    "logo": "",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/playlist.m3u8"
+  },
+  {
+    "name": "Bol Entertainment",
+    "group": "International",
+    "logo": "",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8"
+  },
+  {
+    "name": "KTN TV",
+    "group": "International",
+    "logo": "",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8"
+  },
+  {
+    "name": "See TV",
+    "group": "International",
+    "logo": "",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8"
+  },
+  {
+    "name": "Waseb TV",
+    "group": "International",
+    "logo": "",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/playlist.m3u8"
+  },
+  {
+    "name": "Setanta Sport",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/setanta_sport.png",
+    "url": "http://217.174.225.146/hls/ch004_720/index.m3u8"
+  },
+  {
+    "name": "Setanta Sports 3",
+    "group": "Sports",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013",
+    "url": "http://85.117.61.84/setanta3/index.m3u8"
+  },
+  {
+    "name": "Setanta Sports+ 2",
+    "group": "Sports",
+    "logo": "https://i.imgur.com/ZtoZQUV.png",
+    "url": "http://85.117.61.84/setanta2/index.m3u8"
+  },
+  {
+    "name": "Star Sports 2",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_sports_2.png",
+    "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+  },
+  {
+    "name": "Milan TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/milan_tv.png",
+    "url": "http://team-tv.co:81/milan/index.m3u8"
+  },
+  {
+    "name": "Win+ Futbol",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/winplus_futbol.png",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8"
+  },
+  {
+    "name": "WIN SPORTS",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/win_sports.png",
+    "url": "http://181.78.211.244:8005/play/a0am/index.m3u8"
+  },
+  {
+    "name": "Futbol",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/futbol.png",
+    "url": "http://185.121.1.163:8083/FootballHD/index.m3u8"
+  },
+  {
+    "name": "INFO SPORTS 1",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport.png",
+    "url": "http://99.27.51.147:8080/Infosport/index.m3u8"
   }
 ]
