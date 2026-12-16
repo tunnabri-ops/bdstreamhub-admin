@@ -1,10 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd5809db0321d41ee34ba5b481f86e01f.png!w80" group-title="Live Event",CLB Cartagena vs Sevilla FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2di3o8l5uz73&s=16ge081ixaa6ifmcy39ja
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6b4e377974d6bd4cfa5486987a614a66.png!w80" group-title="Live Event",Antequera CF vs Villarreal Live
-https://teleghor.online/api/events/proxy.m3u8?m=63kv9i6j8l9ux7e&s=c5h6n7hmuiyztnl7o3v1
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80" group-title="Live Event",CLB America de Cali vs CLB Once Caldas Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i39wvya47e&s=13fh4g6htmjxrohkskn18
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
