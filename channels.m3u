@@ -1,28 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F625f099ab7eeec5bde434ec68723fdff.png!w80" group-title="Live Event",Al Fateh vs Al Kholood Live
-https://teleghor.online/api/events/proxy.m3u8?m=o07dni5rp50imkn&s=23wu41tsdc4139tqkhk3t6
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3b720f181ce9993f9422d276acf7b292.png!w80" group-title="Live Event",Paris Saint-Germain vs CLB Mamelodi Sundowns Live
+https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82lgvte76&s=29xe8m7v9rg37mfagaz9t
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F56eaace9b1e134a8a019029f1fbaa0c5.png!w80" group-title="Live Event",Al-Adalah vs Hajer Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv4lzlcokr&s=1vacrh12ua21ht0go4p9fq
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2b0b85fcec97994a4758002512957d7a.png!w80" group-title="Live Event",CLB Al Fayha vs Al-Nassr Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4d54ei4qn&s=1ayix11w86e1we5oej7wqr
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F87253ad073f688e6f06b92c663eec68b.png!w80" group-title="Live Event",Cesena U19 vs Inter U19 Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zr6pt47e&s=29o2w1gi6z01gx0l6sgmz8
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb16d1e3b04364c5cd64203d8b4ef76e2.png!w80" group-title="Live Event",Al-Shabab vs NEOM Sports Club Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegi82n86iv75&s=1u567suc62d2bvbonpg27n
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff590b65ab51aecbc06da3cd173db5e45.png!w80" group-title="Live Event",SC Vianense vs Mafra Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i2z5m0uxq3&s=1c1lijvvmfr17haw20o3cy
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe7fcb477b12cf7fa73ebaa19d43cad23.png!w80" group-title="Live Event",Gabriel FC vs Mingachevir Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i35wo2ixq3&s=y54mq4cpz6263plzg7gzq
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a4ee95c786c21ca8d55cc3e01bae44f.png!w80" group-title="Live Event",Odisha vs Hyderabad Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5l235hm7x&s=1zm2125s5m2qr9ve1215f
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e2e1379b8b295701aafc6cf0ee3c116.png!w80" group-title="Live Event",Shuturmi vs Gagra Live
-https://teleghor.online/api/events/proxy.m3u8?m=jek33imjye4b9ko&s=1adzv8xi3llfuoa84ampo
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe8ff74bbde41ecfd522e50ad4dd8e7b5.png!w80" group-title="Live Event",FC Sabail vs Câu lạc bộ thể thao Baku Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1g8o1tm7x&s=qshuq0lxswi4d2n8wbqv
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc57a2fc40564fdcb7c1428215105372a.png!w80" group-title="Live Event",Al Hussein vs Dogra FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijnw80i1kn&s=1dexvozoblcja1apg5mwh
 
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F89b05358a5e89a4c2e355014f39347ac.png!w80" group-title="Live Event",CLB trẻ Atalanta vs Juventus U19 Live
 https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i30d6xcxq3&s=16ge081ixaa6ifmcy39ja
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2ba8945533ebbda0bcccf6cf21a4bd4.png!w80" group-title="Live Event",Arab Contractors vs FC tương lai Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi182e2fm7x&s=1kskkk7yht13zvcru2k59
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb510505e58cd138df949e152ab1c85f4.png!w80" group-title="Live Event",Al Wehda vs Al Ula FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owipg088cgq0&s=fou7i4sfc01wwcc6ngra
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff5ba4b2e365f97788217773698d9ac75.png!w80" group-title="Live Event",AC Milan U19 vs Parma U19 Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owip4omjcgq0&s=cnagvx712etc009uvapa
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8

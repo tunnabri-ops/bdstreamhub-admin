@@ -1,87 +1,63 @@
 [
   {
-    "name": "Al Fateh vs Al Kholood Live",
+    "name": "Paris Saint-Germain vs CLB Mamelodi Sundowns Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F625f099ab7eeec5bde434ec68723fdff.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dni5rp50imkn&s=23wu41tsdc4139tqkhk3t6"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3b720f181ce9993f9422d276acf7b292.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82lgvte76&s=29xe8m7v9rg37mfagaz9t"
   },
   {
-    "name": "Al Fateh vs Al Kholood Live",
+    "name": "Paris Saint-Germain vs CLB Mamelodi Sundowns Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F625f099ab7eeec5bde434ec68723fdff.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dni5rp50imkn&s=1gz592n35wm83aphemjmu"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F3b720f181ce9993f9422d276acf7b292.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i82lgvte76&s=1irtwkakf8nfg5tbd3xd"
   },
   {
-    "name": "Al-Adalah vs Hajer Live",
+    "name": "CLB Al Fayha vs Al-Nassr Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F56eaace9b1e134a8a019029f1fbaa0c5.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv4lzlcokr&s=1vacrh12ua21ht0go4p9fq"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2b0b85fcec97994a4758002512957d7a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4d54ei4qn&s=1ayix11w86e1we5oej7wqr"
   },
   {
-    "name": "Al-Adalah vs Hajer Live",
+    "name": "CLB Al Fayha vs Al-Nassr Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F56eaace9b1e134a8a019029f1fbaa0c5.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xiv4lzlcokr&s=13h2gux66v81jzdlmqlrex"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2b0b85fcec97994a4758002512957d7a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni4d54ei4qn&s=2e1043dyn0s2fmw9dd5v6e"
   },
   {
-    "name": "Cesena U19 vs Inter U19 Live",
+    "name": "Al-Shabab vs NEOM Sports Club Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F87253ad073f688e6f06b92c663eec68b.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zr6pt47e&s=29o2w1gi6z01gx0l6sgmz8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb16d1e3b04364c5cd64203d8b4ef76e2.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi82n86iv75&s=1u567suc62d2bvbonpg27n"
   },
   {
-    "name": "Cesena U19 vs Inter U19 Live",
+    "name": "Al-Shabab vs NEOM Sports Club Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F87253ad073f688e6f06b92c663eec68b.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zr6pt47e&s=l53q3kczp09sxahxa40n"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb16d1e3b04364c5cd64203d8b4ef76e2.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi82n86iv75&s=cp3en7yt401ri7k2usss"
   },
   {
-    "name": "SC Vianense vs Mafra Live",
+    "name": "Gabriel FC vs Mingachevir Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff590b65ab51aecbc06da3cd173db5e45.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i2z5m0uxq3&s=1c1lijvvmfr17haw20o3cy"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe7fcb477b12cf7fa73ebaa19d43cad23.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i35wo2ixq3&s=y54mq4cpz6263plzg7gzq"
   },
   {
-    "name": "SC Vianense vs Mafra Live",
+    "name": "Gabriel FC vs Mingachevir Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff590b65ab51aecbc06da3cd173db5e45.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i2z5m0uxq3&s=1tpz1q668idn9dvu46wm1"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe7fcb477b12cf7fa73ebaa19d43cad23.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i35wo2ixq3&s=t8vd0c3woaxjvsr8l4y7"
   },
   {
-    "name": "Odisha vs Hyderabad Live",
+    "name": "Al Hussein vs Dogra FC Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a4ee95c786c21ca8d55cc3e01bae44f.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5l235hm7x&s=1zm2125s5m2qr9ve1215f"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc57a2fc40564fdcb7c1428215105372a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijnw80i1kn&s=1dexvozoblcja1apg5mwh"
   },
   {
-    "name": "Odisha vs Hyderabad Live",
+    "name": "Al Hussein vs Dogra FC Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0a4ee95c786c21ca8d55cc3e01bae44f.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi5l235hm7x&s=8xrov7p5y5223p5lehjjf"
-  },
-  {
-    "name": "Shuturmi vs Gagra Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e2e1379b8b295701aafc6cf0ee3c116.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imjye4b9ko&s=1adzv8xi3llfuoa84ampo"
-  },
-  {
-    "name": "Shuturmi vs Gagra Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8e2e1379b8b295701aafc6cf0ee3c116.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jek33imjye4b9ko&s=2165sk77woscjvk8xg3za"
-  },
-  {
-    "name": "FC Sabail vs Câu lạc bộ thể thao Baku Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe8ff74bbde41ecfd522e50ad4dd8e7b5.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1g8o1tm7x&s=qshuq0lxswi4d2n8wbqv"
-  },
-  {
-    "name": "FC Sabail vs Câu lạc bộ thể thao Baku Live",
-    "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe8ff74bbde41ecfd522e50ad4dd8e7b5.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1g8o1tm7x&s=27nj402uuwh281a6ycin4u"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc57a2fc40564fdcb7c1428215105372a.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijnw80i1kn&s=gzy9iv3jf4thcnftvkmf"
   },
   {
     "name": "CLB trẻ Atalanta vs Juventus U19 Live",
@@ -94,6 +70,42 @@
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F89b05358a5e89a4c2e355014f39347ac.png!w80",
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i30d6xcxq3&s=8a9vq41p679p6yjetik3"
+  },
+  {
+    "name": "Arab Contractors vs FC tương lai Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2ba8945533ebbda0bcccf6cf21a4bd4.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi182e2fm7x&s=1kskkk7yht13zvcru2k59"
+  },
+  {
+    "name": "Arab Contractors vs FC tương lai Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd2ba8945533ebbda0bcccf6cf21a4bd4.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi182e2fm7x&s=a1gmyfzoe61g1ufjpki95"
+  },
+  {
+    "name": "Al Wehda vs Al Ula FC Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb510505e58cd138df949e152ab1c85f4.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owipg088cgq0&s=fou7i4sfc01wwcc6ngra"
+  },
+  {
+    "name": "Al Wehda vs Al Ula FC Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb510505e58cd138df949e152ab1c85f4.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owipg088cgq0&s=eknmvm1vkr10lf6kvy32x"
+  },
+  {
+    "name": "AC Milan U19 vs Parma U19 Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff5ba4b2e365f97788217773698d9ac75.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip4omjcgq0&s=cnagvx712etc009uvapa"
+  },
+  {
+    "name": "AC Milan U19 vs Parma U19 Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff5ba4b2e365f97788217773698d9ac75.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip4omjcgq0&s=juzq0s018x1kqs7rx5fx3"
   },
   {
     "name": "Sonar Bangla",
