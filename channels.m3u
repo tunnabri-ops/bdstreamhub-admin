@@ -1,41 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F85dba904543baa486fb260944631ca82.png!w80" group-title="Live Event",Real Avila vs Real Madrid CF Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i39jxoa47e&s=29xe8m7v9rg37mfagaz9t
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fbd7aa5be4c2c9a2f20e6597ee2c1738b.png!w80" group-title="Live Event",Panathinaikos vs Brighton & Hove Albion FC Live
-https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4zjmluwql&s=1ayix11w86e1we5oej7wqr
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F187929503752357480bce47813a9741f.png!w80" group-title="Live Event",AFC Ajax vs Getafe CF Live
-https://teleghor.online/api/events/proxy.m3u8?m=jr7owip5ej3cgq0&s=1zm2125s5m2qr9ve1215f
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff8ac17559f204d139563929dc7eeedeb.png!w80" group-title="Live Event",Granada vs Athletic Bilbao Live
-https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxv5wcv75&s=2ejlp6iu3q01h6rliua2o6
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F693af0d277fe3179594695614dce8666.png!w80" group-title="Live Event",AS Monaco vs Lincoln Red Imps Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1zgv4sm7x&s=cnagvx712etc009uvapa
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Live Event",Atalanta B.C. vs Mjallby Live
-https://teleghor.online/api/events/proxy.m3u8?m=o17pjio25e9ty7j&s=1vacrh12ua21ht0go4p9fq
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F87b05db9f90fc41e0faa409474ada50c.png!w80" group-title="Live Event",Andorra vs CLB Tenerife Live
-https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1lowpuwql&s=fou7i4sfc01wwcc6ngra
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffe2e0149c2ee47aee1338f2b152e2962.png!w80" group-title="Live Event",CLB Wisla Plock vs Lech Poznan Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ojrnco7r&s=16ge081ixaa6ifmcy39ja
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1fe75f826dab40e6e89cbe961c7e9116.png!w80" group-title="Live Event",Braga vs Egnatia Live
-https://teleghor.online/api/events/proxy.m3u8?m=j374oi02p51bgqo&s=1msg8ehthyr18bnw5wbp1k
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda6a0f9acc877204e8bc526a922066d6.png!w80" group-title="Live Event",Kauno Zalgiris vs SC Freiburg Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8e6llh879&s=y54mq4cpz6263plzg7gzq
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F870815ca7c7545f7dc8c0716eecdb708.png!w80" group-title="Live Event",Midtjylland vs CLB Hajduk Split Live
-https://teleghor.online/api/events/proxy.m3u8?m=j374oi02pwvugqo&s=1kskkk7yht13zvcru2k59
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F61a1f9406cde098a265280a3683da9b7.png!w80" group-title="Live Event",Câu lạc bộ Bóng đá Sao Đỏ vs CLB Trabzonspor Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8e6vni879&s=qshuq0lxswi4d2n8wbqv
-
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
@@ -691,7 +655,7 @@ https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-11-05/images_868f4d3f6f0045f3563707cd0187548f_playmist_hum_tv_logo.jpg" group-title="Entertainment",Hum TV
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg" group-title="Bangla",Islam TV
 https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
@@ -1554,14 +1518,8 @@ https://live2.tensila.com/1-1-1.power-tv/hls/live/mystream.m3u8
 #EXTINF:-1 tvg-logo="" group-title="International",Canal 2 Telpin - Pinamar
 https://mistserver.telpin.com.ar:8443/hls/telpinlive/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="International",Canal 4 - Esquel
-http://streaming.arcast.com.ar:1935/canal4esquel/canal4esquel/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="International",Canal 4 - Posadas
 https://iptv.ixfo.com.ar:30443/live-HD/C4POS/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="International",Canal 7 - Catamarca
-https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR
 
 #EXTINF:-1 tvg-logo="" group-title="International",Canal 7 - Jujuy
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
@@ -1884,9 +1842,6 @@ https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="International",Ary Digital
 https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="International",Green Entertainment
-https://cdn4.mjunoon.tv:8087/streamtest/166M/chunks.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="International",A Plus
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 
@@ -1976,9 +1931,6 @@ https://hls.avang.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Indian",Bollywood Classic
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="Religious",Al-Mahdi TV
-https://iptv.almahditv.com/almahditv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="International News",Al Jazeera
 https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
@@ -2211,9 +2163,6 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fite_247.png" group-title="Sports",FITE 24/7
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_mma_tv.png" group-title="Sports",MMA TV
-https://streams2.sofast.tv/ptnr-sportstrible/title-MMA_Sportstrible/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f6b049e4-885e-4551-85ac-8eef0b33d3a2/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_tna_wrestling_channel.png" group-title="Sports",TNA Wrestling Channel
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8
 
@@ -2297,3 +2246,15 @@ https://amg00585-amg00585c9-sportstribal-emea-5518.playouts.now.amagi.tv/ts-eu-w
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sports_television.png" group-title="Sports",Sports Television
 https://live.koryocdn.org/sports/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-wah-in.png" group-title="Movies",SONY WAH
+https://swapnofilx.duckdns.org/api/sonyliv/channel/sonywah/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-pal-in.png" group-title="Entertainment",Sony Pal
+https://swapnofilx.duckdns.org/api/sonyliv/channel/sonypal/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/SONY_YAY_2022_Logo.png/330px-SONY_YAY_2022_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Kids",Sony Yay
+https://swapnofilx.duckdns.org/api/sonyliv/channel/sonyyay/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://limon-iptv-image.vercel.app/India/Star-Movies-Select.png" group-title="Movies",STAR MOVIE SELECT
+https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
