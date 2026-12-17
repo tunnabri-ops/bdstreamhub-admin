@@ -1,5 +1,11 @@
 [
   {
+    "name": "Australia vs New Zealand Live",
+    "group": "Live Event",
+    "logo": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+  },
+  {
     "name": "Bucaramanga vs CLB Santa Fe Live",
     "group": "Live Event",
     "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
@@ -2388,12 +2394,6 @@
     "url": "https://cdn.pishow.tv/ott/live/10003/master.m3u8"
   },
   {
-    "name": "Raatdin Bangla (720p)",
-    "group": "News",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png",
-    "url": "https://server.playontv.in/raatdinbangla/index.m3u8"
-  },
-  {
     "name": "Rupasi Bangla (720p)",
     "group": "Entertainment",
     "logo": "https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540",
@@ -2506,12 +2506,6 @@
     "group": "Music",
     "logo": "",
     "url": "https://30a-tv.com/music.m3u8"
-  },
-  {
-    "name": "BEK TV News",
-    "group": "News",
-    "logo": "https://s3.aynaott.com/storage/4eaf83274ee309489b535852b1780ad2",
-    "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8"
   },
   {
     "name": "ESPN 2",
@@ -4236,12 +4230,6 @@
     "url": "http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8"
   },
   {
-    "name": "Thikana",
-    "group": "Bangla",
-    "logo": "https://s3.aynaott.com/storage/6d1aaa03b84a69992940873fc11af8fc",
-    "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
-  },
-  {
     "name": "Animal Planet HD",
     "group": "English",
     "logo": "https://s3.aynaott.com/storage/18d95033c5d53fc3b159141a842fdeac",
@@ -4644,18 +4632,6 @@
     "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
   },
   {
-    "name": "KTV Bangla",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ktv_bangla.png",
-    "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8"
-  },
-  {
-    "name": "KTV Bangla",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ktv_bangla.png",
-    "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/tracks-v1a1/mono.m3u8"
-  },
-  {
     "name": "ATV USA",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atv.png",
@@ -4728,22 +4704,10 @@
     "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8?PlaylistM3UCL"
   },
   {
-    "name": "13 Internacional",
-    "group": "International",
-    "logo": "",
-    "url": "https://redirector.dps.live/hls/13intav/playlist.m3u8?PlaylistM3UCL"
-  },
-  {
     "name": "13 Festival",
     "group": "Entertainment",
     "logo": "",
     "url": "https://redirector.dps.live/hls/13festival/playlist.m3u8?PlaylistM3UCL"
-  },
-  {
-    "name": "13 Cocina",
-    "group": "Entertainment",
-    "logo": "",
-    "url": "https://redirector.dps.live/hls/13cocina/playlist.m3u8?PlaylistM3UCL"
   },
   {
     "name": "13 Viajes",
@@ -5166,12 +5130,6 @@
     "url": "http://cdn01.palki.tv/live/TBN24-M/index.m3u8"
   },
   {
-    "name": "Thikana TV",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/thikana.png",
-    "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
-  },
-  {
     "name": "Vision 24",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vision.png",
@@ -5458,12 +5416,6 @@
     "group": "Sports",
     "logo": "",
     "url": "https://aym-as.otteravision.com/aym/as/as_1080p.m3u8"
-  },
-  {
-    "name": "BEK TV Sports",
-    "group": "Sports",
-    "logo": "",
-    "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/chunklist_b3596000_slENG.m3u8"
   },
   {
     "name": "Big 12 Studios",
@@ -5880,12 +5832,6 @@
     "url": "https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8"
   },
   {
-    "name": "DS9 Music",
-    "group": "Indian",
-    "logo": "",
-    "url": "https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8"
-  },
-  {
     "name": "B4U Bhojpuri",
     "group": "Indian",
     "logo": "",
@@ -5902,12 +5848,6 @@
     "group": "Religious",
     "logo": "",
     "url": "https://newyork.zeuscdn724.com/H9/index.m3u8"
-  },
-  {
-    "name": "Biswa Bangla 24",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/biswa_bangla_24.png",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8"
   },
   {
     "name": "Colors Bangla Cinema",
@@ -6048,12 +5988,6 @@
     "url": "https://live.incableinternet.com/ten-sports/master.m3u8"
   },
   {
-    "name": "C Malayalam TV",
-    "group": "Indian",
-    "logo": "",
-    "url": "https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8"
-  },
-  {
     "name": "Al Wafa Tarim TV",
     "group": "Religious",
     "logo": "",
@@ -6106,12 +6040,6 @@
     "group": "Music",
     "logo": "",
     "url": "https://stream.ecable.tv/afrobeats/index.m3u8"
-  },
-  {
-    "name": "+MaisUm",
-    "group": "International",
-    "logo": "",
-    "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
   },
   {
     "name": "Aaryaa TV",
@@ -6250,5 +6178,245 @@
     "group": "Sports",
     "logo": "",
     "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
+  },
+  {
+    "name": "Amar Digital TV",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amar_digital_tv.png",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8"
+  },
+  {
+    "name": "Channel 9 HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_9_hd.svg",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8"
+  },
+  {
+    "name": "Colors Bangla HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png",
+    "url": "https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8"
+  },
+  {
+    "name": "Jalsha Movies HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jalsha_movies_hd.png",
+    "url": "https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8"
+  },
+  {
+    "name": "Star Jalsha HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_jalsha_hd_ads_only.png",
+    "url": "https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8"
+  },
+  {
+    "name": "BTV HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/btv_hd.svg",
+    "url": "http://85.11.189.178:8080/bTV/index.m3u8"
+  },
+  {
+    "name": "MUTV",
+    "group": "Sports",
+    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png",
+    "url": "https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8"
+  },
+  {
+    "name": "WWE Superstar Central",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wwe_superstar_central.png",
+    "url": "https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8"
+  },
+  {
+    "name": "UFC",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ufc.png",
+    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "FightBox HD",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fightbox_hd.png",
+    "url": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
+  },
+  {
+    "name": "FITE 24/7",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fite_247.png",
+    "url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
+  },
+  {
+    "name": "MMA TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_mma_tv.png",
+    "url": "https://streams2.sofast.tv/ptnr-sportstrible/title-MMA_Sportstrible/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f6b049e4-885e-4551-85ac-8eef0b33d3a2/playlist.m3u8"
+  },
+  {
+    "name": "TNA Wrestling Channel",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_tna_wrestling_channel.png",
+    "url": "https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8"
+  },
+  {
+    "name": "Fight TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_tv.png",
+    "url": "https://streams2.sofast.tv/ptnr-yupptv/title-FIGHT-TV-ENG_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/aa5b1380-fbb4-48a4-a03d-21fe36643886/1.m3u8"
+  },
+  {
+    "name": "FloRacing",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_floracing.png",
+    "url": "https://amg02278-amg02278c1-freelivesports-emea-7535.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02278-flosports-floracing24x7-freelivesportsemea/playlist.m3u8"
+  },
+  {
+    "name": "Motor Vision",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_motor_vision.png",
+    "url": "https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8"
+  },
+  {
+    "name": "RACER International",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_racer_international.png",
+    "url": "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetworkint-sportstribalemea/playlist.m3u8"
+  },
+  {
+    "name": "Sky Racing 1",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_racing_1.png",
+    "url": "https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8"
+  },
+  {
+    "name": "Sky Racing 2",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_racing_2.png",
+    "url": "https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8"
+  },
+  {
+    "name": "NHL Network",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nhl_network.png",
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Golf Network",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/golf_golf_network.png",
+    "url": "https://streams2.sofast.tv/ptnr-sportstribal/genre-Sports/lang-English/ctgr-Sport/title-Golf_Network/sofastplayout/b7500c3f-bd94-4725-abfd-2644e004132c/manifest.m3u8"
+  },
+  {
+    "name": "GOLFPASS",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/golf_golfpass.png",
+    "url": "https://d2icntm6fhxrry.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-egqimi4i6n3rh/master.m3u8"
+  },
+  {
+    "name": "NBA AntenaPlay",
+    "group": "Sports",
+    "logo": "https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png",
+    "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+  },
+  {
+    "name": "Tennis TV Classics",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tennis_tennis_tv_classics.png",
+    "url": "https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8"
+  },
+  {
+    "name": "Tennis+",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tennisplus.png",
+    "url": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "World Poker Tour",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/poker_world_poker_tour.png",
+    "url": "https://amg00218-wptenterprises-amg00218c1-sportstribal-emea-1900.playouts.now.amagi.tv/playlist/amg00218-wptenterprisesfast-worldpokertour-sportstribalemea/playlist.m3u8"
+  },
+  {
+    "name": "Bein ESP",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_esp.png",
+    "url": "https://bein-esp-xumo.amagi.tv/playlistR480p.m3u8"
+  },
+  {
+    "name": "eSports Max TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/esports_max_tv.png",
+    "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8"
+  },
+  {
+    "name": "Fox Sports News",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports_news.png",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
+  },
+  {
+    "name": "IDMAN TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_idman_tv.jpg",
+    "url": "https://str2.yodacdn.net/idman_300_to_small/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Sports Grid",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_sportsgrid.png",
+    "url": "https://mumbai-edge.smartplaytv.in/SportsGrid/index.m3u8"
+  },
+  {
+    "name": "Swerve Sports",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/swerve_sports.png",
+    "url": "https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8"
+  },
+  {
+    "name": "MMA-TV.com",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mmatvcom.png",
+    "url": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Persiana Fight",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/persiana_fight.png",
+    "url": "https://fighthls.persiana.live/hls/stream.m3u8"
+  },
+  {
+    "name": "Lucha Plus",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_lucha_plus.png",
+    "url": "https://amg17334-amg17334c1-freelivesports-emea-7386.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17334-luchalibrefast-luchalibre-freelivesportsemea/playlist.m3u8"
+  },
+  {
+    "name": "PFL",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_pfl.png",
+    "url": "https://d2w9b8sam7j3zv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5g55ahrn9ajah/v1/pfl_pflmma_1/samsungheadend_us/latest/main/hls/playlist.m3u8"
+  },
+  {
+    "name": "RugbyPass TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rugbypass_tv.png",
+    "url": "https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8?ads.wurl_channel=1872&ads.wurl_name=RugbyPassTV&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D"
+  },
+  {
+    "name": "Game+",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gameplus.png",
+    "url": "https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8"
+  },
+  {
+    "name": "HOOP TV",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hoop_tv.png",
+    "url": "https://amg00585-amg00585c9-sportstribal-emea-5518.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-hooptv-sportstribalemea/playlist.m3u8"
+  },
+  {
+    "name": "Sports Television",
+    "group": "Sports",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sports_television.png",
+    "url": "https://live.koryocdn.org/sports/index.m3u8"
   }
 ]
