@@ -1,9 +1,15 @@
 [
   {
-    "name": "Australia vs New Zealand Live",
+    "name": "PSM Makassar vs Garudayaksa FC Live",
     "group": "Live Event",
-    "logo": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivl9w3tokr&s=29o2w1gi6z01gx0l6sgmz8"
+  },
+  {
+    "name": "PSM Makassar vs Garudayaksa FC Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivl9w3tokr&s=l53q3kczp09sxahxa40n"
   },
   {
     "name": "Sonar Bangla",
