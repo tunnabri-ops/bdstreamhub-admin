@@ -1,15 +1,75 @@
 [
   {
-    "name": "Cadiz CF vs Sporting Gijon Live",
+    "name": "Real Avila vs Real Madrid CF Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F13ad117ddb310052841244f0d1ed3c1e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e538he76&s=1adzv8xi3llfuoa84ampo"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F85dba904543baa486fb260944631ca82.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i39jxoa47e&s=29xe8m7v9rg37mfagaz9t"
   },
   {
-    "name": "Cadiz CF vs Sporting Gijon Live",
+    "name": "Real Avila vs Real Madrid CF Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F13ad117ddb310052841244f0d1ed3c1e.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=m2q15i8e538he76&s=2165sk77woscjvk8xg3za"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F85dba904543baa486fb260944631ca82.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=527r3i39jxoa47e&s=1irtwkakf8nfg5tbd3xd"
+  },
+  {
+    "name": "Panathinaikos vs Brighton & Hove Albion FC Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fbd7aa5be4c2c9a2f20e6597ee2c1738b.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4zjmluwql&s=1ayix11w86e1we5oej7wqr"
+  },
+  {
+    "name": "Panathinaikos vs Brighton & Hove Albion FC Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fbd7aa5be4c2c9a2f20e6597ee2c1738b.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i4zjmluwql&s=2e1043dyn0s2fmw9dd5v6e"
+  },
+  {
+    "name": "AFC Ajax vs Getafe CF Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F187929503752357480bce47813a9741f.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip5ej3cgq0&s=1zm2125s5m2qr9ve1215f"
+  },
+  {
+    "name": "AFC Ajax vs Getafe CF Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F187929503752357480bce47813a9741f.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=jr7owip5ej3cgq0&s=8xrov7p5y5223p5lehjjf"
+  },
+  {
+    "name": "Granada vs Athletic Bilbao Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff8ac17559f204d139563929dc7eeedeb.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxv5wcv75&s=2ejlp6iu3q01h6rliua2o6"
+  },
+  {
+    "name": "Granada vs Athletic Bilbao Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff8ac17559f204d139563929dc7eeedeb.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxv5wcv75&s=6mql5ht8tgo0j914825s"
+  },
+  {
+    "name": "AS Monaco vs Lincoln Red Imps Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F693af0d277fe3179594695614dce8666.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1zgv4sm7x&s=cnagvx712etc009uvapa"
+  },
+  {
+    "name": "AS Monaco vs Lincoln Red Imps Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F693af0d277fe3179594695614dce8666.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1zgv4sm7x&s=juzq0s018x1kqs7rx5fx3"
+  },
+  {
+    "name": "Atalanta B.C. vs Mjallby Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F45c9647899b8bf2fb6f988c6c33b964c.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjio25e9ty7j&s=1vacrh12ua21ht0go4p9fq"
+  },
+  {
+    "name": "Atalanta B.C. vs Mjallby Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F45c9647899b8bf2fb6f988c6c33b964c.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o17pjio25e9ty7j&s=13h2gux66v81jzdlmqlrex"
   },
   {
     "name": "Andorra vs CLB Tenerife Live",
@@ -24,16 +84,64 @@
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=zrkn6i1lowpuwql&s=eknmvm1vkr10lf6kvy32x"
   },
   {
-    "name": "Excelsior 31 vs CLB NEC Nijmegen Live",
+    "name": "CLB Wisla Plock vs Lech Poznan Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F97812dff3719553c96815ff86d079473.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ir3n4xtgk2&s=1c1lijvvmfr17haw20o3cy"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffe2e0149c2ee47aee1338f2b152e2962.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ojrnco7r&s=16ge081ixaa6ifmcy39ja"
   },
   {
-    "name": "Excelsior 31 vs CLB NEC Nijmegen Live",
+    "name": "CLB Wisla Plock vs Lech Poznan Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F97812dff3719553c96815ff86d079473.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=69759ir3n4xtgk2&s=1tpz1q668idn9dvu46wm1"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffe2e0149c2ee47aee1338f2b152e2962.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ojrnco7r&s=8a9vq41p679p6yjetik3"
+  },
+  {
+    "name": "Braga vs Egnatia Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1fe75f826dab40e6e89cbe961c7e9116.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi02p51bgqo&s=1msg8ehthyr18bnw5wbp1k"
+  },
+  {
+    "name": "Braga vs Egnatia Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1fe75f826dab40e6e89cbe961c7e9116.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi02p51bgqo&s=1bv7otsfvfpelptyo6jsc"
+  },
+  {
+    "name": "Kauno Zalgiris vs SC Freiburg Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda6a0f9acc877204e8bc526a922066d6.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8e6llh879&s=y54mq4cpz6263plzg7gzq"
+  },
+  {
+    "name": "Kauno Zalgiris vs SC Freiburg Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda6a0f9acc877204e8bc526a922066d6.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8e6llh879&s=t8vd0c3woaxjvsr8l4y7"
+  },
+  {
+    "name": "Midtjylland vs CLB Hajduk Split Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F870815ca7c7545f7dc8c0716eecdb708.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi02pwvugqo&s=1kskkk7yht13zvcru2k59"
+  },
+  {
+    "name": "Midtjylland vs CLB Hajduk Split Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F870815ca7c7545f7dc8c0716eecdb708.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=j374oi02pwvugqo&s=a1gmyfzoe61g1ufjpki95"
+  },
+  {
+    "name": "Câu lạc bộ Bóng đá Sao Đỏ vs CLB Trabzonspor Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F61a1f9406cde098a265280a3683da9b7.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8e6vni879&s=qshuq0lxswi4d2n8wbqv"
+  },
+  {
+    "name": "Câu lạc bộ Bóng đá Sao Đỏ vs CLB Trabzonspor Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F61a1f9406cde098a265280a3683da9b7.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8e6vni879&s=27nj402uuwh281a6ycin4u"
   },
   {
     "name": "Sonar Bangla",
