@@ -1,15 +1,21 @@
 [
   {
-    "name": "Sporting vs Câu lạc bộ Atletico Bồ Đào Nha Live",
+    "name": "Bucaramanga vs CLB Santa Fe Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6a5153c73922a32013b9bc6cfbc20b26.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50glebm7x&s=fou7i4sfc01wwcc6ngra"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni083jnf4qn&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "Sporting vs Câu lạc bộ Atletico Bồ Đào Nha Live",
+    "name": "Bucaramanga vs CLB Santa Fe Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6a5153c73922a32013b9bc6cfbc20b26.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=9gklzi50glebm7x&s=eknmvm1vkr10lf6kvy32x"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni083jnf4qn&s=a6tzupt4k11lfwqqx8tvv"
+  },
+  {
+    "name": "Orlando Magic vs Cleveland Cavaliers Live",
+    "group": "Live Event",
+    "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28"
   },
   {
     "name": "Sonar Bangla",
