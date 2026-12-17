@@ -6,8 +6,8 @@ https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F70c92764e181ce7abe6176c411a93fe3.png!w80" group-title="Live Event",Bucaramanga vs CLB Santa Fe Live
 https://teleghor.online/api/events/proxy.m3u8?m=vrqwni083jnf4qn&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Event",Orlando Magic vs Cleveland Cavaliers Live
-https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F505365bf79d6e38406333c99613ca975.png!w80" group-title="Live Event",Marathon vs Olimpia Live
+https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijdxeyf1kn&s=9jcl8fypkfbgvpx29aki
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8

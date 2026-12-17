@@ -18,10 +18,16 @@
     "url": "https://teleghor.online/api/events/proxy.m3u8?m=vrqwni083jnf4qn&s=a6tzupt4k11lfwqqx8tvv"
   },
   {
-    "name": "Orlando Magic vs Cleveland Cavaliers Live",
+    "name": "Marathon vs Olimpia Live",
     "group": "Live Event",
-    "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F505365bf79d6e38406333c99613ca975.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijdxeyf1kn&s=9jcl8fypkfbgvpx29aki"
+  },
+  {
+    "name": "Marathon vs Olimpia Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F505365bf79d6e38406333c99613ca975.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=ezk96ijdxeyf1kn&s=7jpsvc1ry2plkdk3oo23"
   },
   {
     "name": "Sonar Bangla",
