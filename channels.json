@@ -1,15 +1,63 @@
 [
   {
-    "name": "PSM Makassar vs Garudayaksa FC Live",
+    "name": "Đông Á Thanh Hóa vs Hà Nội Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivl9w3tokr&s=29o2w1gi6z01gx0l6sgmz8"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc6c3cf855ef4fd3a0385d34606a858ab.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio9w3xaeko&s=13fh4g6htmjxrohkskn18"
   },
   {
-    "name": "PSM Makassar vs Garudayaksa FC Live",
+    "name": "Đông Á Thanh Hóa vs Hà Nội Live",
     "group": "Live Event",
-    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
-    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivl9w3tokr&s=l53q3kczp09sxahxa40n"
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc6c3cf855ef4fd3a0385d34606a858ab.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=34kgmio9w3xaeko&s=a6tzupt4k11lfwqqx8tvv"
+  },
+  {
+    "name": "CLB MOIK vs Qarabag Khankendi Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0cf592b401f347755712729a9001f154.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09il6301feqx&s=y54mq4cpz6263plzg7gzq"
+  },
+  {
+    "name": "CLB MOIK vs Qarabag Khankendi Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0cf592b401f347755712729a9001f154.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09il6301feqx&s=t8vd0c3woaxjvsr8l4y7"
+  },
+  {
+    "name": "CLB Zaqatala vs Karvan Evlakh Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F62df271d4693324655e258e10b20b913.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivol6gaokr&s=9jcl8fypkfbgvpx29aki"
+  },
+  {
+    "name": "CLB Zaqatala vs Karvan Evlakh Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F62df271d4693324655e258e10b20b913.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=wv78xivol6gaokr&s=7jpsvc1ry2plkdk3oo23"
+  },
+  {
+    "name": "Torino U19 vs Thanh niên Lazio Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9e8bf3759f711459b127ba5e47736ae2.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirldy6fz73&s=1msg8ehthyr18bnw5wbp1k"
+  },
+  {
+    "name": "Torino U19 vs Thanh niên Lazio Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9e8bf3759f711459b127ba5e47736ae2.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirldy6fz73&s=1bv7otsfvfpelptyo6jsc"
+  },
+  {
+    "name": "Sabah FC vs Sumgayit FK Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F44cc5a54d7859b9d062a6f56a39819f8.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi8266ouv75&s=1kskkk7yht13zvcru2k59"
+  },
+  {
+    "name": "Sabah FC vs Sumgayit FK Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F44cc5a54d7859b9d062a6f56a39819f8.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=l6kegi8266ouv75&s=a1gmyfzoe61g1ufjpki95"
   },
   {
     "name": "Sonar Bangla",
