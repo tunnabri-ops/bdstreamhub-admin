@@ -1500,9 +1500,6 @@ https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Documentary",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="International",Telemax HD
-https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="International",Argentinisima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
 
