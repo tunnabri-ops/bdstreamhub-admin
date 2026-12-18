@@ -1,5 +1,17 @@
 [
   {
+    "name": "Australia vs New Zealand Live",
+    "group": "Live Event",
+    "logo": "",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+  },
+  {
+    "name": "New Zealand Women vs Bangladesh Women Live",
+    "group": "Live Event",
+    "logo": "",
+    "url": "http://27.124.71.27/T-Sports/index.m3u8"
+  },
+  {
     "name": "Sonar Bangla",
     "group": "Bangla",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
@@ -5796,12 +5808,6 @@
     "url": "https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8"
   },
   {
-    "name": "JA TV",
-    "group": "Bangla",
-    "logo": "",
-    "url": "https://dish.porosh.com.bd/hls/jtvnews.m3u8"
-  },
-  {
     "name": "SNB Cinema",
     "group": "Bangla",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png",
@@ -6784,5 +6790,17 @@
     "group": "Kids",
     "logo": "",
     "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla_1080.m3u8"
+  },
+  {
+    "name": "Raatdin Bangla",
+    "group": "Bangla News",
+    "logo": "",
+    "url": "https://server.playontv.in/raatdinbangla/index.m3u8"
+  },
+  {
+    "name": "SONY AATH",
+    "group": "Indian Bangla",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-aath-in.png",
+    "url": "http://27.124.71.27/Sony_Aath/index.m3u8"
   }
 ]

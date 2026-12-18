@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="" group-title="Live Event",Australia vs New Zealand Live
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Live Event",New Zealand Women vs Bangladesh Women Live
+http://27.124.71.27/T-Sports/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
@@ -1980,9 +1986,6 @@ https://newyork.zeuscdn724.com/H9/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_cinema.png" group-title="Indian Bangla",Colors Bangla Cinema
 https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Bangla",JA TV
-https://dish.porosh.com.bd/hls/jtvnews.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png" group-title="Bangla",SNB Cinema
 http://103.182.83.246/hls/snbcinema.m3u8
 
@@ -2255,3 +2258,6 @@ https://swapnofilx.duckdns.org/api/sonyliv/channel/sonyyay/live.m3u8
 
 #EXTINF:-1 tvg-logo="https://limon-iptv-image.vercel.app/India/Star-Movies-Select.png" group-title="Movies",STAR MOVIE SELECT
 https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Bangla News",Raatdin Bangla
+https://server.playontv.in/raatdinbangla/index.m3u8
