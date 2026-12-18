@@ -3,24 +3,6 @@
 #EXTINF:-1 tvg-logo="" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fef19a84a6745fe57aa786873d2b18e8a.png!w80" group-title="Live Event",FC Bayern München vs SV Werder Bremen Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i30g3pbxq3&s=1ayix11w86e1we5oej7wqr
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F777d0840066313da8c0f85977e9178be.png!w80" group-title="Live Event",U.S. Lecce vs Inter Milan Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763i5ovx2fo7r&s=2ejlp6iu3q01h6rliua2o6
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff2e98454cf2fc81dea92c1401521eac1.png!w80" group-title="Live Event",CLB Telstar vs Willem II Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i3ygg8ixq3&s=c5h6n7hmuiyztnl7o3v1
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F39f45eed424751d3c5396fd88e5b61f3.png!w80" group-title="Live Event",Bayonne vs Angers SCO Live
-https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxvvouv75&s=qshuq0lxswi4d2n8wbqv
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F53bcb0dffb14a347071436feb56a6436.png!w80" group-title="Live Event",Clermont Foot 63 vs Red Star Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi2mllea879&s=cnagvx712etc009uvapa
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8663a7bedcf20394242d069637e67219.png!w80" group-title="Live Event",West Bromwich vs CLB Sheffield United Live
-https://teleghor.online/api/events/proxy.m3u8?m=69759ig4v5ptgk2&s=16ge081ixaa6ifmcy39ja
-
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
