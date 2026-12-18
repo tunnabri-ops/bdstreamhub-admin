@@ -3,20 +3,17 @@
 #EXTINF:-1 tvg-logo="" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F840e2d7165cf2a34ec6c65a1fd9b58a9.png!w80" group-title="Live Event",Thể Công - Viettel vs Hoàng Anh Gia Lai Live
-https://teleghor.online/api/events/proxy.m3u8?m=63kv9igd2evbx7e&s=29xe8m7v9rg37mfagaz9t
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6d48cbd483dee74ed9aef387bb082d64.png!w80" group-title="Live Event",Al Khaleej vs Al Draih Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763i5zo5yho7r&s=780pwvknpo26iggc4plux
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fda85ffb03146e72ce9928729dcabda51.png!w80" group-title="Live Event",Persita vs Persebaya Live
-https://teleghor.online/api/events/proxy.m3u8?m=63kv9igyn8xsx7e&s=2ejlp6iu3q01h6rliua2o6
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0c59a7ee212419337f22448dca90fc6e.png!w80" group-title="Live Event",Al Hamriyah vs Emirates Club Live
+https://teleghor.online/api/events/proxy.m3u8?m=69759irwoz9sgk2&s=1msg8ehthyr18bnw5wbp1k
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F09fe2ecf88f68970da755f8655d5da8a.png!w80" group-title="Live Event",Bali United vs PSIM Yogyakarta Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2dir2m86sz73&s=1vacrh12ua21ht0go4p9fq
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe9cf8181898518696cc75b1fa3a34b76.png!w80" group-title="Live Event",Dubba Al Husun vs CLB Al Arabi Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2di30j4ztz73&s=16ge081ixaa6ifmcy39ja
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fd8a1a7a944d3701818056b1632ad6ed5.png!w80" group-title="Live Event",Quy Nhơn vs Xuân Thiện Phú Thọ Live
-https://teleghor.online/api/events/proxy.m3u8?m=34kgmio94wjueko&s=13fh4g6htmjxrohkskn18
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F84cbbc8bc40a15d27aafc116d775cd27.png!w80" group-title="Live Event",Semen Padang vs PSGC Ciamis Live
-https://teleghor.online/api/events/proxy.m3u8?m=8lk2direpdwsz73&s=y54mq4cpz6263plzg7gzq
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4826e757ca880807dcdd0227f4641292.png!w80" group-title="Live Event",Hay Al‑Amir Hasan vs Al Ramtha Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dx5yhokr&s=29o2w1gi6z01gx0l6sgmz8
 
 #EXTINF:-1 tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
