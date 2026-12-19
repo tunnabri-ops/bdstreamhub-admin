@@ -2055,9 +2055,6 @@ https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Indian",Chhaya Chitram Telugu
 https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="International",Sindh TV
-https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="Music",Afrobeats
 https://stream.ecable.tv/afrobeats/index.m3u8
 
@@ -2169,9 +2166,6 @@ https://streams2.sofast.tv/ptnr-yupptv/title-FIGHT-TV-ENG_yupptv/v1/manifest/611
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_floracing.png" group-title="Sports",FloRacing
 https://amg02278-amg02278c1-freelivesports-emea-7535.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02278-flosports-floracing24x7-freelivesportsemea/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_motor_vision.png" group-title="Sports",Motor Vision
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_racer_international.png" group-title="Sports",RACER International
 https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetworkint-sportstribalemea/playlist.m3u8
 
@@ -2258,3 +2252,6 @@ https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Bangla News",Raatdin Bangla
 https://server.playontv.in/raatdinbangla/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Bangla",Thikana
+https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8

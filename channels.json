@@ -3366,12 +3366,6 @@
     "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/3000.m3u8"
   },
   {
-    "name": "Boishakhi TV",
-    "group": "Bangla",
-    "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png",
-    "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
-  },
-  {
     "name": "Baby Shark TV",
     "group": "Cartoon",
     "logo": "",
@@ -5970,12 +5964,6 @@
     "url": "https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8"
   },
   {
-    "name": "Sindh TV",
-    "group": "International",
-    "logo": "",
-    "url": "https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8"
-  },
-  {
     "name": "Afrobeats",
     "group": "Music",
     "logo": "",
@@ -6202,12 +6190,6 @@
     "group": "Sports",
     "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_floracing.png",
     "url": "https://amg02278-amg02278c1-freelivesports-emea-7535.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02278-flosports-floracing24x7-freelivesportsemea/playlist.m3u8"
-  },
-  {
-    "name": "Motor Vision",
-    "group": "Sports",
-    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/racing_motor_vision.png",
-    "url": "https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8"
   },
   {
     "name": "RACER International",
@@ -6796,5 +6778,47 @@
     "group": "Indian Bangla",
     "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/sony-aath-in.png",
     "url": "http://27.124.71.27/Sony_Aath/index.m3u8"
+  },
+  {
+    "name": "Thikana",
+    "group": "Bangla",
+    "logo": "",
+    "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
+  },
+  {
+    "name": "ABP Ananda",
+    "group": "Bangla News",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_abp_ananda.png",
+    "url": "https://amg01412-xiaomiasia-abpananda-xiaomi-lzyzw.amagi.tv/ts-ap-s1-n1/playlist/amg01412-xiaomiasia-abpananda-xiaomi/playlist.m3u8"
+  },
+  {
+    "name": "Zee 24 Ghanta",
+    "group": "Bangla News",
+    "logo": "https://i.postimg.cc/D0KSP0qB/Zee-24-Ghanta-2025-Logo-2025.webp",
+    "url": "https://amg01412-xiaomiasia-zee24ghantaa-xiaomi-cvo5n.amagi.tv/playlist/amg01412-xiaomiasia-zee24ghantaa-xiaomi/playlist.m3u8"
+  },
+  {
+    "name": "Channel 9 HD",
+    "group": "Bangla",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_9_hd.svg",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8"
+  },
+  {
+    "name": "Republic Bangla",
+    "group": "Bangla News",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
+    "url": "https://fta.ektv.in/live/663/master.m3u8"
+  },
+  {
+    "name": "Calcutta News",
+    "group": "Bangla News",
+    "logo": "https://i.postimg.cc/T3TrX75k/Calcutta-news.webp",
+    "url": "https://cdn.pishow.tv/ott/live/237/237_0.m3u8"
+  },
+  {
+    "name": "R Plus News",
+    "group": "Bangla News",
+    "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
+    "url": "https://fta.ektv.in/live/662/662_1.m3u8"
   }
 ]
