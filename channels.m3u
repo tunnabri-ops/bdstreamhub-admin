@@ -1,13 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F36806061ca70613f4c30f1211ee0b1ba.png!w80" group-title="Live Event",Clb Melbourne city vs Melbourne Victory Live
-https://teleghor.online/api/events/proxy.m3u8?m=ndqmliwex2zsrkv&s=1zm2125s5m2qr9ve1215f
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fe75f8b4e1baab3060dbe5ba983a3b49c.png!w80" group-title="Live Event",Konyaspor vs CLB Eyupspor Live
+https://teleghor.online/api/events/proxy.m3u8?m=ndkz6i346p8sxq3&s=13fh4g6htmjxrohkskn18
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F937795c0851c1e794e96a5cb660fcd59.png!w80" group-title="Live Event",Kawasaki Frontale vs Kashiwa Reysol Live
-https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixjnz4a47g&s=1vacrh12ua21ht0go4p9fq
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png!w80" group-title="Live Event",Gamba Osaka vs Machida Live
-https://teleghor.online/api/events/proxy.m3u8?m=m2q15izxpryse76&s=9jcl8fypkfbgvpx29aki
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F6d4c74bfc709d561f3bed627af4218f3.png!w80" group-title="Live Event",Khánh Hòa vs Đại học Văn Hiến Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2diredyehz73&s=fou7i4sfc01wwcc6ngra
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
