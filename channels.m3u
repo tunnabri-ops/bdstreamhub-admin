@@ -1,22 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff378eb1ea04e53999b89051aa3244de6.png!w80" group-title="Live Event",FC Barcelona vs Real Sociedad Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1dv41tm7x&s=29xe8m7v9rg37mfagaz9t
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F22950ed1ccbbee91cffe4791cfa27901.png!w80" group-title="Live Event",St Pierre Milizac vs Paris Saint-Germain Live
-https://teleghor.online/api/events/proxy.m3u8?m=vrqwni08e6mu4qn&s=qshuq0lxswi4d2n8wbqv
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7a192686d30c1ad031d2fb605eaf2f2a.png!w80" group-title="Live Event",A.S. Roma vs Juventus F.C. Live
-https://teleghor.online/api/events/proxy.m3u8?m=69759igeyw3tgk2&s=16ge081ixaa6ifmcy39ja
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F51e1cbc15a7ae90e176b1c1dfb096928.png!w80" group-title="Live Event",VfL Bochum vs CLB Magdeburg Live
-https://teleghor.online/api/events/proxy.m3u8?m=wv78xivr5nrsokr&s=fou7i4sfc01wwcc6ngra
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F181ee8709b75f543a1cf4c943ae3304b.png!w80" group-title="Live Event",Utrecht vs SC Heerenveen Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4xmmvh47e&s=1msg8ehthyr18bnw5wbp1k
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F04de5924a46acce3fb629534c4e039be.png!w80" group-title="Live Event",Arouca vs Casa Pia AC Live
-https://teleghor.online/api/events/proxy.m3u8?m=jr7owip9dmpigq0&s=1c1lijvvmfr17haw20o3cy
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc7aa5e458bdcad0051f6786ff93c48ed.png!w80" group-title="Live Event",River Plate vs Belgrano Live
+https://teleghor.online/api/events/proxy.m3u8?m=g6763ipdlzoco7r&s=13fh4g6htmjxrohkskn18
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
