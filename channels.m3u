@@ -1,10 +1,13 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F527dcdb6260004a2c8f61fae9345f133.png!w80" group-title="Live Event",Vancouver Whitecaps vs CLB New England Revolution Live
-https://teleghor.online/api/events/proxy.m3u8?m=edq09i2pd23ceqx&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1162efa593827d2a7566b5862dee72e4.png!w80" group-title="Live Event",Wellington Phoenix vs Auckland FC Live
+https://teleghor.online/api/events/proxy.m3u8?m=o17pjiow09jfy7j&s=1zm2125s5m2qr9ve1215f
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc32ddb0be3a23ceca9a2ccfb599438eb.png!w80" group-title="Live Event",Monterrey Nữ vs Club America Nữ Live
-https://teleghor.online/api/events/proxy.m3u8?m=o07dnin65o1bmkn&s=9jcl8fypkfbgvpx29aki
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9ce2dfe0c36e6a9774eaecf9731375b6.png!w80" group-title="Live Event",Chiba vs Cerezo Osaka Live
+https://teleghor.online/api/events/proxy.m3u8?m=8lk2dirpxr3cz73&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7d6fa50ea67cde7d66612a8189897ba5.png!w80" group-title="Live Event",Kyoto Sanga vs Fagiano Okayama Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xivz88mcokr&s=9jcl8fypkfbgvpx29aki
 
 #EXTINF:-1 tvg-logo="" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
