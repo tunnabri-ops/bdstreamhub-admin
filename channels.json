@@ -1,5 +1,29 @@
 [
   {
+    "name": "Vancouver Whitecaps vs CLB New England Revolution Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F527dcdb6260004a2c8f61fae9345f133.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09i2pd23ceqx&s=13fh4g6htmjxrohkskn18"
+  },
+  {
+    "name": "Vancouver Whitecaps vs CLB New England Revolution Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F527dcdb6260004a2c8f61fae9345f133.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=edq09i2pd23ceqx&s=a6tzupt4k11lfwqqx8tvv"
+  },
+  {
+    "name": "Monterrey Nữ vs Club America Nữ Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc32ddb0be3a23ceca9a2ccfb599438eb.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dnin65o1bmkn&s=9jcl8fypkfbgvpx29aki"
+  },
+  {
+    "name": "Monterrey Nữ vs Club America Nữ Live",
+    "group": "Live Event",
+    "logo": "https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc32ddb0be3a23ceca9a2ccfb599438eb.png!w80",
+    "url": "https://teleghor.online/api/events/proxy.m3u8?m=o07dnin65o1bmkn&s=7jpsvc1ry2plkdk3oo23"
+  },
+  {
     "name": "Australia vs New Zealand Live",
     "group": "Live Event",
     "logo": "",
