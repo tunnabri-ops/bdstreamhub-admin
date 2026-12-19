@@ -1,31 +1,22 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1cb3d08adac0e2dc1c4f10429d055bfe.png!w80" group-title="Live Event",Liverpool vs Câu lạc bộ Tottenham Hotspur Live
-https://teleghor.online/api/events/proxy.m3u8?m=xvkjoi8yp54t879&s=29xe8m7v9rg37mfagaz9t
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff378eb1ea04e53999b89051aa3244de6.png!w80" group-title="Live Event",FC Barcelona vs Real Sociedad Live
+https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1dv41tm7x&s=29xe8m7v9rg37mfagaz9t
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F643ef4101b017dc1495dbd9e9d5cce28.png!w80" group-title="Live Event",AC Milan vs Calcio Como Live
-https://teleghor.online/api/events/proxy.m3u8?m=vmqy9iv9j2nfgk9&s=1adzv8xi3llfuoa84ampo
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F22950ed1ccbbee91cffe4791cfa27901.png!w80" group-title="Live Event",St Pierre Milizac vs Paris Saint-Germain Live
+https://teleghor.online/api/events/proxy.m3u8?m=vrqwni08e6mu4qn&s=qshuq0lxswi4d2n8wbqv
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F26a59fe5653a96ba72f4f1e4e08b6d4b.png!w80" group-title="Live Event",RB Leipzig vs Borussia Dortmund Live
-https://teleghor.online/api/events/proxy.m3u8?m=34kgmio60gvueko&s=cnagvx712etc009uvapa
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7a192686d30c1ad031d2fb605eaf2f2a.png!w80" group-title="Live Event",A.S. Roma vs Juventus F.C. Live
+https://teleghor.online/api/events/proxy.m3u8?m=69759igeyw3tgk2&s=16ge081ixaa6ifmcy39ja
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc2050b940076df70b2ad0a6103c50df4.png!w80" group-title="Live Event",Osasuna vs Câu lạc bộ bóng đá Villarreal Live
-https://teleghor.online/api/events/proxy.m3u8?m=527r3i4zpnrs47e&s=2ejlp6iu3q01h6rliua2o6
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F51e1cbc15a7ae90e176b1c1dfb096928.png!w80" group-title="Live Event",VfL Bochum vs CLB Magdeburg Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xivr5nrsokr&s=fou7i4sfc01wwcc6ngra
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F42a0e8ac227c34fb606e275178db2a62.png!w80" group-title="Live Event",Chateaubriant vs Stade Brestois 29 Live
-https://teleghor.online/api/events/proxy.m3u8?m=34kgmigyxmeteko&s=16ge081ixaa6ifmcy39ja
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F181ee8709b75f543a1cf4c943ae3304b.png!w80" group-title="Live Event",Utrecht vs SC Heerenveen Live
+https://teleghor.online/api/events/proxy.m3u8?m=527r3i4xmmvh47e&s=1msg8ehthyr18bnw5wbp1k
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F7abec8197855c562a3581fc277bae45e.png!w80" group-title="Live Event",Câu lạc bộ đua xe Pháp vs Le Havre Live
-https://teleghor.online/api/events/proxy.m3u8?m=jek33imjeymt9ko&s=y54mq4cpz6263plzg7gzq
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1e888ca542d892600d3b2818d1c40e22.png!w80" group-title="Live Event",Burgos CF vs CLB Girona Live
-https://teleghor.online/api/events/proxy.m3u8?m=oj7x9ixldn4t47g&s=1vacrh12ua21ht0go4p9fq
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F622951cb622289cb656f2a1a05edcb13.png!w80" group-title="Live Event",Fortuna Sittard vs Sparta Rotterdam Live
-https://teleghor.online/api/events/proxy.m3u8?m=9gklzi1e990sm7x&s=1c1lijvvmfr17haw20o3cy
-
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fff35a6067c000b629b84e648d8a2d2de.png!w80" group-title="Live Event",Alverca vs Gil Vicente Live
-https://teleghor.online/api/events/proxy.m3u8?m=o17pjiogpnjay7j&s=c5h6n7hmuiyztnl7o3v1
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F04de5924a46acce3fb629534c4e039be.png!w80" group-title="Live Event",Arouca vs Casa Pia AC Live
+https://teleghor.online/api/events/proxy.m3u8?m=jr7owip9dmpigq0&s=1c1lijvvmfr17haw20o3cy
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
