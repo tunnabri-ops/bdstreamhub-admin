@@ -1,7 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fc7aa5e458bdcad0051f6786ff93c48ed.png!w80" group-title="Live Event",River Plate vs Belgrano Live
-https://teleghor.online/api/events/proxy.m3u8?m=g6763ipdlzoco7r&s=13fh4g6htmjxrohkskn18
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fb060f70150fe2b52fba8aa026a930c4e.png!w80" group-title="Live Event",CLB Once Caldas vs CLB America de Cali Live
+https://teleghor.online/api/events/proxy.m3u8?m=wv78xi1dxjwaokr&s=29o2w1gi6z01gx0l6sgmz8
+
+#EXTINF:-1 tvg-logo="https://teleghor.online/api/events/img?u=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F4519ae1d1e9015ef859c968090bbd9de.png!w80" group-title="Live Event",Olimpia vs Marathon Live
+https://teleghor.online/api/events/proxy.m3u8?m=l6kegirxwyvbv75&s=23wu41tsdc4139tqkhk3t6
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/willow-us.png" group-title="Live Event",Australia vs New Zealand Live
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
